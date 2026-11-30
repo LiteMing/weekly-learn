@@ -9,8 +9,8 @@ test.use({
 
 async function login(page: Page) {
   await page.goto("/");
-  await page.getByLabel("学号", { exact: true }).fill("900000");
-  await page.getByLabel("学习口令", { exact: true }).fill("900000");
+  await page.getByLabel("学号", { exact: true }).fill("111111");
+  await page.getByLabel("学习口令", { exact: true }).fill("111111");
   await page.getByRole("button", { name: "进入本周学习", exact: true }).click();
   await expect(page.locator(".exercise-page")).toBeVisible();
 }
@@ -98,7 +98,7 @@ test.describe("classic desktop scrollbars", () => {
     await unchanged(page, baseline);
     for (const [name, selector] of [
       ["学习专栏", ".column-catalog"],
-      [/本周学习/, ".exercise-page"],
+      ["本周学习", ".exercise-page"],
       ["刷题天梯", ".ladder-page"],
       ["学习回顾", ".history-page"],
     ]) {
@@ -155,7 +155,7 @@ test.describe("mobile overlay scrollbars", () => {
         ["学习专栏", ".column-catalog"],
         ["刷题天梯", ".ladder-page"],
         ["学习回顾", ".history-page"],
-        [/本周学习/, ".exercise-page"],
+        ["本周学习", ".exercise-page"],
       ]) {
         await navigation.getByRole("link", { name, exact: true }).click();
         await expect(page.locator(selector)).toBeVisible();
