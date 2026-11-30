@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "term_id": "demo-G7-A",
+  "title": "七年级上册 · 英语",
+  "subject": "英语",
+  "grade": "七年级",
+  "edition": "人教版七年级上册（示例；实际印次待教师核验）",
+  "source_status": "demo",
+  "source_reference": "从 Starter Unit 1 起的主题复习与后续示例安排。7 个前置学习周不对应自然日期；单元标题、词表、Section 范围和进度均须任课教师对照实际教材核验。往期题以天梯复习为主，不补填学生历史作答。",
+  "focus_summary": "从问候与认识，到家庭和校园：按学习周回顾，再继续本周的小目标。",
+  "weeks": [
+    {
+      "study_week": 1,
+      "week_label": "SU1 · 问候与认识",
+      "unit_title": "Starter Unit 1 · Hello!",
+      "textbook_progress": "Starter Unit 1 · 问候、名字与字母大小写（主题复习；页码待核验）",
+      "focus": "见面会问好，也能介绍自己的名字。",
+      "knowledge_points": [
+        "日常问候",
+        "姓名问答",
+        "字母大小写",
+        "I am / My name is"
+      ],
+      "note": "往期主题复习已备好；题目已纳入天梯同步巩固与拓展，不要求补交过去的任务。"
+    },
+    {
+      "study_week": 2,
+      "week_label": "SU2 · 物品与颜色",
+      "unit_title": "Starter Unit 2 · Keep Tidy",
+      "textbook_progress": "Starter Unit 2 · 物品、颜色与辨认（主题复习；页码待核验）",
+      "focus": "认出常用物品，并说清它的颜色。",
+      "knowledge_points": [
+        "常见物品词块",
+        "颜色问答",
+        "What is this",
+        "a / an 入门"
+      ],
+      "note": "往期主题复习已备好；题目已纳入天梯同步巩固与拓展，不要求补交过去的任务。"
+    },
+    {
+      "study_week": 3,
+      "week_label": "SU3 · 农场与数量",
+      "unit_title": "Starter Unit 3 · Welcome!",
+      "textbook_progress": "Starter Unit 3 · 农场动植物与数量（主题复习；页码待核验）",
+      "focus": "认出农场里的动植物，并问答数量。",
+      "knowledge_points": [
+        "农场动植物",
+        "How many 问数量",
+        "this / these / those",
+        "名词单复数"
+      ],
+      "note": "往期主题复习已备好；题目已纳入天梯同步巩固与拓展，不要求补交过去的任务。"
+    },
+    {
+      "study_week": 4,
+      "week_label": "U1 · 第 1 周",
+      "unit_title": "Unit 1 · You and Me",
+      "textbook_progress": "Unit 1 · 认识同学、自我介绍（主题复习；页码待核验）",
+      "focus": "介绍自己，问一问新同学来自哪里。",
+      "knowledge_points": [
+        "姓名与年龄",
+        "be from 问答",
+        "I / you / he / she",
+        "am / is / are"
+      ],
+      "note": "往期主题复习已备好；题目已纳入天梯同步巩固与拓展，不要求补交过去的任务。"
+    },
+    {
+      "study_week": 5,
+      "week_label": "U1 · 第 2 周",
+      "unit_title": "Unit 1 · You and Me",
+      "textbook_progress": "Unit 1 · 班级信息、姓名与结识朋友（主题复习；页码待核验）",
+      "focus": "读懂同学的介绍，并作简短问答。",
+      "knowledge_points": [
+        "班级与年级",
+        "英文姓名信息",
+        "be 一般疑问句",
+        "be 简短回答"
+      ],
+      "note": "往期主题复习已备好；题目已纳入天梯同步巩固与拓展，不要求补交过去的任务。"
+    },
+    {
+      "study_week": 6,
+      "week_label": "U2 · 第 1 周",
+      "unit_title": "Unit 2 · We're Family!",
+      "textbook_progress": "Unit 2 · 家庭成员与关系（主题复习；页码待核验）",
+      "focus": "从人物关系中认出家庭成员，并介绍他们。",
+      "knowledge_points": [
+        "家庭成员词块",
+        "家庭关系",
+        "this / these",
+        "my / his / her"
+      ],
+      "note": "往期主题复习已备好；题目已纳入天梯同步巩固与拓展，不要求补交过去的任务。"
+    },
+    {
+      "study_week": 7,
+      "week_label": "U2 · 第 2 周",
+      "unit_title": "Unit 2 · We're Family!",
+      "textbook_progress": "Unit 2 · 家人爱好与单元复习（主题复习；页码待核验）",
+      "focus": "介绍家人的爱好，并问一问他们喜欢什么。",
+      "knowledge_points": [
+        "家人爱好",
+        "like / likes",
+        "do / does 问答",
+        "否定句后的动词"
+      ],
+      "note": "往期主题复习已备好；题目已纳入天梯同步巩固与拓展，不要求补交过去的任务。"
+    },
+    {
+      "study_week": 8,
+      "week_label": "U3 · 第 1 周",
+      "unit_title": "Unit 3 · My School",
+      "textbook_progress": "U3 · Section A，校园地点与方位（示例进度）",
+      "focus": "说清校园里有什么，也说清它们在哪里。",
+      "knowledge_points": [
+        "校园地点词块",
+        "There is / There are",
+        "方位词块",
+        "some / any 入门"
+      ]
+    },
+    {
+      "study_week": 9,
+      "week_label": "U3 · 第 2 周",
+      "unit_title": "Unit 3 · My School",
+      "textbook_progress": "U3 · Section B 与单元复习，校园介绍（示例进度）",
+      "focus": "读懂校园介绍，再把自己的校园说清楚。",
+      "knowledge_points": [
+        "校园介绍阅读",
+        "There be 问答",
+        "some / any 巩固",
+        "between ... and ..."
+      ]
+    },
+    {
+      "study_week": 10,
+      "week_label": "U4 · 第 1 周",
+      "unit_title": "Unit 4 · My Favourite Subject",
+      "textbook_progress": "U4 · Section A（示例进度）",
+      "focus": "说出喜欢的科目，并给出一个理由。",
+      "knowledge_points": ["学科名称词块", "favourite 问答", "because 说明原因"]
+    },
+    {
+      "study_week": 11,
+      "week_label": "U4 · 第 2 周",
+      "unit_title": "Unit 4 · My Favourite Subject",
+      "textbook_progress": "U4 · Section B 与单元复习（示例进度）",
+      "focus": "读懂别人的课程安排，写一写自己的。",
+      "knowledge_points": [
+        "课程表与星期",
+        "and / but / because",
+        "描述课程的形容词"
+      ]
+    },
+    {
+      "study_week": 12,
+      "week_label": "阶段回顾",
+      "unit_title": "阶段回顾 · 前几个单元",
+      "textbook_progress": "不上新课，回看之前的易错点（示例安排）",
+      "focus": "回头看看之前答错的地方，再确认一次。",
+      "knowledge_points": ["错点回访", "单元词块回顾"],
+      "note": "是否安排回顾周、放在第几周，以学校校历和教学进度为准。"
+    },
+    {
+      "study_week": 13,
+      "week_label": "U5 · 第 1 周",
+      "unit_title": "Unit 5 · Fun Clubs",
+      "textbook_progress": "U5 · Section A（示例进度）",
+      "focus": "说说自己会做什么、想参加什么社团。",
+      "knowledge_points": ["社团与活动词块", "can 表示能力", "can 的问与答"]
+    },
+    {
+      "study_week": 14,
+      "week_label": "U6 · 第 1 周",
+      "unit_title": "Unit 6 · A Day in the Life",
+      "textbook_progress": "U6 · Section A（示例进度）",
+      "focus": "说清一天里几点做什么。",
+      "knowledge_points": ["时间表达", "日常活动词块", "频度副词入门"]
+    },
+    {
+      "study_week": 15,
+      "week_label": "U7 · 第 1 周",
+      "unit_title": "Unit 7 · Happy Birthday!",
+      "textbook_progress": "U7 · Section A（示例进度）",
+      "focus": "问答生日与日期，说说怎么庆祝。",
+      "knowledge_points": ["月份与序数词", "日期问答", "How much 问价"]
+    }
+  ]
+}

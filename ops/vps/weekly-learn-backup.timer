@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily Weekly Learn database backup
+
+[Timer]
+OnCalendar=*-*-* 19:30:00 UTC
+Persistent=true
+Unit=weekly-learn-backup.service
+
+[Install]
+WantedBy=timers.target

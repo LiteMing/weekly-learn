@@ -1,0 +1,2655 @@
+{
+  "bank_id": "pep-g7a-vocabulary-20261115-v2",
+  "source": {
+    "title": "人教社义务教育教科书英语七年级上册：Vocabulary in Each Unit（106—112页）",
+    "url": "https://book.pep.com.cn/1312001101241/",
+    "retrieved_at": "2026-11-13",
+    "edition_note": "从人教社当前公开电子课本词表逐页整理；电子书版权页未列印次，不能据此声称已匹配任意2026纸书修订。",
+    "selection_note": "收录单元词表中的普通词、短语及下方另列的专名等全部词条。中文义项作记忆卡片简写，未复制课本图片与音频。"
+  },
+  "cards": [
+    {
+      "id": "su1-unit",
+      "unit": "SU1",
+      "en": "unit",
+      "zh": "单元",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-starter-unit",
+      "unit": "SU1",
+      "en": "starter unit",
+      "zh": "过渡单元",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "su1-section",
+      "unit": "SU1",
+      "en": "section",
+      "zh": "部分；地区",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-greet",
+      "unit": "SU1",
+      "en": "greet",
+      "zh": "打招呼；问候",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-oh",
+      "unit": "SU1",
+      "en": "oh",
+      "zh": "哦；啊",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-everyone",
+      "unit": "SU1",
+      "en": "everyone",
+      "zh": "每个人；所有人",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-start",
+      "unit": "SU1",
+      "en": "start",
+      "zh": "开始",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-conversation",
+      "unit": "SU1",
+      "en": "conversation",
+      "zh": "谈话；交谈",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-spell",
+      "unit": "SU1",
+      "en": "spell",
+      "zh": "拼写",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-bell",
+      "unit": "SU1",
+      "en": "bell",
+      "zh": "铃；钟声",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-helen",
+      "unit": "SU1",
+      "en": "Helen",
+      "zh": "海伦",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-ella",
+      "unit": "SU1",
+      "en": "Ella",
+      "zh": "埃拉",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-emma",
+      "unit": "SU1",
+      "en": "Emma",
+      "zh": "埃玛",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-peter",
+      "unit": "SU1",
+      "en": "Peter",
+      "zh": "彼得",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-brown",
+      "unit": "SU1",
+      "en": "Brown",
+      "zh": "布朗",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-prc",
+      "unit": "SU1",
+      "en": "PRC",
+      "zh": "中华人民共和国",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-pla",
+      "unit": "SU1",
+      "en": "PLA",
+      "zh": "中国人民解放军",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-vr",
+      "unit": "SU1",
+      "en": "VR",
+      "zh": "虚拟现实",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-who",
+      "unit": "SU1",
+      "en": "WHO",
+      "zh": "世界卫生组织",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-un",
+      "unit": "SU1",
+      "en": "UN",
+      "zh": "联合国",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su1-miller",
+      "unit": "SU1",
+      "en": "Miller",
+      "zh": "米勒",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su2-bottle",
+      "unit": "SU2",
+      "en": "bottle",
+      "zh": "瓶子",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su2-eraser",
+      "unit": "SU2",
+      "en": "eraser",
+      "zh": "橡皮",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su2-key",
+      "unit": "SU2",
+      "en": "key",
+      "zh": "钥匙；关键",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su2-thing",
+      "unit": "SU2",
+      "en": "thing",
+      "zh": "东西；事情",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su2-you-re-welcome",
+      "unit": "SU2",
+      "en": "You're welcome.",
+      "zh": "不用谢；别客气",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "su3-fun",
+      "unit": "SU3",
+      "en": "fun",
+      "zh": "乐趣；有趣的",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su3-yard",
+      "unit": "SU3",
+      "en": "yard",
+      "zh": "院子",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su3-carrot",
+      "unit": "SU3",
+      "en": "carrot",
+      "zh": "胡萝卜",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su3-goose",
+      "unit": "SU3",
+      "en": "goose",
+      "zh": "鹅",
+      "kind": "word",
+      "source_page": 106,
+      "note": "复数 geese"
+    },
+    {
+      "id": "su3-count",
+      "unit": "SU3",
+      "en": "count",
+      "zh": "数数",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su3-another",
+      "unit": "SU3",
+      "en": "another",
+      "zh": "另一个；又一",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su3-else",
+      "unit": "SU3",
+      "en": "else",
+      "zh": "其他的；别的",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su3-circle",
+      "unit": "SU3",
+      "en": "circle",
+      "zh": "圈出；圆圈",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "su3-look-at",
+      "unit": "SU3",
+      "en": "look at",
+      "zh": "看；瞧",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "u1-make-friends",
+      "unit": "U1",
+      "en": "make friends",
+      "zh": "交朋友",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "u1-get-to-know",
+      "unit": "U1",
+      "en": "get to know",
+      "zh": "认识；了解",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "u1-each",
+      "unit": "U1",
+      "en": "each",
+      "zh": "每个；各自",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "u1-other",
+      "unit": "U1",
+      "en": "other",
+      "zh": "其他的；另外的人或物",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "u1-each-other",
+      "unit": "U1",
+      "en": "each other",
+      "zh": "互相；彼此",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "u1-full",
+      "unit": "U1",
+      "en": "full",
+      "zh": "完整的；满的",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "u1-full-name",
+      "unit": "U1",
+      "en": "full name",
+      "zh": "全名",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "u1-grade",
+      "unit": "U1",
+      "en": "grade",
+      "zh": "年级；等级",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "u1-last-name",
+      "unit": "U1",
+      "en": "last name",
+      "zh": "姓氏",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "u1-classmate",
+      "unit": "U1",
+      "en": "classmate",
+      "zh": "同班同学",
+      "kind": "word",
+      "source_page": 106
+    },
+    {
+      "id": "u1-class-teacher",
+      "unit": "U1",
+      "en": "class teacher",
+      "zh": "班主任",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "u1-first-name",
+      "unit": "U1",
+      "en": "first name",
+      "zh": "名字",
+      "kind": "phrase",
+      "source_page": 106
+    },
+    {
+      "id": "u1-mistake",
+      "unit": "U1",
+      "en": "mistake",
+      "zh": "错误；失误",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-country",
+      "unit": "U1",
+      "en": "country",
+      "zh": "国家",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-same",
+      "unit": "U1",
+      "en": "same",
+      "zh": "相同的",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-twin",
+      "unit": "U1",
+      "en": "twin",
+      "zh": "双胞胎之一；双胞胎之一的",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-pot",
+      "unit": "U1",
+      "en": "pot",
+      "zh": "锅",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-tofu",
+      "unit": "U1",
+      "en": "tofu",
+      "zh": "豆腐",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-need",
+      "unit": "U1",
+      "en": "need",
+      "zh": "需要",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-parrot",
+      "unit": "U1",
+      "en": "parrot",
+      "zh": "鹦鹉",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-guitar",
+      "unit": "U1",
+      "en": "guitar",
+      "zh": "吉他",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-tennis",
+      "unit": "U1",
+      "en": "tennis",
+      "zh": "网球；网球运动",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-play-the-guitar",
+      "unit": "U1",
+      "en": "play the guitar",
+      "zh": "弹吉他",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u1-would",
+      "unit": "U1",
+      "en": "would",
+      "zh": "想；将会",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-would-like-to",
+      "unit": "U1",
+      "en": "would like to",
+      "zh": "想要；愿意",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u1-information",
+      "unit": "U1",
+      "en": "information",
+      "zh": "信息；消息",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-hobby",
+      "unit": "U1",
+      "en": "hobby",
+      "zh": "业余爱好",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-re",
+      "unit": "U1",
+      "en": "re",
+      "zh": "关于；事由",
+      "kind": "word",
+      "source_page": 107,
+      "note": "用于回复电子邮件"
+    },
+    {
+      "id": "u1-green",
+      "unit": "U1",
+      "en": "Green",
+      "zh": "格林",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-uk",
+      "unit": "U1",
+      "en": "UK",
+      "zh": "英国",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-us",
+      "unit": "U1",
+      "en": "US",
+      "zh": "美国",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-smith",
+      "unit": "U1",
+      "en": "Smith",
+      "zh": "史密斯",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-lisa",
+      "unit": "U1",
+      "en": "Lisa",
+      "zh": "莉萨",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-tom",
+      "unit": "U1",
+      "en": "Tom",
+      "zh": "汤姆",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-hot-pot",
+      "unit": "U1",
+      "en": "hot pot",
+      "zh": "火锅",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u1-sally",
+      "unit": "U1",
+      "en": "Sally",
+      "zh": "萨莉",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-wood",
+      "unit": "U1",
+      "en": "Wood",
+      "zh": "伍德",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-sydney",
+      "unit": "U1",
+      "en": "Sydney",
+      "zh": "悉尼",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-australia",
+      "unit": "U1",
+      "en": "Australia",
+      "zh": "澳大利亚",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-mapo-tofu",
+      "unit": "U1",
+      "en": "Mapo tofu",
+      "zh": "麻婆豆腐",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u1-beijing-roast-duck",
+      "unit": "U1",
+      "en": "Beijing roast duck",
+      "zh": "北京烤鸭",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u1-singapore",
+      "unit": "U1",
+      "en": "Singapore",
+      "zh": "新加坡",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-the-great-wall",
+      "unit": "U1",
+      "en": "the Great Wall",
+      "zh": "长城",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u1-pauline",
+      "unit": "U1",
+      "en": "Pauline",
+      "zh": "保利娜",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-lee",
+      "unit": "U1",
+      "en": "Lee",
+      "zh": "李",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-coco",
+      "unit": "U1",
+      "en": "Coco",
+      "zh": "科科",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u1-london",
+      "unit": "U1",
+      "en": "London",
+      "zh": "伦敦",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-mean",
+      "unit": "U2",
+      "en": "mean",
+      "zh": "意思是；打算",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-husband",
+      "unit": "U2",
+      "en": "husband",
+      "zh": "丈夫",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-bat",
+      "unit": "U2",
+      "en": "bat",
+      "zh": "球棒；球拍",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-ping-pong-bat",
+      "unit": "U2",
+      "en": "ping-pong bat",
+      "zh": "乒乓球拍",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u2-play-ping-pong",
+      "unit": "U2",
+      "en": "play ping-pong",
+      "zh": "打乒乓球",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u2-together",
+      "unit": "U2",
+      "en": "together",
+      "zh": "在一起；共同",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-every-day",
+      "unit": "U2",
+      "en": "every day",
+      "zh": "每天",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u2-spend",
+      "unit": "U2",
+      "en": "spend",
+      "zh": "花费时间、钱等",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-a-lot-of-lots-of",
+      "unit": "U2",
+      "en": "a lot of / lots of",
+      "zh": "大量；许多",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u2-hey",
+      "unit": "U2",
+      "en": "hey",
+      "zh": "嘿；喂",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-really",
+      "unit": "U2",
+      "en": "really",
+      "zh": "非常；确实；真正地",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-member",
+      "unit": "U2",
+      "en": "member",
+      "zh": "成员；会员",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-activity",
+      "unit": "U2",
+      "en": "activity",
+      "zh": "活动",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-chess",
+      "unit": "U2",
+      "en": "chess",
+      "zh": "国际象棋",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-chinese-chess",
+      "unit": "U2",
+      "en": "Chinese chess",
+      "zh": "中国象棋",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u2-a-lot",
+      "unit": "U2",
+      "en": "a lot",
+      "zh": "很；非常",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u2-grandparent",
+      "unit": "U2",
+      "en": "grandparent",
+      "zh": "祖父母；外祖父母",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-funny",
+      "unit": "U2",
+      "en": "funny",
+      "zh": "好笑的；奇怪的",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-laugh",
+      "unit": "U2",
+      "en": "laugh",
+      "zh": "笑；笑声",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-different",
+      "unit": "U2",
+      "en": "different",
+      "zh": "不同的",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-have-fun",
+      "unit": "U2",
+      "en": "have fun",
+      "zh": "玩得高兴",
+      "kind": "phrase",
+      "source_page": 107
+    },
+    {
+      "id": "u2-hat",
+      "unit": "U2",
+      "en": "hat",
+      "zh": "帽子",
+      "kind": "word",
+      "source_page": 107
+    },
+    {
+      "id": "u2-handsome",
+      "unit": "U2",
+      "en": "handsome",
+      "zh": "英俊的",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-knee",
+      "unit": "U2",
+      "en": "knee",
+      "zh": "膝；膝盖",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-at-night",
+      "unit": "U2",
+      "en": "at night",
+      "zh": "在夜晚",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u2-grandchild",
+      "unit": "U2",
+      "en": "grandchild",
+      "zh": "孙子或孙女；外孙或外孙女",
+      "kind": "word",
+      "source_page": 108,
+      "note": "复数 grandchildren"
+    },
+    {
+      "id": "u2-son",
+      "unit": "U2",
+      "en": "son",
+      "zh": "儿子",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-listen-to",
+      "unit": "U2",
+      "en": "listen to",
+      "zh": "听；倾听",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u2-next-to",
+      "unit": "U2",
+      "en": "next to",
+      "zh": "紧邻；在……近旁",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u2-david",
+      "unit": "U2",
+      "en": "David",
+      "zh": "戴维",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-jim",
+      "unit": "U2",
+      "en": "Jim",
+      "zh": "吉姆",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-kate",
+      "unit": "U2",
+      "en": "Kate",
+      "zh": "凯特",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-lily",
+      "unit": "U2",
+      "en": "Lily",
+      "zh": "莉莉",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-ireland",
+      "unit": "U2",
+      "en": "Ireland",
+      "zh": "爱尔兰",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-fred",
+      "unit": "U2",
+      "en": "Fred",
+      "zh": "弗雷德",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-sam",
+      "unit": "U2",
+      "en": "Sam",
+      "zh": "萨姆",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-jane",
+      "unit": "U2",
+      "en": "Jane",
+      "zh": "简",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-jack",
+      "unit": "U2",
+      "en": "Jack",
+      "zh": "杰克",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-sarah",
+      "unit": "U2",
+      "en": "Sarah",
+      "zh": "萨拉",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-oscar",
+      "unit": "U2",
+      "en": "Oscar",
+      "zh": "奥斯卡",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u2-lucy",
+      "unit": "U2",
+      "en": "Lucy",
+      "zh": "露西",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-hall",
+      "unit": "U3",
+      "en": "hall",
+      "zh": "礼堂；大厅",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-dining-hall",
+      "unit": "U3",
+      "en": "dining hall",
+      "zh": "餐厅",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-in-front-of",
+      "unit": "U3",
+      "en": "in front of",
+      "zh": "在……前面",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-building",
+      "unit": "U3",
+      "en": "building",
+      "zh": "建筑物；房子",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-in-the-middle-of",
+      "unit": "U3",
+      "en": "in the middle of",
+      "zh": "在……中间",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-across",
+      "unit": "U3",
+      "en": "across",
+      "zh": "在对面；横过",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-across-from",
+      "unit": "U3",
+      "en": "across from",
+      "zh": "在对面",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-centre",
+      "unit": "U3",
+      "en": "centre",
+      "zh": "中心；中央",
+      "kind": "word",
+      "source_page": 108,
+      "note": "美式拼写 center"
+    },
+    {
+      "id": "u3-gym",
+      "unit": "U3",
+      "en": "gym",
+      "zh": "体育馆；健身房",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-field",
+      "unit": "U3",
+      "en": "field",
+      "zh": "场地；田地",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-sports-field",
+      "unit": "U3",
+      "en": "sports field",
+      "zh": "运动场",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-office",
+      "unit": "U3",
+      "en": "office",
+      "zh": "办公室",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-large",
+      "unit": "U3",
+      "en": "large",
+      "zh": "大的；大号的",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-special",
+      "unit": "U3",
+      "en": "special",
+      "zh": "特别的；特殊的",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-smart",
+      "unit": "U3",
+      "en": "smart",
+      "zh": "智能的；聪明的",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-whiteboard",
+      "unit": "U3",
+      "en": "whiteboard",
+      "zh": "白板；白色书写板",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-put-up",
+      "unit": "U3",
+      "en": "put up",
+      "zh": "张贴；搭建；举起",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-important",
+      "unit": "U3",
+      "en": "important",
+      "zh": "重要的",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-notice",
+      "unit": "U3",
+      "en": "notice",
+      "zh": "通知；注意；注意到",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-locker",
+      "unit": "U3",
+      "en": "locker",
+      "zh": "有锁储物柜；寄物柜",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-drawer",
+      "unit": "U3",
+      "en": "drawer",
+      "zh": "抽屉",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-at-the-back-of",
+      "unit": "U3",
+      "en": "at the back (of)",
+      "zh": "在……后面",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-corner",
+      "unit": "U3",
+      "en": "corner",
+      "zh": "角；墙角；街角",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-bookcase",
+      "unit": "U3",
+      "en": "bookcase",
+      "zh": "书架；书柜",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-screen",
+      "unit": "U3",
+      "en": "screen",
+      "zh": "屏幕；银幕",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-at-school",
+      "unit": "U3",
+      "en": "at school",
+      "zh": "在学校",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-different-from",
+      "unit": "U3",
+      "en": "different from",
+      "zh": "与……不一样",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-modern",
+      "unit": "U3",
+      "en": "modern",
+      "zh": "现代的；当代的",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-do-exercises",
+      "unit": "U3",
+      "en": "do exercises",
+      "zh": "做体操",
+      "kind": "phrase",
+      "source_page": 108
+    },
+    {
+      "id": "u3-amazing",
+      "unit": "U3",
+      "en": "amazing",
+      "zh": "令人惊奇的",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-raise",
+      "unit": "U3",
+      "en": "raise",
+      "zh": "使升高；提高",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-flag",
+      "unit": "U3",
+      "en": "flag",
+      "zh": "旗；旗帜",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-most",
+      "unit": "U3",
+      "en": "most",
+      "zh": "大多数；最多；最",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-change",
+      "unit": "U3",
+      "en": "change",
+      "zh": "改变；变化",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-seat",
+      "unit": "U3",
+      "en": "seat",
+      "zh": "座位",
+      "kind": "word",
+      "source_page": 108
+    },
+    {
+      "id": "u3-delicious",
+      "unit": "U3",
+      "en": "delicious",
+      "zh": "美味的；可口的",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u3-how-about",
+      "unit": "U3",
+      "en": "How about ...?",
+      "zh": "……怎么样？",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u3-yours",
+      "unit": "U3",
+      "en": "yours",
+      "zh": "你的；您的",
+      "kind": "word",
+      "source_page": 109,
+      "note": "也用于书信结尾的签名前"
+    },
+    {
+      "id": "u3-send",
+      "unit": "U3",
+      "en": "send",
+      "zh": "发送；邮寄",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u3-similar",
+      "unit": "U3",
+      "en": "similar",
+      "zh": "类似的；相像的",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u3-similar-to",
+      "unit": "U3",
+      "en": "similar to",
+      "zh": "和……相似",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u3-sound",
+      "unit": "U3",
+      "en": "sound",
+      "zh": "听起来；声音",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u3-bye-for-now",
+      "unit": "U3",
+      "en": "bye for now",
+      "zh": "再见",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u3-flora",
+      "unit": "U3",
+      "en": "Flora",
+      "zh": "弗洛拉",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-biology",
+      "unit": "U4",
+      "en": "biology",
+      "zh": "生物学",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-it",
+      "unit": "U4",
+      "en": "IT",
+      "zh": "信息技术",
+      "kind": "word",
+      "source_page": 109,
+      "note": "information technology"
+    },
+    {
+      "id": "u4-geography",
+      "unit": "U4",
+      "en": "geography",
+      "zh": "地理；地理学",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-history",
+      "unit": "U4",
+      "en": "history",
+      "zh": "历史；历史课",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-boring",
+      "unit": "U4",
+      "en": "boring",
+      "zh": "乏味的；令人厌烦的",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-useful",
+      "unit": "U4",
+      "en": "useful",
+      "zh": "有用的；有益的",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-exciting",
+      "unit": "U4",
+      "en": "exciting",
+      "zh": "令人激动的；使人兴奋的",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-past",
+      "unit": "U4",
+      "en": "past",
+      "zh": "过去；过去的；在……之后",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-good-with",
+      "unit": "U4",
+      "en": "good with",
+      "zh": "善于应付……的",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u4-number",
+      "unit": "U4",
+      "en": "number",
+      "zh": "数字；号码",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-help-sb-with",
+      "unit": "U4",
+      "en": "help sb with",
+      "zh": "帮助某人做某事",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u4-reason",
+      "unit": "U4",
+      "en": "reason",
+      "zh": "原因；理由",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-good-at",
+      "unit": "U4",
+      "en": "good at",
+      "zh": "擅长",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u4-remember",
+      "unit": "U4",
+      "en": "remember",
+      "zh": "记住；记起",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-as",
+      "unit": "U4",
+      "en": "as",
+      "zh": "如同；作为；当……时；由于",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-am",
+      "unit": "U4",
+      "en": "AM",
+      "zh": "上午",
+      "kind": "word",
+      "source_page": 109,
+      "note": "也写作 a.m."
+    },
+    {
+      "id": "u4-pm",
+      "unit": "U4",
+      "en": "PM",
+      "zh": "下午；午后",
+      "kind": "word",
+      "source_page": 109,
+      "note": "也写作 p.m."
+    },
+    {
+      "id": "u4-french",
+      "unit": "U4",
+      "en": "French",
+      "zh": "法语；法国的",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-excellent",
+      "unit": "U4",
+      "en": "excellent",
+      "zh": "优秀的；极好的",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-instrument",
+      "unit": "U4",
+      "en": "instrument",
+      "zh": "乐器；器械；工具",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-singer",
+      "unit": "U4",
+      "en": "singer",
+      "zh": "歌手",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-future",
+      "unit": "U4",
+      "en": "future",
+      "zh": "将来；未来",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-in-the-future",
+      "unit": "U4",
+      "en": "in the future",
+      "zh": "将来；未来",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u4-term",
+      "unit": "U4",
+      "en": "term",
+      "zh": "学期",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-work-out",
+      "unit": "U4",
+      "en": "work out",
+      "zh": "计算出；解决",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u4-problem",
+      "unit": "U4",
+      "en": "problem",
+      "zh": "难题；困难",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-in-class",
+      "unit": "U4",
+      "en": "in class",
+      "zh": "在课堂上",
+      "kind": "phrase",
+      "source_page": 109
+    },
+    {
+      "id": "u4-magic",
+      "unit": "U4",
+      "en": "magic",
+      "zh": "魔法；有魔力的",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-life",
+      "unit": "U4",
+      "en": "life",
+      "zh": "生活；生命",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-scientist",
+      "unit": "U4",
+      "en": "scientist",
+      "zh": "科学家",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-both",
+      "unit": "U4",
+      "en": "both",
+      "zh": "两个；两个都",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-baker",
+      "unit": "U4",
+      "en": "Baker",
+      "zh": "贝克",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-mike",
+      "unit": "U4",
+      "en": "Mike",
+      "zh": "迈克",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-davis",
+      "unit": "U4",
+      "en": "Davis",
+      "zh": "戴维斯",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u4-canada",
+      "unit": "U4",
+      "en": "Canada",
+      "zh": "加拿大",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u5-club",
+      "unit": "U5",
+      "en": "club",
+      "zh": "俱乐部；社团",
+      "kind": "word",
+      "source_page": 109
+    },
+    {
+      "id": "u5-join",
+      "unit": "U5",
+      "en": "join",
+      "zh": "参加；加入",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-choose",
+      "unit": "U5",
+      "en": "choose",
+      "zh": "选择；挑选",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-drama",
+      "unit": "U5",
+      "en": "drama",
+      "zh": "戏剧；戏剧表演",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-play-chinese-chess",
+      "unit": "U5",
+      "en": "play Chinese chess",
+      "zh": "下中国象棋",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u5-feeling",
+      "unit": "U5",
+      "en": "feeling",
+      "zh": "感觉；情感",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-news",
+      "unit": "U5",
+      "en": "news",
+      "zh": "消息；新闻",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-musical",
+      "unit": "U5",
+      "en": "musical",
+      "zh": "音乐的；有音乐天赋的",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-musical-instrument",
+      "unit": "U5",
+      "en": "musical instrument",
+      "zh": "乐器",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u5-exactly",
+      "unit": "U5",
+      "en": "exactly",
+      "zh": "正是如此；准确地",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-violin",
+      "unit": "U5",
+      "en": "violin",
+      "zh": "小提琴",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-drum",
+      "unit": "U5",
+      "en": "drum",
+      "zh": "鼓",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-ability",
+      "unit": "U5",
+      "en": "ability",
+      "zh": "能力；才能",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-paint",
+      "unit": "U5",
+      "en": "paint",
+      "zh": "用颜料画；刷油漆；油漆",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-climb",
+      "unit": "U5",
+      "en": "climb",
+      "zh": "攀登；爬",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-even",
+      "unit": "U5",
+      "en": "even",
+      "zh": "甚至；连；愈加",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-more",
+      "unit": "U5",
+      "en": "more",
+      "zh": "更多的",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-act",
+      "unit": "U5",
+      "en": "act",
+      "zh": "扮演；行动；一幕",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-act-out",
+      "unit": "U5",
+      "en": "act out",
+      "zh": "表演",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u5-at-home",
+      "unit": "U5",
+      "en": "at home",
+      "zh": "在家里",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u5-interested",
+      "unit": "U5",
+      "en": "interested",
+      "zh": "感兴趣的",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-interested-in",
+      "unit": "U5",
+      "en": "interested in",
+      "zh": "对……感兴趣",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u5-nature",
+      "unit": "U5",
+      "en": "nature",
+      "zh": "自然界；大自然",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-hike",
+      "unit": "U5",
+      "en": "hike",
+      "zh": "远足；徒步旅行",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-beef",
+      "unit": "U5",
+      "en": "beef",
+      "zh": "牛肉",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-soon",
+      "unit": "U5",
+      "en": "soon",
+      "zh": "不久；很快",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-than",
+      "unit": "U5",
+      "en": "than",
+      "zh": "比",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-more-than",
+      "unit": "U5",
+      "en": "more than",
+      "zh": "多于",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u5-mind",
+      "unit": "U5",
+      "en": "mind",
+      "zh": "头脑；心思",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-fall",
+      "unit": "U5",
+      "en": "fall",
+      "zh": "进入；掉落；跌倒；秋天",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-fall-in-love-with",
+      "unit": "U5",
+      "en": "fall in love with",
+      "zh": "爱上……",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u5-take-photos",
+      "unit": "U5",
+      "en": "take photos",
+      "zh": "拍照",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u5-collect",
+      "unit": "U5",
+      "en": "collect",
+      "zh": "收集；采集",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-insect",
+      "unit": "U5",
+      "en": "insect",
+      "zh": "昆虫",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-discover",
+      "unit": "U5",
+      "en": "discover",
+      "zh": "发现；发觉",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-wildlife",
+      "unit": "U5",
+      "en": "wildlife",
+      "zh": "野生动物；野生生物",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-linda",
+      "unit": "U5",
+      "en": "Linda",
+      "zh": "琳达",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-alice",
+      "unit": "U5",
+      "en": "Alice",
+      "zh": "爱丽丝",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-bill",
+      "unit": "U5",
+      "en": "Bill",
+      "zh": "比尔",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u5-jenny",
+      "unit": "U5",
+      "en": "Jenny",
+      "zh": "珍妮",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-make-use-of",
+      "unit": "U6",
+      "en": "make use of",
+      "zh": "使用；利用",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u6-quarter",
+      "unit": "U6",
+      "en": "quarter",
+      "zh": "一刻钟；四分之一",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-shower",
+      "unit": "U6",
+      "en": "shower",
+      "zh": "淋浴；淋浴器；阵雨",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-take-a-shower",
+      "unit": "U6",
+      "en": "take a shower",
+      "zh": "淋浴",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u6-get-dressed",
+      "unit": "U6",
+      "en": "get dressed",
+      "zh": "穿衣服",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u6-brush",
+      "unit": "U6",
+      "en": "brush",
+      "zh": "刷；刷子；画笔",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-tooth",
+      "unit": "U6",
+      "en": "tooth",
+      "zh": "牙齿",
+      "kind": "word",
+      "source_page": 110,
+      "note": "复数 teeth"
+    },
+    {
+      "id": "u6-duty",
+      "unit": "U6",
+      "en": "duty",
+      "zh": "值班；职责",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-on-duty",
+      "unit": "U6",
+      "en": "on duty",
+      "zh": "值班",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u6-usually",
+      "unit": "U6",
+      "en": "usually",
+      "zh": "通常；一般地",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-get-up",
+      "unit": "U6",
+      "en": "get up",
+      "zh": "起床；站起",
+      "kind": "phrase",
+      "source_page": 110
+    },
+    {
+      "id": "u6-reporter",
+      "unit": "U6",
+      "en": "reporter",
+      "zh": "记者",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-around",
+      "unit": "U6",
+      "en": "around",
+      "zh": "大约；环绕；到处",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-homework",
+      "unit": "U6",
+      "en": "homework",
+      "zh": "家庭作业",
+      "kind": "word",
+      "source_page": 110
+    },
+    {
+      "id": "u6-go-to-bed",
+      "unit": "U6",
+      "en": "go to bed",
+      "zh": "上床睡觉",
+      "kind": "phrase",
+      "source_page": 111
+    },
+    {
+      "id": "u6-saying",
+      "unit": "U6",
+      "en": "saying",
+      "zh": "谚语；格言",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-rise",
+      "unit": "U6",
+      "en": "rise",
+      "zh": "起床；升起；增长",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-stay",
+      "unit": "U6",
+      "en": "stay",
+      "zh": "停留；保持",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-routine",
+      "unit": "U6",
+      "en": "routine",
+      "zh": "常规",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-restaurant",
+      "unit": "U6",
+      "en": "restaurant",
+      "zh": "餐馆；餐厅",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-housework",
+      "unit": "U6",
+      "en": "housework",
+      "zh": "家务劳动",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-while",
+      "unit": "U6",
+      "en": "while",
+      "zh": "一段时间；在……期间",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-weekend",
+      "unit": "U6",
+      "en": "weekend",
+      "zh": "周末",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-at-weekends",
+      "unit": "U6",
+      "en": "at weekends",
+      "zh": "在周末",
+      "kind": "phrase",
+      "source_page": 111
+    },
+    {
+      "id": "u6-daily",
+      "unit": "U6",
+      "en": "daily",
+      "zh": "每日的；日常的",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-daily-routine",
+      "unit": "U6",
+      "en": "daily routine",
+      "zh": "日常生活",
+      "kind": "phrase",
+      "source_page": 111
+    },
+    {
+      "id": "u6-only",
+      "unit": "U6",
+      "en": "only",
+      "zh": "只；仅",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-break",
+      "unit": "U6",
+      "en": "break",
+      "zh": "休息；间断；破碎",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-finnish",
+      "unit": "U6",
+      "en": "Finnish",
+      "zh": "芬兰语；芬兰的",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-finish",
+      "unit": "U6",
+      "en": "finish",
+      "zh": "结束；完成",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-hockey",
+      "unit": "U6",
+      "en": "hockey",
+      "zh": "曲棍球",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-ice-hockey",
+      "unit": "U6",
+      "en": "ice hockey",
+      "zh": "冰球运动；冰上曲棍球",
+      "kind": "phrase",
+      "source_page": 111
+    },
+    {
+      "id": "u6-already",
+      "unit": "U6",
+      "en": "already",
+      "zh": "已经；早已",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-dark",
+      "unit": "U6",
+      "en": "dark",
+      "zh": "昏暗的；深色的",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-outside",
+      "unit": "U6",
+      "en": "outside",
+      "zh": "在外面；外面的",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-part",
+      "unit": "U6",
+      "en": "part",
+      "zh": "部分",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-everyday",
+      "unit": "U6",
+      "en": "everyday",
+      "zh": "每天的；日常的",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-prepare",
+      "unit": "U6",
+      "en": "prepare",
+      "zh": "把……预备好；准备",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-prepare-sth-for",
+      "unit": "U6",
+      "en": "prepare sth for",
+      "zh": "为……把某物准备好",
+      "kind": "phrase",
+      "source_page": 111
+    },
+    {
+      "id": "u6-timo",
+      "unit": "U6",
+      "en": "Timo",
+      "zh": "蒂莫",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-halla",
+      "unit": "U6",
+      "en": "Halla",
+      "zh": "哈拉",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-helsinki",
+      "unit": "U6",
+      "en": "Helsinki",
+      "zh": "赫尔辛基",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-finland",
+      "unit": "U6",
+      "en": "Finland",
+      "zh": "芬兰",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u6-home-economics",
+      "unit": "U6",
+      "en": "home economics",
+      "zh": "家政学；家庭经济学",
+      "kind": "phrase",
+      "source_page": 111
+    },
+    {
+      "id": "u7-celebrate",
+      "unit": "U7",
+      "en": "celebrate",
+      "zh": "庆祝；庆贺",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-surprise",
+      "unit": "U7",
+      "en": "surprise",
+      "zh": "惊奇；惊讶；使感到意外",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-something",
+      "unit": "U7",
+      "en": "something",
+      "zh": "某事；某物",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-sale",
+      "unit": "U7",
+      "en": "sale",
+      "zh": "出售；销售",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-kilo",
+      "unit": "U7",
+      "en": "kilo",
+      "zh": "千克；公斤",
+      "kind": "word",
+      "source_page": 111,
+      "note": "复数 kilos"
+    },
+    {
+      "id": "u7-yogurt",
+      "unit": "U7",
+      "en": "yogurt",
+      "zh": "酸奶",
+      "kind": "word",
+      "source_page": 111,
+      "note": "也写作 yoghurt"
+    },
+    {
+      "id": "u7-total",
+      "unit": "U7",
+      "en": "total",
+      "zh": "总数；合计；总的",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-price",
+      "unit": "U7",
+      "en": "price",
+      "zh": "价格",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-balloon",
+      "unit": "U7",
+      "en": "balloon",
+      "zh": "气球",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-chocolate",
+      "unit": "U7",
+      "en": "chocolate",
+      "zh": "巧克力",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-pizza",
+      "unit": "U7",
+      "en": "pizza",
+      "zh": "比萨饼",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-list",
+      "unit": "U7",
+      "en": "list",
+      "zh": "名单；清单；列清单",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-own",
+      "unit": "U7",
+      "en": "own",
+      "zh": "自己的；本人的",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-example",
+      "unit": "U7",
+      "en": "example",
+      "zh": "例子；范例",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-for-example",
+      "unit": "U7",
+      "en": "for example",
+      "zh": "例如",
+      "kind": "phrase",
+      "source_page": 111
+    },
+    {
+      "id": "u7-language",
+      "unit": "U7",
+      "en": "language",
+      "zh": "语言",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-international",
+      "unit": "U7",
+      "en": "international",
+      "zh": "国际的",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-mark",
+      "unit": "U7",
+      "en": "mark",
+      "zh": "做记号；纪念；打分",
+      "kind": "word",
+      "source_page": 111
+    },
+    {
+      "id": "u7-national",
+      "unit": "U7",
+      "en": "national",
+      "zh": "国家的；民族的",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-found",
+      "unit": "U7",
+      "en": "found",
+      "zh": "创建；创立",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-meaningful",
+      "unit": "U7",
+      "en": "meaningful",
+      "zh": "有意义的；重要的",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-make-a-wish",
+      "unit": "U7",
+      "en": "make a wish",
+      "zh": "许愿",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-celebration",
+      "unit": "U7",
+      "en": "celebration",
+      "zh": "庆典；庆祝活动",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-post",
+      "unit": "U7",
+      "en": "post",
+      "zh": "帖子；邮政；邮寄；发布",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-contact",
+      "unit": "U7",
+      "en": "contact",
+      "zh": "联系；接触",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-symbol",
+      "unit": "U7",
+      "en": "symbol",
+      "zh": "象征；符号",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-take-a-photo",
+      "unit": "U7",
+      "en": "take a photo",
+      "zh": "拍照",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-village",
+      "unit": "U7",
+      "en": "village",
+      "zh": "村庄；村镇",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-grow",
+      "unit": "U7",
+      "en": "grow",
+      "zh": "成长；长大；增长",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-blow",
+      "unit": "U7",
+      "en": "blow",
+      "zh": "吹；刮",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-blow-out",
+      "unit": "U7",
+      "en": "blow out",
+      "zh": "吹灭",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-enjoy",
+      "unit": "U7",
+      "en": "enjoy",
+      "zh": "享受……的乐趣；喜欢",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-height",
+      "unit": "U7",
+      "en": "height",
+      "zh": "身高；高度",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-later",
+      "unit": "U7",
+      "en": "later",
+      "zh": "以后；后来",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-next-time",
+      "unit": "U7",
+      "en": "next time",
+      "zh": "下次",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-whom",
+      "unit": "U7",
+      "en": "whom",
+      "zh": "谁；什么人",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-william-shakespeare",
+      "unit": "U7",
+      "en": "William Shakespeare",
+      "zh": "威廉·莎士比亚",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-florence-nightingale",
+      "unit": "U7",
+      "en": "Florence Nightingale",
+      "zh": "弗洛伦斯·南丁格尔",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-national-day",
+      "unit": "U7",
+      "en": "National Day",
+      "zh": "国庆节",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-cpc-founding-day",
+      "unit": "U7",
+      "en": "CPC Founding Day",
+      "zh": "中国共产党建党纪念日",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-pla-day",
+      "unit": "U7",
+      "en": "PLA Day",
+      "zh": "中国人民解放军建军节",
+      "kind": "phrase",
+      "source_page": 112
+    },
+    {
+      "id": "u7-judy",
+      "unit": "U7",
+      "en": "Judy",
+      "zh": "朱迪",
+      "kind": "word",
+      "source_page": 112
+    },
+    {
+      "id": "u7-clark",
+      "unit": "U7",
+      "en": "Clark",
+      "zh": "克拉克",
+      "kind": "word",
+      "source_page": 112
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "week_id": "demo-G7-U3-W2",
+  "unit_title": "Unit 3 · My School",
+  "week_label": "U3 · 第 2 周",
+  "edition_note": "七年级上册 · 人教版主题演示；下周预置草案，尚未核验 2026 版教材",
+  "source_status": "demo",
+  "source_reference": "项目原创的 U3 后半段与单元复习演示，不是教材原句。Section A/B 进度仅为编排建议，正式发布前请按实际教材与授课进度调整。",
+  "focus_summary": "读懂校园介绍，再把自己的校园说清楚。",
+  "targets": [
+    "读懂校园介绍中的地点和位置关系",
+    "用 There be 句型提问并作简短回答",
+    "区分本周情境中的 some 和 any",
+    "连贯地介绍一个校园角落"
+  ],
+  "study_plan": {
+    "study_week": 9,
+    "textbook_progress": "U3 · Section B 与单元复习，校园介绍（示例进度）",
+    "knowledge_points": [
+      "校园介绍阅读",
+      "There be 问答",
+      "some / any 巩固",
+      "between ... and ..."
+    ]
+  },
+  "stage1_base": [
+    {
+      "id": "w2_s1_q1",
+      "type": "choice",
+      "tag": "校园地点词块",
+      "prompt": "We play football on the ______.\n我们在运动场踢足球。",
+      "options": ["dining hall", "sports field", "library", "classroom"],
+      "answer": "sports field",
+      "scaffold_hint": "play football 是踢足球。哪一个地点是室外的运动场？",
+      "explanation": "sports field 表示‘运动场’。这里 on the sports field 表示‘在运动场上’。",
+      "source_note": "原创演示 · 下周预置，待教师核验"
+    },
+    {
+      "id": "w2_s1_q2",
+      "type": "choice",
+      "tag": "校园介绍阅读",
+      "prompt": "There is a library in our school. It is next to the art building.\nWhere is the library?",
+      "options": [
+        "Across from the gym.",
+        "In the dining hall.",
+        "Next to the art building.",
+        "In front of the classroom."
+      ],
+      "answer": "Next to the art building.",
+      "scaffold_hint": "第二句的 It 指图书馆。找一找，It is 后面是哪一个位置？",
+      "explanation": "第二句直接说明图书馆紧挨着艺术楼。阅读时先找到问题里的地点，再看它的位置。",
+      "source_note": "原创短文 · 非教材摘录，待教师核验"
+    },
+    {
+      "id": "w2_s1_q3",
+      "type": "cloze",
+      "tag": "between 词块",
+      "prompt": "图书馆在体育馆和食堂之间。",
+      "segments": ["The library is ", " the gym ", " the dining hall."],
+      "options": [
+        ["between", "under", "on"],
+        ["and", "but", "or"]
+      ],
+      "answer": ["between", "and"],
+      "scaffold_hint": "‘在两者之间’是一个搭配。先找 between，再找和它成对出现的词。",
+      "explanation": "between A and B 表示‘在 A 和 B 之间’。这里两处地点分别是体育馆和食堂。",
+      "source_note": "原创演示 · 下周预置，待教师核验"
+    },
+    {
+      "id": "w2_s1_q4",
+      "type": "cloze",
+      "tag": "There be 简短回答",
+      "prompt": "学校里有图书馆吗？有。",
+      "segments": ["", " there a library in your school? Yes, there ", "."],
+      "options": [
+        ["Is", "Are", "Do"],
+        ["is", "are", "do"]
+      ],
+      "answer": ["Is", "is"],
+      "scaffold_hint": "a library 是一座图书馆。问题开头与回答末尾，都选表示单个东西的那个词。",
+      "explanation": "问一座图书馆有没有，用 Is there；肯定回答是 Yes, there is.。",
+      "source_note": "原创演示 · 下周预置，待教师核验"
+    }
+  ],
+  "stage2_grammar": [
+    {
+      "id": "w2_s2_q1",
+      "type": "choice",
+      "tag": "There be 问句",
+      "prompt": "______ there any books on the desk?",
+      "options": ["Is", "Are", "Have", "Has"],
+      "answer": "Are",
+      "scaffold_hint": "看 books，末尾的 s 告诉你不止一本。问‘有没有多本书’，该用 Is 还是 Are？",
+      "explanation": "books 是复数，问有没有用 Are there。这里不用表示‘拥有’的 Have 或 Has。",
+      "source_note": "原创演示 · 下周预置，待教师核验"
+    },
+    {
+      "id": "w2_s2_q2",
+      "type": "choice",
+      "tag": "some / any 巩固",
+      "prompt": "There are ______ books on the desk.\n桌子上有一些书。这是普通的肯定陈述。",
+      "options": ["a", "an", "some", "any"],
+      "answer": "some",
+      "scaffold_hint": "这里在告诉别人‘有一些’，没有提问，也没有否定。哪个词最适合普通的肯定句？",
+      "explanation": "这个普通肯定句中用 some 表示‘一些’。不要把它扩大成所有肯定句都不能用 any 的规则。",
+      "source_note": "原创演示 · 下周预置，待教师核验"
+    },
+    {
+      "id": "w2_s2_q3",
+      "type": "choice",
+      "tag": "There be 简短回答",
+      "prompt": "Are there any lockers in the classroom?\nNo, there ______.",
+      "options": ["isn't", "aren't", "don't", "doesn't"],
+      "answer": "aren't",
+      "scaffold_hint": "问题以 Are there 开头。否定回答也请 are 来帮忙，再给它加上 not。",
+      "explanation": "Are there ...? 的否定简短回答是 No, there aren't.。aren't 是 are not 的缩写。",
+      "source_note": "原创演示 · 下周预置，待教师核验"
+    },
+    {
+      "id": "w2_s2_q4",
+      "type": "choice",
+      "tag": "校园介绍阅读",
+      "prompt": "The gym is between the library and the dining hall. The art building is next to the gym.\nWhich building is next to the gym?",
+      "options": [
+        "The art building.",
+        "The classroom.",
+        "The school hall.",
+        "The teachers' building."
+      ],
+      "answer": "The art building.",
+      "scaffold_hint": "这次要找 next to，不是 between。读第二句，哪个地点在体育馆旁边？",
+      "explanation": "第二句明确说明艺术楼紧挨着体育馆。先认出问题中的方位词，再回原文找对应关系。",
+      "source_note": "原创短文 · 非教材摘录，待教师核验"
+    }
+  ],
+  "stage3_challenge": {
+    "title": "介绍我喜欢的校园角落",
+    "prompt": "用 3 句话介绍一个校园角落。先用 There is / There are 说那里有什么，再用两个学过的方位词块说明位置。最后检查句首大写、句末标点和单复数。",
+    "required_keywords": [
+      "next to",
+      "across from",
+      "between",
+      "in front of",
+      "at the back of"
+    ],
+    "min_sentences": 3,
+    "target_phrases": ["There is", "There are"]
+  }
+}

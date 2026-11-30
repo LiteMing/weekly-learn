@@ -1,0 +1,49 @@
+{
+  "name": "weekly-learn",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "npm run setup && concurrently -k -n api,web -c green,blue \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "wrangler pages dev public --port 8789 --ip 127.0.0.1",
+    "dev:web": "vite --host 127.0.0.1",
+    "preview:week": "node scripts/local-preview.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "build:vps": "npm run build && node scripts/build-vps.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:vps": "playwright test -c playwright.vps.config.ts",
+    "format": "prettier --write src shared server functions tests scripts docs *.ts *.json *.md",
+    "db:migrate:local": "wrangler d1 migrations apply weekly-learn --local",
+    "db:migrate:remote": "wrangler d1 migrations apply weekly-learn --remote",
+    "deploy": "npm run build && wrangler pages deploy dist"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "pinyin-pro": "^3.29.5",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.4",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261110.1",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^22.18.10",
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^4.7.0",
+    "concurrently": "^9.2.1",
+    "esbuild": "^0.25.12",
+    "prettier": "^3.9.10",
+    "typescript": "~5.9.3",
+    "vite": "^6.3.6",
+    "vitest": "^5.1.0",
+    "wrangler": "^4.160.0"
+  }
+}

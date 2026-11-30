@@ -1,0 +1,97 @@
+/* Drag-and-drop for cloze and ordering answers. Loaded by AnswerInput.tsx, which
+   is evaluated before styles.css / experience.css, so rules that must win over
+   the themed `.app-root …` selectors carry one extra class of specificity. */
+
+/* Only tokens that can actually be dragged opt out of touch scrolling. */
+.cloze-options .word-token:not(:disabled),
+.token-bank .word-token:not(:disabled),
+.answer-slot .word-token:not(:disabled) {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* The original stays in place as a faded placeholder while its ghost moves. */
+.cloze-options .word-token.dragging,
+.token-bank .word-token.dragging,
+.answer-slot .word-token.dragging {
+  opacity: 0.35;
+}
+
+span.word-token.drag-ghost {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 1000;
+  margin: 0;
+  justify-content: center;
+  white-space: nowrap;
+  pointer-events: none;
+  border-color: var(--green);
+  box-shadow: 0 10px 24px rgb(15 23 42 / 0.2);
+}
+
+html.is-token-dragging,
+html.is-token-dragging * {
+  cursor: grabbing !important;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Drop targets */
+.cloze-question .cloze-gap.active.drop-target {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.order-question .answer-slot.drop-target {
+  border-style: solid;
+  border-color: var(--green);
+  background: var(--soft);
+}
+.order-question .token-bank.drop-target {
+  border-radius: 9px;
+  background: var(--soft);
+  box-shadow: 0 0 0 6px var(--soft);
+  outline: 1.5px dashed var(--green);
+  outline-offset: 6px;
+}
+
+/* Insertion marker beside the placed token the dragged one will land next to. */
+.answer-slot .word-token.placed {
+  position: relative;
+}
+.answer-slot .word-token.drop-before::before,
+.answer-slot .word-token.drop-after::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  width: 3px;
+  border-radius: 2px;
+  background: var(--green);
+  pointer-events: none;
+}
+.answer-slot .word-token.drop-before::before {
+  left: -6px;
+}
+.answer-slot .word-token.drop-after::after {
+  right: -6px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .order-question .answer-slot,
+  .order-question .token-bank {
+    transition:
+      background-color 0.12s ease-out,
+      border-color 0.12s ease-out;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .order-question .answer-slot,
+  .order-question .token-bank,
+  span.word-token.drag-ghost {
+    transition: none;
+    animation: none;
+  }
+}

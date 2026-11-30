@@ -1,0 +1,15 @@
+.worktrees/
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+artifacts/
+*.local
+
+# Local class materials and printed credentials contain student information.
+/其他材料/

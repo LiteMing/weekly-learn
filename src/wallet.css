@@ -1,0 +1,205 @@
+.wallet-trigger,
+.wallet-balance {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border: 1px solid #eddda7;
+  background: #fff5d8;
+  color: #76490a;
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.wallet-trigger {
+  min-width: 44px;
+  min-height: 36px;
+  padding: 0 7px;
+  border-radius: 8px;
+}
+.wallet-trigger:hover {
+  background: #ffedb7;
+}
+.wallet-trigger svg,
+.wallet-balance svg {
+  flex: none;
+}
+.app-dialog.wallet-dialog {
+  --shop-ink: #162c2a;
+  --shop-muted: #49615c;
+  --shop-line: #d8e3dc;
+  --shop-accent: #006b5e;
+  --shop-focus: #4060a4;
+  width: min(924px, calc(100% - 40px));
+  max-width: none;
+  height: min(614px, calc(100dvh - 40px));
+  max-height: none;
+  overflow: hidden;
+  border: 1px solid var(--shop-line);
+  border-radius: 16px;
+  color: var(--shop-ink);
+  background: #fcfdfa;
+}
+.wallet-dialog .dialog-surface {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+}
+.wallet-dialog .dialog-heading {
+  flex: none;
+  justify-content: flex-start;
+  gap: 2px;
+  min-height: 60px;
+  margin: 0;
+  padding: 4px 14px 4px 22px;
+  border: 0;
+}
+.wallet-dialog .dialog-heading h2 {
+  font-size: 20px;
+  white-space: nowrap;
+}
+.wallet-heading-tools {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+.wallet-balance {
+  height: 32px;
+  padding: 0 8px;
+  border-radius: 8px;
+}
+.wallet-dialog .dialog-heading .icon-button {
+  display: grid;
+  place-items: center;
+  flex: none;
+  border: 0;
+  color: var(--shop-muted);
+}
+.wallet-dialog .dialog-heading .icon-button:hover,
+.wallet-ledger-button[aria-pressed="true"] {
+  background: #eaf1ec;
+}
+.wallet-tabs {
+  flex: none;
+  display: flex;
+  gap: 24px;
+  padding: 0 22px;
+  box-shadow: inset 0 -1px var(--shop-line);
+}
+.wallet-tabs button {
+  min-height: 44px;
+  min-width: 86px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 0 8px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: var(--shop-muted);
+  font-size: 15px;
+  font-weight: 650;
+}
+.wallet-tabs button[aria-pressed="true"] {
+  color: var(--shop-accent);
+  border-bottom-color: var(--shop-accent);
+}
+.wallet-content {
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 12px 22px 20px;
+}
+.wallet-entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wallet-entries li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--shop-line);
+}
+.wallet-entries time {
+  display: block;
+  color: var(--shop-muted);
+  font-size: 12px;
+  margin-top: 3px;
+}
+.wallet-entries strong {
+  color: #805000;
+  font-variant-numeric: tabular-nums;
+}
+.wallet-more {
+  width: 100%;
+  margin-top: 12px;
+}
+.wallet-retry {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+@media (max-width: 719px) {
+  html:has(.wallet-dialog[open]) {
+    scrollbar-gutter: auto;
+  }
+  .app-dialog.wallet-dialog {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100dvh;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+  }
+  .wallet-dialog .dialog-heading {
+    min-height: 52px;
+    padding: env(safe-area-inset-top) 6px 0 16px;
+  }
+  .wallet-dialog .dialog-heading h2 {
+    font-size: 18px;
+  }
+  .wallet-tabs {
+    gap: 16px;
+    padding: 0 16px;
+  }
+  .wallet-content {
+    padding-inline: 16px;
+  }
+}
+@media (max-width: 520px) {
+  .header-inner:has(.wallet-trigger) .answer-sync-counter span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+@media (max-width: 360px) {
+  .app-root .header-inner:has(.wallet-trigger) {
+    gap: 4px;
+    padding-inline: 8px;
+  }
+  .header-inner:has(.wallet-trigger) .header-user {
+    gap: 3px;
+  }
+  .wallet-trigger {
+    padding-inline: 4px;
+    gap: 3px;
+  }
+  .wallet-trigger svg {
+    width: 14px;
+  }
+  .header-inner:has(.wallet-trigger) .brand-mark {
+    display: none;
+  }
+}

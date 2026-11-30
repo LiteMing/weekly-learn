@@ -1,0 +1,1380 @@
+import { readFileSync, writeFileSync } from "node:fs";
+
+// Original practice material for Unit 4 (Section A + Section B + all 35 U4 cards).
+const source =
+  "项目原创 U4 整单元巩固题；覆盖 Section A 与 Section B 核心词块、连词和课程安排表达，非教材逐字摘录";
+
+const check = (prompt, options, answer, explanation) => ({
+  prompt,
+  options,
+  answer,
+  explanation,
+});
+
+const support = (word_ids, reading_hint, checks) => ({
+  word_ids,
+  reading_hint,
+  checks,
+});
+
+const choice = (
+  id,
+  tag,
+  prompt,
+  options,
+  answer,
+  scaffold_hint,
+  explanation,
+  scope,
+  help,
+) => ({
+  id: `u4_${id}`,
+  type: "choice",
+  tag,
+  prompt,
+  options,
+  answer,
+  scaffold_hint,
+  explanation,
+  source_note: `${source} · ${scope}`,
+  support: help,
+});
+
+const cloze = (
+  id,
+  tag,
+  prompt,
+  segments,
+  options,
+  answer,
+  scaffold_hint,
+  explanation,
+  scope,
+  help,
+) => ({
+  id: `u4_${id}`,
+  type: "cloze",
+  tag,
+  prompt,
+  segments,
+  options,
+  answer,
+  scaffold_hint,
+  explanation,
+  source_note: `${source} · ${scope}`,
+  support: help,
+});
+
+const order = (
+  id,
+  tag,
+  prompt,
+  tokens,
+  answer,
+  scaffold_hint,
+  explanation,
+  scope,
+  help,
+) => ({
+  id: `u4_${id}`,
+  type: "order",
+  tag,
+  prompt,
+  tokens,
+  answer,
+  scaffold_hint,
+  explanation,
+  source_note: `${source} · ${scope}`,
+  support: help,
+});
+
+const week = {
+  schema_version: 1,
+  week_id: "2026-G7-U4-all-r1",
+  unit_title: "Unit 4 · My Favourite Subject",
+  week_label: "U4 · 整单元",
+  edition_note: "人教版七上 Unit 4 原创整单元巩固，待对照本班教材核定",
+  source_status: "demo",
+  source_reference: source,
+  focus_summary:
+    "先过 20 张核心词卡，说出喜欢的学科与原因，并用 and / but / because 完成连词成句与短文表达。",
+  targets: [
+    "先掌握本单元 20 个核心学科、形容词与短语词块（越过门槛后可继续刷词复习已学单元）",
+    "用 favourite、What 和 Why / Because 问答最喜欢的科目和原因",
+    "用 and、but、because 连接句子，并在连词成句中把语序排顺",
+    "结合 good at / good with / help sb with / work out 读懂并描述课程安排",
+  ],
+  learning_support: true,
+  memory_unit: "U4",
+  memory_required_count: 20,
+  memory_priority_ids: [
+    "u4-biology",
+    "u4-it",
+    "u4-geography",
+    "u4-history",
+    "u4-boring",
+    "u4-useful",
+    "u4-exciting",
+    "u4-reason",
+    "u4-remember",
+    "u4-good-at",
+    "u4-good-with",
+    "u4-number",
+    "u4-help-sb-with",
+    "u4-term",
+    "u4-work-out",
+    "u4-problem",
+    "u4-in-class",
+    "u4-in-the-future",
+    "u4-excellent",
+    "u4-scientist",
+  ],
+  study_plan: {
+    study_week: 10,
+    textbook_progress: "Unit 4 · Section A + Section B 整单元",
+    knowledge_points: [
+      "学科词汇与形容词",
+      "favourite 与 Why / Because",
+      "连词 and / but / because",
+      "AM / PM、短语与课程安排",
+    ],
+  },
+  stage1_base: [
+    choice(
+      "c1",
+      "学科：biology",
+      "We learn about plants and animals in ______ class.\n我们在生物课上认识植物和动物。",
+      ["biology", "geography", "history", "IT"],
+      "biology",
+      "plants 是植物，animals 是动物。想想哪一门课专门学它们。",
+      "biology 表示“生物学”。geography 是地理，history 是历史，IT 是信息技术。",
+      "Section A",
+      support(
+        ["u4-biology", "u4-history"],
+        "We learn about plants and animals / in biology class.\n我们学习植物和动物 / 在生物课上。",
+        [
+          check(
+            "biology 的意思是？",
+            ["生物学", "历史课"],
+            "生物学",
+            "biology 表示生物学。",
+          ),
+          check(
+            "关于动植物的学科是？",
+            ["biology", "IT"],
+            "biology",
+            "动植物属于生物课内容。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c2",
+      "学科：geography",
+      "Maps help us learn about mountains and rivers in ______.\n地图能帮我们学习地理。",
+      ["IT", "geography", "biology", "French"],
+      "geography",
+      "用到地图（maps）看山川河流，对应哪门学科？",
+      "geography 表示“地理；地理学”。IT 是信息技术，French 是法语。",
+      "Section A",
+      support(
+        ["u4-geography", "u4-french"],
+        "Maps help us / learn about mountains and rivers / in geography.\n地图帮助我们 / 学习山川河流 / 在地理课上。",
+        [
+          check(
+            "geography 的意思是？",
+            ["地理；地理学", "法语"],
+            "地理；地理学",
+            "geography 表示地理。",
+          ),
+          check(
+            "学习世界地图和河流的课是？",
+            ["geography", "biology"],
+            "geography",
+            "看地图、学山河是地理课。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c3",
+      "学科：history",
+      "We read stories about the past in ______ class.\n我们在历史课上读过去的故事。",
+      ["history", "biology", "IT", "number"],
+      "history",
+      "the past 是“过去”。学习过去发生的故事，是哪门课？",
+      "history 表示“历史；历史课”。past 表示“过去；过去的”。",
+      "Section A",
+      support(
+        ["u4-history", "u4-past"],
+        "We read stories / about the past / in history class.\n我们读故事 / 关于过去的 / 在历史课上。",
+        [
+          check(
+            "the past 的意思是？",
+            ["过去", "将来"],
+            "过去",
+            "past 表示过去。",
+          ),
+          check(
+            "讲述过去故事的科目是？",
+            ["history", "geography"],
+            "history",
+            "history 是历史课。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c4",
+      "学科：IT",
+      "We learn how to use computers in ______ class.\n我们在信息技术课上学习用电脑。",
+      ["biology", "geography", "IT", "history"],
+      "IT",
+      "computers 是电脑。哪两个大写字母代表信息技术课？",
+      "IT 是 information technology 的缩写，表示“信息技术”。",
+      "Section A",
+      support(
+        ["u4-it", "u4-biology"],
+        "We learn how to use computers / in IT class.\n我们学习如何使用电脑 / 在信息技术课上。",
+        [
+          check(
+            "IT 指的是哪门学科？",
+            ["信息技术", "生物学"],
+            "信息技术",
+            "IT 表示信息技术。",
+          ),
+          check(
+            "学使用电脑的课是？",
+            ["IT", "history"],
+            "IT",
+            "电脑相关课程是 IT。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c5",
+      "学科：French",
+      "Mike lives in Canada and he learns ______ at school.\n迈克住在加拿大，他在学校学法语。",
+      ["French", "IT", "history", "biology"],
+      "French",
+      "选项里哪一个是一种语言，而不是理科或历史课？",
+      "French 表示“法语；法国的”。加拿大不少学校会开设法语课。",
+      "Section B",
+      support(
+        ["u4-french", "u4-canada"],
+        "Mike lives in Canada / and he learns French / at school.\n迈克住在加拿大 / 他学习法语 / 在学校。",
+        [
+          check(
+            "French 的意思是？",
+            ["法语；法国的", "加拿大"],
+            "法语；法国的",
+            "French 表示法语或法国的。",
+          ),
+          check(
+            "Canada 的意思是？",
+            ["加拿大", "法语"],
+            "加拿大",
+            "Canada 是加拿大。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c6",
+      "形容词：useful",
+      "English helps us talk with people around the world. It is very ______.\n英语很有用。",
+      ["boring", "useful", "past", "both"],
+      "useful",
+      "前面说英语能帮我们和世界交流，这里需要表示“有用的”词。",
+      "useful 表示“有用的；有益的”。boring 是“乏味的”，和句意相反。",
+      "Section A",
+      support(
+        ["u4-useful", "u4-boring"],
+        "English helps us talk. / It is very useful.\n英语帮助我们交流。/ 它非常有用。",
+        [
+          check(
+            "useful 的意思是？",
+            ["有用的；有益的", "乏味的"],
+            "有用的；有益的",
+            "useful 表示有用的。",
+          ),
+          check(
+            "能帮上大忙的学科是？",
+            ["useful", "boring"],
+            "useful",
+            "能帮上忙说明很有用。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c7",
+      "形容词：boring",
+      "Tim does not like the long talk because he thinks it is ______.\n蒂姆觉得这段长发言很乏味。",
+      ["exciting", "useful", "excellent", "boring"],
+      "boring",
+      "Tim 不喜欢（does not like），说明他对这段发言的感受偏向负面的“无聊”。",
+      "boring 表示“乏味的；令人厌烦的”。exciting 是令人激动的，useful 是有用的。",
+      "Section A",
+      support(
+        ["u4-boring", "u4-exciting"],
+        "Tim does not like it / because he thinks it is boring.\n蒂姆不喜欢它 / 因为他觉得很乏味。",
+        [
+          check(
+            "boring 的意思是？",
+            ["乏味的；令人厌烦的", "令人激动的"],
+            "乏味的；令人厌烦的",
+            "boring 表示乏味的。",
+          ),
+          check(
+            "不喜欢长发言时，常觉得它很？",
+            ["boring", "exciting"],
+            "boring",
+            "觉得乏味才会不想听。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c8",
+      "形容词：exciting",
+      "The science game is so ______! Every student wants to join it.\n这个科学游戏太令人激动了！",
+      ["boring", "past", "exciting", "magic"],
+      "exciting",
+      "每个同学都想参加，说明这个游戏“让人很兴奋”。",
+      "exciting 表示“令人激动的；使人兴奋的”。",
+      "Section A",
+      support(
+        ["u4-exciting", "u4-useful"],
+        "The science game is so exciting! / Every student wants to join it.\n科学游戏太令人激动了！/ 每个同学都想参加。",
+        [
+          check(
+            "exciting 的意思是？",
+            ["令人激动的；使人兴奋的", "有用的"],
+            "令人激动的；使人兴奋的",
+            "exciting 表示令人激动的。",
+          ),
+          check(
+            "大家都抢着参加，说明游戏很？",
+            ["exciting", "boring"],
+            "exciting",
+            "吸引大家的是令人激动的活动。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c9",
+      "形容词：excellent",
+      "Ms Baker is a(n) ______ teacher. Everyone in class likes her lessons.\n贝克老师是一位非常优秀的老师。",
+      ["boring", "excellent", "past", "future"],
+      "excellent",
+      "全班同学都喜欢她的课，要用夸赞老师“非常优秀”的词。",
+      "excellent 表示“优秀的；极好的”。前面用 an，也符合元音音素开头。",
+      "Section B",
+      support(
+        ["u4-excellent", "u4-baker"],
+        "Ms Baker / is an excellent teacher.\n贝克老师 / 是一位优秀的老师。",
+        [
+          check(
+            "excellent 的意思是？",
+            ["优秀的；极好的", "过去的"],
+            "优秀的；极好的",
+            "excellent 表示优秀的。",
+          ),
+          check(
+            "全班都喜欢她的课，说明她是位 ______ teacher。",
+            ["excellent", "boring"],
+            "excellent",
+            "大家都喜欢说明非常优秀。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c10",
+      "Why 与 Because 问答",
+      "— ______ do you like maths?\n— Because I am good with numbers.",
+      ["What", "Who", "Why", "Where"],
+      "Why",
+      "看答句开头的 Because（因为）。问原因要用哪个疑问词？",
+      "回答用 Because ... 说明理由，提问时用 Why ...?。",
+      "Section A",
+      support(
+        ["u4-reason", "u4-number"],
+        "Why do you like maths? / Because I am good with numbers.\n你为什么喜欢数学？/ 因为我善于应付数字。",
+        [
+          check(
+            "听到答句用 Because 开头，问句该用？",
+            ["Why", "What"],
+            "Why",
+            "Why 用来询问原因，常与 Because 搭配。",
+          ),
+          check(
+            "reason 的意思是？",
+            ["原因；理由", "数字"],
+            "原因；理由",
+            "reason 表示原因。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c11",
+      "短语：good with",
+      "Binbin is ______ numbers, so maths is easy for him.\n彬彬很擅长应付数字。",
+      ["good with", "in class", "work out", "in the future"],
+      "good with",
+      "前面有 is，横线后是 numbers。表示“善于应付……的”用哪个短语？",
+      "be good with 表示“善于应付……的；对……有办法”，如 good with numbers / children。",
+      "Section A",
+      support(
+        ["u4-good-with", "u4-number"],
+        "Binbin is / good with numbers.\n彬彬 / 善于应付数字。",
+        [
+          check(
+            "good with 的意思是？",
+            ["善于应付……的", "在课堂上"],
+            "善于应付……的",
+            "good with 表示善于应付、擅长和某类事物打交道。",
+          ),
+          check(
+            "number 的意思是？",
+            ["数字；号码", "原因"],
+            "数字；号码",
+            "number 表示数字或号码。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c12",
+      "短语：good at",
+      "Lucy plays the piano well. She is ______ music.\n露西擅长音乐。",
+      ["good at", "good with", "help with", "past"],
+      "good at",
+      "前面有 is，说她钢琴弹得好、擅长某一门学科或技能，用哪个搭配？",
+      "be good at 表示“擅长……”，后面可直接跟名词（如 music）或动词 -ing 形式。",
+      "Section A",
+      support(
+        ["u4-good-at", "u4-instrument"],
+        "She is good at music.\n她擅长音乐。",
+        [
+          check(
+            "good at 的意思是？",
+            ["擅长", "将来"],
+            "擅长",
+            "good at 表示擅长。",
+          ),
+          check(
+            "表示“擅长英语”，英文是？",
+            ["good at English", "in class English"],
+            "good at English",
+            "学科前说擅长用 be good at。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c13",
+      "短语：help sb with",
+      "My classmate often helps me ______ my geography homework.\n同学经常帮我辅导地理作业。",
+      ["with", "for", "past", "as"],
+      "with",
+      "help someone ______ something 是固定搭配，表示“帮某人做某事”。",
+      "help sb with sth 表示“帮助某人做某事”。这里 help me with my homework 表示帮我做作业。",
+      "Section A",
+      support(
+        ["u4-help-sb-with", "u4-geography"],
+        "My classmate helps me / with my geography homework.\n我同学帮我 / 辅导地理作业。",
+        [
+          check(
+            "help sb with 的意思是？",
+            ["帮助某人做某事", "计算出"],
+            "帮助某人做某事",
+            "help sb with 表示帮助某人做某事。",
+          ),
+          check(
+            "帮我学英语：help me ______ English。",
+            ["with", "past"],
+            "with",
+            "help me with ... 之间用介词 with。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c14",
+      "词汇：reason",
+      "What is the ______ why you love biology?\n你喜欢生物的原因是什么？",
+      ["term", "reason", "singer", "number"],
+      "reason",
+      "后面跟着 why you love biology（为什么喜欢生物），横线处填“原因”。",
+      "reason 表示“原因；理由”。the reason why ... 表示“……的原因”。",
+      "Section A",
+      support(
+        ["u4-reason", "u4-biology"],
+        "What is the reason / why you love biology?\n你喜欢生物的原因 / 是什么？",
+        [
+          check(
+            "reason 的意思是？",
+            ["原因；理由", "学期"],
+            "原因；理由",
+            "reason 表示原因或理由。",
+          ),
+          check(
+            "问别人喜欢某个科目的理由，核心词是？",
+            ["reason", "singer"],
+            "reason",
+            "询问理由对应 reason。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c15",
+      "词汇：remember",
+      "It is easy to ______ new words when we use them in class.\n在课堂上使用新词很容易记住。",
+      ["remember", "past", "boring", "problem"],
+      "remember",
+      "to 后面需要一个表示“记住”的动作词。",
+      "remember 表示“记住；记起”。in class 表示“在课堂上”。",
+      "Section A",
+      support(
+        ["u4-remember", "u4-in-class"],
+        "It is easy / to remember new words / in class.\n在课堂上使用新词 / 很容易记住。",
+        [
+          check(
+            "remember 的意思是？",
+            ["记住；记起", "解决"],
+            "记住；记起",
+            "remember 表示记住。",
+          ),
+          check(
+            "in class 的意思是？",
+            ["在课堂上", "在将来"],
+            "在课堂上",
+            "in class 表示在课堂上。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c16",
+      "时间：AM 与 PM",
+      "Our first class starts at 8:00 ______ in the morning.\n我们第一节课早上 8 点开始。",
+      ["PM", "AM", "past", "term"],
+      "AM",
+      "in the morning 提示是上午。上午用 AM 还是 PM？",
+      "AM（也写作 a.m.）表示“上午”，PM（也写作 p.m.）表示“下午；午后”。",
+      "Section B",
+      support(
+        ["u4-am", "u4-pm"],
+        "starts at 8:00 AM / in the morning.\n早上 8 点 / 开始。",
+        [
+          check(
+            "AM 表示什么时间段？",
+            ["上午", "下午"],
+            "上午",
+            "AM 表示上午。",
+          ),
+          check(
+            "下午三点写作？",
+            ["3:00 PM", "3:00 AM"],
+            "3:00 PM",
+            "下午用 PM。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c17",
+      "词汇：problem",
+      "This maths ______ is hard, but I feel happy when I work it out.\n这道数学难题很难，但算出来我很开心。",
+      ["instrument", "problem", "singer", "life"],
+      "problem",
+      "后面说 work it out（把它算出来、解决它），所以前面是“难题”。",
+      "problem 表示“难题；困难”。work out 表示“计算出；解决”。",
+      "Section B",
+      support(
+        ["u4-problem", "u4-work-out"],
+        "This maths problem is hard, / but I work it out.\n这道数学题很难，/ 但我把它算出来了。",
+        [
+          check(
+            "problem 的意思是？",
+            ["难题；困难", "乐器"],
+            "难题；困难",
+            "problem 表示难题。",
+          ),
+          check(
+            "work out 的意思是？",
+            ["计算出；解决", "帮助"],
+            "计算出；解决",
+            "work out 表示计算出或解决。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c18",
+      "词汇：instrument",
+      "We can learn to play different ______ in music class, like the guitar.\n音乐课上我们可以学演奏不同的乐器。",
+      ["instruments", "problems", "numbers", "terms"],
+      "instruments",
+      "music class 和 guitar（吉他）都提示这是用来演奏的“乐器”。",
+      "instrument 表示“乐器；器械；工具”；different 后可跟复数 instruments。",
+      "Section B",
+      support(
+        ["u4-instrument", "u4-singer"],
+        "learn to play / different instruments / in music class.\n学习演奏 / 不同的乐器 / 在音乐课上。",
+        [
+          check(
+            "instrument 的意思是？",
+            ["乐器；器械", "歌手"],
+            "乐器；器械",
+            "instrument 是乐器。",
+          ),
+          check(
+            "singer 的意思是？",
+            ["歌手", "科学家"],
+            "歌手",
+            "singer 是歌手。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c19",
+      "词汇：scientist",
+      "Mike likes biology very much. He wants to be a ______ in the future.\n他将来想成为一名科学家。",
+      ["singer", "scientist", "geography", "reason"],
+      "scientist",
+      "因为很喜欢生物（science 科学类学科），他想当哪种职业？",
+      "scientist 表示“科学家”。in the future 表示“将来；未来”。",
+      "Section B",
+      support(
+        ["u4-scientist", "u4-in-the-future"],
+        "He wants to be a scientist / in the future.\n他想成为一名科学家 / 在将来。",
+        [
+          check(
+            "scientist 的意思是？",
+            ["科学家", "歌手"],
+            "科学家",
+            "scientist 表示科学家。",
+          ),
+          check(
+            "in the future 的意思是？",
+            ["将来；未来", "在课堂上"],
+            "将来；未来",
+            "in the future 表示将来、未来。",
+          ),
+        ],
+      ),
+    ),
+    choice(
+      "c20",
+      "Section B：课程信息阅读",
+      "Mike Davis has maths, music, French, and IT this term. His favourite subject is music.\nWhat subject does Mike have this term?",
+      ["Biology.", "History.", "French.", "Geography."],
+      "French.",
+      "回看第一句列出的四门学科：maths、music、French 和 IT。",
+      "短文直接提到 Mike 这学期有 maths、music、French 和 IT，没有提到 biology、history 或 geography。",
+      "Section B",
+      support(
+        ["u4-mike", "u4-davis", "u4-term"],
+        "Mike Davis has maths, music, French, and IT / this term.\n迈克·戴维斯有数学、音乐、法语和信息技术课 / 这学期。",
+        [
+          check(
+            "term 的意思是？",
+            ["学期", "问题"],
+            "学期",
+            "this term 表示这学期。",
+          ),
+          check(
+            "短文中直接出现了哪门课？",
+            ["French", "Biology"],
+            "French",
+            "原文第一句包含 French。",
+          ),
+        ],
+      ),
+    ),
+  ],
+  stage2_grammar: [
+    cloze(
+      "g1",
+      "favourite 句型",
+      "我最喜欢的科目是生物。",
+      ["My ", " subject is ", "."],
+      [
+        ["favourite", "boring", "past"],
+        ["biology", "number", "term"],
+      ],
+      ["favourite", "biology"],
+      "“最喜欢的”是 favourite，“生物”是 biology。",
+      "My favourite subject is biology. 先说 My favourite subject，再接喜欢的科目名称。",
+      "Section A",
+      support(
+        ["u4-biology"],
+        "My favourite subject / is biology.\n我最喜欢的科目 / 是生物。",
+        [
+          check(
+            "表示“我最喜欢的学科”：My ______ subject",
+            ["favourite", "boring"],
+            "favourite",
+            "favourite 表示最喜欢的。",
+          ),
+          check(
+            "“生物”对应的词是？",
+            ["biology", "history"],
+            "biology",
+            "biology 表示生物。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g2",
+      "连词 because",
+      "我喜欢地理，因为它对我很有用。",
+      ["I like geography ", " it is very ", " to me."],
+      [
+        ["because", "but", "as"],
+        ["useful", "boring", "past"],
+      ],
+      ["because", "useful"],
+      "后半句在讲喜欢地理的原因，“因为”用 because，“有用的”用 useful。",
+      "because 用来引出原因；useful 表示“有用的”。",
+      "Section A",
+      support(
+        ["u4-geography", "u4-useful"],
+        "I like geography / because it is very useful.\n我喜欢地理 / 因为它很有用。",
+        [
+          check(
+            "后面在说理由，用哪个连接词？",
+            ["because", "but"],
+            "because",
+            "说明原因用 because。",
+          ),
+          check(
+            "useful 的意思是？",
+            ["有用的", "乏味的"],
+            "有用的",
+            "useful 表示有用的。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g3",
+      "连词 but 与 good at",
+      "我喜欢信息技术，但我不擅长地理。",
+      ["I like IT, ", " I am not good ", " geography."],
+      [
+        ["but", "because", "and"],
+        ["at", "with", "in"],
+      ],
+      ["but", "at"],
+      "前面喜欢、后面说“不擅长”，意思转折要用 but；表示“擅长某科”用 good at。",
+      "but 连接意思转折的两句话；be good at 表示“擅长”。",
+      "Section A",
+      support(
+        ["u4-it", "u4-good-at"],
+        "I like IT, / but I am not good at geography.\n我喜欢信息技术，/ 但我不擅长地理。",
+        [
+          check(
+            "前后意思转折，选哪个词？",
+            ["but", "because"],
+            "but",
+            "转折关系用 but。",
+          ),
+          check(
+            "表示“擅长地理”用 good ______ geography。",
+            ["at", "past"],
+            "at",
+            "be good at 是固定搭配。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g4",
+      "连词 and 与 term",
+      "这学期我们有生物学和历史课。",
+      ["We have biology ", " history this ", "."],
+      [
+        ["and", "but", "because"],
+        ["term", "life", "past"],
+      ],
+      ["and", "term"],
+      "两门学科并列列举用 and；“这学期”是 this term。",
+      "and 连接并列的事物；this term 表示“这学期”。",
+      "Section A",
+      support(
+        ["u4-biology", "u4-term"],
+        "We have biology and history / this term.\n我们有生物和历史课 / 这学期。",
+        [
+          check(
+            "并列说出两门学科用？",
+            ["and", "but"],
+            "and",
+            "并列关系用 and。",
+          ),
+          check(
+            "this term 表示？",
+            ["这学期", "这个号码"],
+            "这学期",
+            "term 是学期。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g5",
+      "and 与 because 并用",
+      "我喜欢生物和音乐，因为它们令人激动。",
+      ["I like biology ", " music ", " they are exciting."],
+      [
+        ["and", "but", "or"],
+        ["because", "but", "past"],
+      ],
+      ["and", "because"],
+      "前面并列两个学科用 and；后面给出喜欢的原因用 because。",
+      "and 连接并列的 biology 和 music；because 引出原因。",
+      "Section A",
+      support(
+        ["u4-biology", "u4-exciting"],
+        "I like biology and music / because they are exciting.\n我喜欢生物和音乐 / 因为它们令人激动。",
+        [
+          check(
+            "连接两个都喜欢的科目，用？",
+            ["and", "but"],
+            "and",
+            "两个都包含用 and。",
+          ),
+          check(
+            "后面接着写原因，用？",
+            ["because", "and"],
+            "because",
+            "讲原因用 because。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g6",
+      "but 与 work out",
+      "数学有时枯燥，但能帮我们解决生活里的难题。",
+      ["Maths can be boring, ", " it helps us work ", " problems in life."],
+      [
+        ["but", "because", "and"],
+        ["out", "in", "past"],
+      ],
+      ["but", "out"],
+      "先说 boring，再说很有帮助，语义转折用 but；“算出、解决”是 work out。",
+      "but 表转折；work out problems 表示“解决难题”。",
+      "Section B",
+      support(
+        ["u4-work-out", "u4-problem"],
+        "Maths can be boring, / but it helps us work out problems.\n数学可能有些乏味，/ 但它帮我们解决难题。",
+        [
+          check(
+            "work out 的意思是？",
+            ["计算出；解决", "帮助某人"],
+            "计算出；解决",
+            "work out 表示解决或算出。",
+          ),
+          check(
+            "先说有点无聊、再说能解决问题，中间用？",
+            ["but", "because"],
+            "but",
+            "前后意思转折用 but。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g7",
+      "What 与学科",
+      "你最喜欢的科目是什么？我最喜欢法语。",
+      ["— ", " is your favourite subject? — I like ", " best."],
+      [
+        ["What", "Why", "Who"],
+        ["French", "AM", "past"],
+      ],
+      ["What", "French"],
+      "问“最喜欢哪一门/什么科目”用 What；回答里的语言科目是 French。",
+      "What is your favourite subject? 是询问最喜欢学科的核心句型。",
+      "Section A",
+      support(
+        ["u4-french", "u4-reason"],
+        "What is your favourite subject? / I like French best.\n你最喜欢的科目是什么？/ 我最喜欢法语。",
+        [
+          check(
+            "问“是什么科目”用哪个词？",
+            ["What", "Why"],
+            "What",
+            "询问“什么”用 What。",
+          ),
+          check(
+            "哪个词表示一种学科/语言？",
+            ["French", "AM"],
+            "French",
+            "French 是法语。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g8",
+      "Why 与 Because 完整句",
+      "她为什么喜欢音乐课？因为她想学一种乐器。",
+      ["— ", " does she like music? — ", " she wants to learn an instrument."],
+      [
+        ["Why", "What", "Who"],
+        ["Because", "But", "And"],
+      ],
+      ["Why", "Because"],
+      "第一空问原因用 Why；第二空回答原因用 Because。",
+      "Why 问原因，Because 答原因，注意句首首字母都大写。",
+      "Section B",
+      support(
+        ["u4-instrument", "u4-reason"],
+        "Why does she like music? / Because she wants to learn an instrument.\n她为什么喜欢音乐？/ 因为她想学一种乐器。",
+        [
+          check(
+            "问“为什么”用？",
+            ["Why", "What"],
+            "Why",
+            "Why 用来问为什么。",
+          ),
+          check(
+            "回答“因为……”用？",
+            ["Because", "But"],
+            "Because",
+            "Because 表示因为。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g9",
+      "good with 与 problems",
+      "他善于应付数字，能算出难题。",
+      ["He is good ", " numbers and can work out hard ", "."],
+      [
+        ["with", "at", "in"],
+        ["problems", "singers", "terms"],
+      ],
+      ["with", "problems"],
+      "“善于和数字打交道”用 good with numbers；work out 后面配“难题” problems。",
+      "be good with numbers 表示善于应付数字；hard problems 是难题。",
+      "Section B",
+      support(
+        ["u4-good-with", "u4-number"],
+        "He is good with numbers / and can work out hard problems.\n他善于应付数字 / 并能算出难题。",
+        [
+          check(
+            "“善于应付数字”是？",
+            ["good with numbers", "good for numbers"],
+            "good with numbers",
+            "固定搭配为 be good with numbers。",
+          ),
+          check(
+            "hard ______ 表示“很难的题目/难题”？",
+            ["problems", "terms"],
+            "problems",
+            "problem 表示难题。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g10",
+      "help sb with 与 in class",
+      "我的同学在课堂上帮助我学习地理。",
+      ["My classmate helps me ", " geography ", " class."],
+      [
+        ["with", "at", "past"],
+        ["in", "on", "to"],
+      ],
+      ["with", "in"],
+      "help sb with sth 是“帮某人做某事”；“在课堂上”是 in class。",
+      "helps me with geography 表示帮我学地理；in class 表示在课堂上。",
+      "Section A",
+      support(
+        ["u4-help-sb-with", "u4-in-class"],
+        "helps me with geography / in class.\n帮我学地理 / 在课堂上。",
+        [
+          check(
+            "“在某件事上帮助我”用 help me ______。",
+            ["with", "past"],
+            "with",
+            "help sb with 是固定搭配。",
+          ),
+          check(
+            "“在课堂上”英文是？",
+            ["in class", "to class"],
+            "in class",
+            "固定词块是 in class。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g11",
+      "AM 与 PM",
+      "上午九点到下午四点，我们在学校学习。",
+      ["From 9:00 ", " to 4:00 ", ", we study at school."],
+      [
+        ["AM", "PM", "as"],
+        ["PM", "AM", "past"],
+      ],
+      ["AM", "PM"],
+      "前面 9:00 是上午，后面 4:00 是下午。",
+      "9:00 AM 是上午九点，4:00 PM 是下午四点。",
+      "Section B",
+      support(
+        ["u4-am", "u4-pm"],
+        "From 9:00 AM to 4:00 PM\n从上午 9:00 到下午 4:00",
+        [
+          check(
+            "上午 9 点配？",
+            ["AM", "PM"],
+            "AM",
+            "AM 表示上午。",
+          ),
+          check(
+            "下午 4 点配？",
+            ["PM", "AM"],
+            "PM",
+            "PM 表示下午。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g13",
+      "as 与 singer",
+      "迈克作为班上的小歌手非常优秀。",
+      ["Mike is excellent ", " a young ", " in our class."],
+      [
+        ["as", "past", "both"],
+        ["singer", "problem", "number"],
+      ],
+      ["as", "singer"],
+      "“作为”用 as；“歌手”是 singer。",
+      "as 表示“作为”；young singer 表示年轻歌手。",
+      "Section B",
+      support(
+        ["u4-as", "u4-singer"],
+        "Mike is excellent / as a young singer.\n迈克很优秀 / 作为一名小歌手。",
+        [
+          check(
+            "as 在这句话里的意思是？",
+            ["作为", "过去"],
+            "作为",
+            "as 表示“作为”。",
+          ),
+          check(
+            "singer 的意思是？",
+            ["歌手", "乐器"],
+            "歌手",
+            "singer 表示歌手。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g14",
+      "scientist 与 future",
+      "我希望将来成为一名科学家。",
+      ["I want to be a ", " in the ", "."],
+      [
+        ["scientist", "singer", "history"],
+        ["future", "past", "term"],
+      ],
+      ["scientist", "future"],
+      "“科学家”是 scientist；“将来”是 in the future。",
+      "scientist 表示科学家；in the future 表示“将来；未来”。",
+      "Section B",
+      support(
+        ["u4-scientist", "u4-future", "u4-in-the-future"],
+        "I want to be a scientist / in the future.\n我想成为一名科学家 / 在将来。",
+        [
+          check(
+            "future 的意思是？",
+            ["将来；未来", "过去"],
+            "将来；未来",
+            "future 表示将来。",
+          ),
+          check(
+            "想当“科学家”，要选？",
+            ["scientist", "history"],
+            "scientist",
+            "scientist 是科学家。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g15",
+      "magic 与 life",
+      "科学像魔法一样，让我们的生活变得更好。",
+      ["Science feels like ", " and makes our ", " better."],
+      [
+        ["magic", "boring", "past"],
+        ["life", "number", "reason"],
+      ],
+      ["magic", "life"],
+      "“魔法”是 magic；“生活”是 life。",
+      "magic 表示“魔法”；our life 表示“我们的生活”。",
+      "Section B",
+      support(
+        ["u4-magic", "u4-life"],
+        "Science feels like magic / and makes our life better.\n科学就像魔法 / 让我们的生活更好。",
+        [
+          check(
+            "magic 的意思是？",
+            ["魔法；有魔力的", "乏味的"],
+            "魔法；有魔力的",
+            "magic 表示魔法。",
+          ),
+          check(
+            "life 的意思是？",
+            ["生活；生命", "数字"],
+            "生活；生命",
+            "life 表示生活。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g16",
+      "both 的用法",
+      "历史和地理都很有用。",
+      ["", " history and geography are ", "."],
+      [
+        ["Both", "Past", "Future"],
+        ["useful", "boring", "hard"],
+      ],
+      ["Both", "useful"],
+      "“两者都”用 Both A and B；后面用“有用的” useful。",
+      "Both ... and ... 表示“……和……两者都”；两个学科一起作主语，后面用 are。",
+      "Section B",
+      support(
+        ["u4-both", "u4-history"],
+        "Both history and geography / are useful.\n历史和地理两者都 / 很有用。",
+        [
+          check(
+            "both 的意思是？",
+            ["两个；两个都", "过去"],
+            "两个；两个都",
+            "both 表示两者都。",
+          ),
+          check(
+            "说这两门课都很“有用”：are ______。",
+            ["useful", "boring"],
+            "useful",
+            "useful 表示有用的。",
+          ),
+        ],
+      ),
+    ),
+    cloze(
+      "g17",
+      "in class 与 remember",
+      "我们在课堂上认真听讲，就能记住重点。",
+      ["We listen carefully ", " class so we can ", " well."],
+      [
+        ["in", "past", "as"],
+        ["remember", "problem", "future"],
+      ],
+      ["in", "remember"],
+      "“在课堂上”用 in class；can 后面跟动词原形“记住” remember。",
+      "in class 表示在课堂上；can remember 表示能够记住。",
+      "Section B",
+      support(
+        ["u4-in-class", "u4-remember"],
+        "listen carefully in class / so we can remember well.\n在课堂上认真听 / 这样就能记得牢。",
+        [
+          check(
+            "in class 表示？",
+            ["在课堂上", "将来"],
+            "在课堂上",
+            "in class 表示在课堂上。",
+          ),
+          check(
+            "remember 表示？",
+            ["记住；记起", "计算"],
+            "记住；记起",
+            "remember 表示记住。",
+          ),
+        ],
+      ),
+    ),
+    order(
+      "o1",
+      "连词成句：最喜欢的学科",
+      "把词块排成一句完整问句：你这学期最喜欢的科目是什么？",
+      ["subject", "What is", "this term?", "your favourite"],
+      ["What is", "your favourite", "subject", "this term?"],
+      "先找句首疑问词 What is，再接 your favourite subject，最后放时间短语 this term?。",
+      "询问最喜欢的学科常用 What is your favourite subject ...?，时间词块 this term 放在句末。",
+      "Section A",
+      support(
+        ["u4-term", "u4-reason"],
+        "What is / your favourite subject / this term?\n是什么 / 你最喜欢的科目 / 这学期？",
+        [
+          check(
+            "问“是什么科目”，句子最前面放？",
+            ["What is", "this term?"],
+            "What is",
+            "特殊疑问词 What is 放在问句开头。",
+          ),
+          check(
+            "“这学期”对应的词块是？",
+            ["this term", "your favourite"],
+            "this term",
+            "term 表示学期，this term 是“这学期”。",
+          ),
+        ],
+      ),
+    ),
+    order(
+      "o2",
+      "连词成句：用 because 说原因",
+      "把词块排成一句完整的话：我喜欢生物，因为它非常有用。",
+      ["very useful.", "because", "I like biology", "it is"],
+      ["I like biology", "because", "it is", "very useful."],
+      "先说喜欢什么（I like biology），再用 because 引出原因 it is very useful.。",
+      "主句在前（I like biology），because 紧接原因从句（it is very useful.）。",
+      "Section A",
+      support(
+        ["u4-biology", "u4-useful"],
+        "I like biology / because it is very useful.\n我喜欢生物 / 因为它非常有用。",
+        [
+          check(
+            "哪一个词块负责引出喜欢生物的原因？",
+            ["because", "very useful."],
+            "because",
+            "because 用来连接后面的原因句子。",
+          ),
+          check(
+            "useful 的意思是？",
+            ["有用的；有益的", "乏味的"],
+            "有用的；有益的",
+            "useful 表示有用的。",
+          ),
+        ],
+      ),
+    ),
+    order(
+      "o3",
+      "连词成句：but 转折与 work out",
+      "把词块排成一句完整的话：数学有时乏味，但它帮我们解决难题。",
+      ["but it helps us", "Maths is", "work out problems.", "sometimes boring,"],
+      ["Maths is", "sometimes boring,", "but it helps us", "work out problems."],
+      "先排前半句 Maths is sometimes boring,（注意逗号），再用 but it helps us 连接 work out problems.。",
+      "前半句表达让步或缺点，逗号后用 but 转折，help sb do sth 后接 work out problems（解决难题）。",
+      "Section B",
+      support(
+        ["u4-boring", "u4-work-out", "u4-problem"],
+        "Maths is sometimes boring, / but it helps us / work out problems.\n数学有时乏味，/ 但它帮我们 / 解决难题。",
+        [
+          check(
+            "表示“计算出；解决”的短语是？",
+            ["work out", "sometimes boring"],
+            "work out",
+            "work out problems 表示解决难题。",
+          ),
+          check(
+            "前后意思转折，哪个词块接在逗号后面？",
+            ["but it helps us", "Maths is"],
+            "but it helps us",
+            "but 引出转折后的后半句。",
+          ),
+        ],
+      ),
+    ),
+    order(
+      "o4",
+      "连词成句：good at 与 in the future",
+      "把词块排成一句完整的话：我姐姐擅长生物，将来想成为一名优秀的科学家。",
+      [
+        "in the future.",
+        "and wants to be",
+        "My sister",
+        "an excellent scientist",
+        "is good at biology",
+      ],
+      [
+        "My sister",
+        "is good at biology",
+        "and wants to be",
+        "an excellent scientist",
+        "in the future.",
+      ],
+      "先放主语 My sister 和擅长的事 is good at biology，再接 and wants to be + 职业，最后放时间 in the future.。",
+      "My sister 作主语，is good at biology 与 wants to be an excellent scientist 用 and 并列，时间状语 in the future 放句尾。",
+      "Section B",
+      support(
+        ["u4-good-at", "u4-excellent", "u4-in-the-future"],
+        "My sister is good at biology / and wants to be / an excellent scientist / in the future.\n我姐姐擅长生物 / 并且想成为 / 一名优秀的科学家 / 在将来。",
+        [
+          check(
+            "“擅长生物”对应哪个词块？",
+            ["is good at biology", "in the future."],
+            "is good at biology",
+            "be good at 表示擅长。",
+          ),
+          check(
+            "表示“在将来”的词块通常放在句末，它是？",
+            ["in the future.", "and wants to be"],
+            "in the future.",
+            "in the future 表示将来、未来。",
+          ),
+        ],
+      ),
+    ),
+  ],
+  stage3_challenge: {
+    title: "介绍我最喜欢的学科",
+    prompt:
+      "用 3 句话写一写你最喜欢的学科。先用 My favourite subject is ... 说出科目，再用 because 说明原因，并用 and 或 but 补充课堂感受或擅长之处。",
+    min_sentences: 3,
+    required_keywords: [
+      "because",
+      "and",
+      "but",
+      "good at",
+      "useful",
+      "exciting",
+    ],
+    target_phrases: ["favourite subject", "because"],
+  },
+};
+
+const bank = JSON.parse(readFileSync("content/vocabulary.json", "utf8"));
+const validCardIds = new Set(bank.cards.map((c) => c.id));
+for (const q of [...week.stage1_base, ...week.stage2_grammar]) {
+  for (const id of q.support.word_ids) {
+    if (!validCardIds.has(id)) {
+      throw new Error(`Missing vocabulary card ${id} referenced in ${q.id}`);
+    }
+  }
+}
+const u4Cards = bank.cards.filter((c) => c.unit === "U4");
+if (u4Cards.length !== 35 || week.memory_required_count !== 20) {
+  throw new Error(
+    `Expected 35 U4 cards and required=20, got cards=${u4Cards.length} required=${week.memory_required_count}`,
+  );
+}
+
+const stage2Clozes = week.stage2_grammar.filter((q) => q.type === "cloze").length;
+const stage2Orders = week.stage2_grammar.filter((q) => q.type === "order").length;
+writeFileSync("content/u4-week.json", JSON.stringify(week, null, 2) + "\n");
+console.log(
+  `Built content/u4-week.json: week_id=${week.week_id}, choices=${week.stage1_base.length}, clozes=${stage2Clozes}, orders=${stage2Orders}, required_cards=${week.memory_required_count}, u4_cards=${u4Cards.length}`,
+);

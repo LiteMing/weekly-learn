@@ -1,0 +1,13 @@
+[Unit]
+Description=Weekly Learn SQLite online backup
+
+[Service]
+Type=oneshot
+User=weekly-learn
+Group=weekly-learn
+ExecStart=/usr/bin/python3 /opt/weekly-learn/backup.py
+UMask=0077
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/weekly-learn

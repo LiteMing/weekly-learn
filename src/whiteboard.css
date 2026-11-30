@@ -1,0 +1,436 @@
+.app-root .whiteboard-entry {
+  display: none;
+  gap: 5px;
+}
+@media (min-width: 1024px) {
+  .app-root .whiteboard-entry {
+    display: inline-flex;
+  }
+}
+.whiteboard-page {
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #edf2f6;
+  padding: 0 16px 16px;
+}
+.whiteboard-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-shrink: 0;
+  min-height: 88px;
+}
+.whiteboard-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.whiteboard-title h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 25px;
+  margin: 0;
+}
+.whiteboard-back,
+.whiteboard-fullscreen,
+.whiteboard-reset {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 52px;
+  min-height: 52px;
+  border-radius: 12px;
+  background: #fff;
+  color: #334155;
+  border: 1px solid #dce4eb;
+}
+.whiteboard-fullscreen {
+  padding: 0 16px;
+  font-size: 17px;
+}
+.whiteboard-count {
+  display: flex;
+  gap: 6px;
+  background: #dfe7ed;
+  padding: 5px;
+  border-radius: 15px;
+}
+.whiteboard-count button {
+  min-width: 78px;
+  min-height: 50px;
+  font-size: 19px;
+  font-weight: 600;
+  background: transparent;
+  border-radius: 11px;
+  color: #526477;
+}
+.whiteboard-count button[aria-pressed="true"] {
+  background: #0f766e;
+  color: white;
+  box-shadow: 0 2px 5px #164e6326;
+}
+.whiteboard-grid {
+  display: grid;
+  gap: 16px;
+  min-height: 0;
+  flex: 1;
+}
+.whiteboard-lane {
+  --lane-color: #0f766e;
+  --lane-soft: #e5f4f0;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  background: white;
+  border: 1px solid #d9e3eb;
+  border-top: 5px solid var(--lane-color);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.whiteboard-lane.lane-2 {
+  --lane-color: #2563a3;
+  --lane-soft: #eaf2fb;
+}
+.whiteboard-lane.lane-3 {
+  --lane-color: #b66b17;
+  --lane-soft: #fff2da;
+}
+.whiteboard-lane-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--lane-soft);
+  flex-shrink: 0;
+}
+.whiteboard-player {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 3px;
+  color: var(--lane-color);
+  font-size: 27px;
+  min-width: 54px;
+  font-weight: 750;
+}
+.whiteboard-player span {
+  font-size: 15px;
+  font-weight: 500;
+}
+.whiteboard-lane-toolbar select {
+  width: 0;
+  flex: 1;
+  min-width: 0;
+  min-height: 52px;
+  font-size: 18px;
+  border: 1px solid #cddce3;
+  padding: 0 12px;
+  border-radius: 11px;
+  background: white;
+  color: #253c4a;
+}
+.whiteboard-reset {
+  flex-shrink: 0;
+}
+.whiteboard-lane iframe {
+  border: 0;
+  width: 100%;
+  min-height: 0;
+  flex: 1;
+  background: #f5f7fb;
+}
+.whiteboard-preparing {
+  padding: 36px;
+  color: #64748b;
+}
+.whiteboard-page > .error-box {
+  margin-bottom: 10px;
+}
+.whiteboard-embedded {
+  scrollbar-gutter: auto;
+}
+.whiteboard-embedded body {
+  min-width: 0;
+}
+.whiteboard-embedded :is(button, a[href], summary) {
+  touch-action: none;
+}
+.whiteboard-embedded .app-root {
+  min-height: 100dvh;
+  padding-bottom: 0;
+}
+.whiteboard-embedded .app-root .page,
+.whiteboard-embedded .app-root .exercise-page,
+.whiteboard-embedded .app-root .column-page {
+  max-width: 960px;
+  padding: 20px;
+}
+.whiteboard-embedded .app-root .question-prompt {
+  font-size: clamp(24px, 2.5vw, 34px);
+  line-height: 1.6;
+}
+.whiteboard-embedded .app-root .option,
+.whiteboard-embedded .column-step .option {
+  min-height: 68px;
+  padding: 16px;
+  font-size: clamp(20px, 2vw, 28px);
+}
+.whiteboard-embedded .app-root .cloze-sentence {
+  font-size: clamp(25px, 2.5vw, 36px);
+  line-height: 1.8;
+}
+.whiteboard-embedded .app-root .word-token {
+  min-height: 58px;
+  font-size: 21px;
+  padding: 12px 18px;
+}
+.whiteboard-embedded .button {
+  min-height: 56px;
+  font-size: 18px;
+}
+.whiteboard-embedded .column-step > h1 {
+  font-size: clamp(27px, 2.8vw, 38px);
+}
+.whiteboard-embedded .column-step-instruction,
+.whiteboard-embedded .column-example,
+.whiteboard-embedded .column-step-body {
+  font-size: 21px;
+}
+.whiteboard-embedded .column-audio-play {
+  min-height: 58px;
+  min-width: 58px;
+}
+.whiteboard-embedded .column-step-actions {
+  position: sticky;
+  bottom: 0;
+  background: #f5f7fb;
+  padding-block: 12px;
+}
+.whiteboard-embedded .unit-card {
+  padding-top: 14px;
+}
+.whiteboard-embedded .unit-card h1 {
+  font-size: 21px;
+}
+.whiteboard-embedded .unit-steps > a {
+  min-height: 52px;
+  font-size: 14px;
+}
+.whiteboard-embedded .arena-home-title {
+  font-size: 30px;
+}
+.whiteboard-embedded .column-catalog-item {
+  min-height: 140px;
+}
+.whiteboard-embedded .column-catalog-copy h2 {
+  font-size: 25px;
+}
+.whiteboard-embedded .column-explanation p,
+.whiteboard-embedded .column-page-title p {
+  font-size: 20px;
+}
+.whiteboard-embedded .audio-clip {
+  min-height: 72px;
+}
+.whiteboard-embedded .audio-clip-word strong {
+  font-size: 27px;
+}
+.whiteboard-embedded .app-root .ladder-arena {
+  padding: 14px 18px;
+}
+.whiteboard-embedded .app-root .arena-heading h1 {
+  font-size: 19px;
+}
+.whiteboard-embedded .arena-stats {
+  margin: 10px 0 0;
+}
+.whiteboard-embedded .arena-tier,
+.whiteboard-embedded .arena-progress-copy,
+.whiteboard-embedded .arena-progress-track,
+.whiteboard-embedded .path-review-link {
+  display: none;
+}
+.whiteboard-embedded .arena-score-line > strong {
+  font-size: 44px;
+}
+.whiteboard-embedded .app-root .rank-shortcut {
+  position: static;
+  margin-bottom: 14px;
+}
+.whiteboard-embedded .app-root .ladder-radar .rank-shortcut-copy > strong {
+  font-size: 17px;
+}
+.whiteboard-embedded .app-root .ladder-question {
+  padding: 20px;
+}
+.whiteboard-embedded .app-root .ladder-question .question-prompt {
+  margin-bottom: 20px;
+}
+.whiteboard-embedded .column-print-link {
+  display: none;
+}
+@media (max-width: 850px) {
+  .whiteboard-page {
+    padding: 0 8px 8px;
+  }
+  .whiteboard-toolbar {
+    min-height: 74px;
+    gap: 8px;
+  }
+  .whiteboard-title {
+    gap: 5px;
+  }
+  .whiteboard-title h1 {
+    font-size: 18px;
+    gap: 5px;
+  }
+  .whiteboard-title h1 svg {
+    display: none;
+  }
+  .whiteboard-count button {
+    min-width: 50px;
+  }
+  .whiteboard-fullscreen {
+    padding-inline: 9px;
+    font-size: 14px;
+  }
+  .whiteboard-grid {
+    gap: 8px;
+  }
+  .whiteboard-lane-toolbar {
+    padding: 8px;
+    gap: 4px;
+  }
+  .whiteboard-player {
+    min-width: 28px;
+    font-size: 22px;
+  }
+  .whiteboard-player span {
+    display: none;
+  }
+}
+.answer-card {
+  box-sizing: border-box;
+  width: min(27rem, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #cbdcd7;
+  border-radius: 18px;
+  background: white;
+  color: #213d37;
+  box-shadow: 0 16px 56px #14233438;
+}
+.answer-card[open] {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.answer-card::backdrop {
+  background: #152a3b66;
+}
+.answer-card h2 {
+  margin: 0;
+  font-size: 20px;
+}
+.answer-card-copy {
+  overflow: auto;
+  overscroll-behavior: contain;
+  line-height: 1.55;
+}
+.answer-card-copy p {
+  margin: 6px 0;
+}
+.answer-card footer .button {
+  width: 100%;
+}
+.app-root .ladder-playing .path-review-link {
+  display: none;
+}
+@media (max-height: 900px) {
+  .app-root .ladder-playing .ladder-arena {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+  }
+  .ladder-playing
+    :is(
+      .arena-tier,
+      .arena-progress-copy,
+      .arena-progress-track,
+      .arena-combo-label,
+      .arena-season
+    ) {
+    display: none;
+  }
+  .app-root .ladder-playing .arena-stats {
+    align-items: center;
+    margin: 0;
+    gap: 8px;
+  }
+  .ladder-playing .arena-score-line > strong {
+    font-size: 23px;
+  }
+  .app-root .ladder-playing .rank-shortcut {
+    margin-bottom: 6px;
+    padding-block: 6px;
+  }
+  .app-root .ladder-playing .ladder-question {
+    padding: 12px;
+  }
+  .app-root .ladder-playing .question-prompt {
+    margin-block: 6px 10px;
+    font-size: clamp(18px, 2vw, 24px);
+    line-height: 1.35;
+  }
+  .app-root .ladder-playing .question-actions {
+    margin-top: 6px;
+  }
+  .app-root .ladder-playing .options {
+    gap: 6px;
+  }
+  .app-root .ladder-playing .option {
+    min-height: 44px;
+    padding: 7px 10px;
+  }
+}
+@media (max-height: 740px) {
+  .whiteboard-toolbar {
+    min-height: 62px;
+  }
+  .whiteboard-lane-toolbar {
+    padding-block: 5px;
+  }
+  .whiteboard-embedded
+    .app-root
+    :is(.exercise-page, .ladder-page, .column-page) {
+    padding: 8px;
+  }
+  .whiteboard-embedded .app-root :is(.option, .word-token) {
+    min-height: 44px;
+    padding: 6px 10px;
+    font-size: 18px;
+  }
+  .whiteboard-embedded .app-root :is(.question-prompt, .cloze-sentence) {
+    font-size: 21px;
+    line-height: 1.35;
+  }
+  .whiteboard-embedded .app-root .exercise-page .unit-card {
+    display: none;
+  }
+  .whiteboard-embedded .app-root .ladder-playing .options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    display: grid;
+  }
+  .whiteboard-embedded .option {
+    overflow-wrap: anywhere;
+  }
+}

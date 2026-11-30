@@ -1,0 +1,2039 @@
+{
+  "schema_version": 1,
+  "week_id": "2026-G7-U3-W2-r1",
+  "unit_title": "Unit 3 · My School",
+  "week_label": "U3 · 巩固周",
+  "edition_note": "人教版七上主题原创练习，待对照本班教材核定",
+  "source_status": "demo",
+  "source_reference": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录",
+  "focus_summary": "先认词，再读句子：巩固 Section A 和旧知，初步读懂 Section B 的校园介绍。",
+  "targets": [
+    "认出校园地点和常用方位词块",
+    "分清 There is / There are，并补全问答",
+    "复习 be、物主代词和第三人称单数",
+    "读懂简短校园介绍，用词块补全校园描述。"
+  ],
+  "learning_support": true,
+  "memory_unit": "U3",
+  "memory_required_count": 20,
+  "memory_priority_ids": [
+    "u3-dining-hall",
+    "u3-gym",
+    "u3-sports-field",
+    "u3-building",
+    "u3-in-front-of",
+    "u3-across-from",
+    "u3-in-the-middle-of",
+    "u3-locker",
+    "u3-drawer",
+    "u3-whiteboard",
+    "u3-bookcase",
+    "u3-at-the-back-of"
+  ],
+  "study_plan": {
+    "study_week": 9,
+    "textbook_progress": "Unit 3 · Section A 巩固；Section B 开头",
+    "knowledge_points": [
+      "校园地点与方位",
+      "There be 陈述与问答",
+      "旧知：be、物主代词、likes",
+      "Section B：简短校园介绍"
+    ]
+  },
+  "stage1_base": [
+    {
+      "id": "u3w2_c1",
+      "tag": "校园地点",
+      "prompt": "We have lunch in the ______.\n我们在这里吃午饭。",
+      "answer": "dining hall",
+      "scaffold_hint": "lunch 是午饭。想想大家一起吃饭的地方。",
+      "explanation": "dining hall 是食堂。gym 是体育馆，sports field 是运动场。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-dining-hall",
+          "u3-gym"
+        ],
+        "reading_hint": "We / have lunch / in the dining hall.\n我们 / 吃午饭 / 在食堂。",
+        "checks": [
+          {
+            "prompt": "have lunch 的意思是？",
+            "options": [
+              "吃午饭",
+              "上体育课"
+            ],
+            "answer": "吃午饭",
+            "explanation": "have lunch 是吃午饭。"
+          },
+          {
+            "prompt": "We have lunch in the dining hall. 这句话告诉我们什么？",
+            "options": [
+              "吃饭的地点",
+              "午饭的颜色"
+            ],
+            "answer": "吃饭的地点",
+            "explanation": "in the dining hall 告诉我们在食堂。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "gym",
+        "dining hall",
+        "sports field",
+        "classroom building"
+      ]
+    },
+    {
+      "id": "u3w2_c2",
+      "tag": "方位：next to",
+      "prompt": "Look at the map. The library is ______ the gym.",
+      "answer": "next to",
+      "scaffold_hint": "找一找 library 和 gym，中间隔着马路吗？",
+      "explanation": "library 与 gym 紧挨着，用 next to。隔着马路的对面才用 across from。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u2-next-to",
+          "u3-across-from"
+        ],
+        "reading_hint": "The library / is next to / the gym.\n图书馆 / 紧挨着 / 体育馆。",
+        "checks": [
+          {
+            "prompt": "next to 表示哪种位置？",
+            "options": [
+              "紧挨着",
+              "在……里面"
+            ],
+            "answer": "紧挨着",
+            "explanation": "next to 表示在旁边、紧挨着。"
+          },
+          {
+            "prompt": "A is next to B. 说明 A 和 B 怎样？",
+            "options": [
+              "挨在一起",
+              "一定隔着一条路"
+            ],
+            "answer": "挨在一起",
+            "explanation": "先确定两处地点，再看它们的位置关系。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "across from",
+        "at the back of",
+        "next to",
+        "in"
+      ],
+      "scene": "campus"
+    },
+    {
+      "id": "u3w2_c3",
+      "tag": "There are：多个东西",
+      "prompt": "There ______ two lockers in our classroom.",
+      "answer": "are",
+      "scaffold_hint": "看横线后面的 two lockers，是一个还是两个？",
+      "explanation": "two lockers 是两个储物柜。说某处有多个东西，用 There are。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-locker",
+          "u3-drawer"
+        ],
+        "reading_hint": "There are / two lockers / in our classroom.\n有 / 两个储物柜 / 在我们的教室里。",
+        "checks": [
+          {
+            "prompt": "two lockers 是几个储物柜？",
+            "options": [
+              "一个",
+              "两个"
+            ],
+            "answer": "两个",
+            "explanation": "two 是两个，lockers 的 s 也提示有多个。"
+          },
+          {
+            "prompt": "说教室里有两张桌子：There ______ two desks.",
+            "options": [
+              "are",
+              "is"
+            ],
+            "answer": "are",
+            "explanation": "two desks 是多个，用 are。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "is",
+        "are",
+        "am",
+        "has"
+      ]
+    },
+    {
+      "id": "u3w2_c4",
+      "tag": "旧知：他喜欢什么",
+      "prompt": "My brother ______ ping-pong every day.",
+      "answer": "plays",
+      "scaffold_hint": "My brother 是他一个人。后面的动作词需要怎样变化？",
+      "explanation": "My brother 表示他一个人；一般现在时的 play 要变成 plays。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · 旧知复习",
+      "support": {
+        "word_ids": [
+          "u2-play-ping-pong",
+          "u2-every-day"
+        ],
+        "reading_hint": "My brother / plays ping-pong / every day.\n我哥哥 / 打乒乓球 / 每天。",
+        "checks": [
+          {
+            "prompt": "My brother 可以换成哪个词？",
+            "options": [
+              "He",
+              "They"
+            ],
+            "answer": "He",
+            "explanation": "哥哥是他一个人，可以用 He。"
+          },
+          {
+            "prompt": "He ______ ping-pong.",
+            "options": [
+              "plays",
+              "play"
+            ],
+            "answer": "plays",
+            "explanation": "说他平时做的动作，play 后加 s。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "play",
+        "plays",
+        "is play",
+        "are"
+      ]
+    },
+    {
+      "id": "u3w2_c5",
+      "tag": "旧知：these 与 be",
+      "prompt": "These ______ my books.",
+      "answer": "are",
+      "scaffold_hint": "These 是“这些”，后面 books 也是多本。",
+      "explanation": "These are my books. 表示“这些是我的书”。these 与多个东西相配，用 are。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · 旧知复习",
+      "support": {
+        "word_ids": [
+          "u1-classmate",
+          "u3-bookcase"
+        ],
+        "reading_hint": "These / are / my books.\n这些 / 是 / 我的书。",
+        "checks": [
+          {
+            "prompt": "These 指的是？",
+            "options": [
+              "这些",
+              "这个"
+            ],
+            "answer": "这些",
+            "explanation": "this 是这个，these 是这些。"
+          },
+          {
+            "prompt": "These ______ my classmates.",
+            "options": [
+              "are",
+              "is"
+            ],
+            "answer": "are",
+            "explanation": "这些同学是多个人，用 are。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "am",
+        "is",
+        "are",
+        "be"
+      ]
+    },
+    {
+      "id": "u3w2_c6",
+      "tag": "Section B：读校园介绍",
+      "prompt": "Our school is large. There is a gym and a sports field.\nWhich place can you find at this school?",
+      "answer": "a gym",
+      "scaffold_hint": "先找 There is 后面列出的地点。",
+      "explanation": "原文直接提到了 a gym 和 a sports field；a dining hall 没有在这段话里出现。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section B 入门",
+      "support": {
+        "word_ids": [
+          "u3-large",
+          "u3-sports-field"
+        ],
+        "reading_hint": "Our school is large. / There is a gym and a sports field.\n我们的学校很大。/ 有一个体育馆和一个运动场。",
+        "checks": [
+          {
+            "prompt": "large 在这段话里表示？",
+            "options": [
+              "大的",
+              "小的"
+            ],
+            "answer": "大的",
+            "explanation": "large 表示大的。"
+          },
+          {
+            "prompt": "There is a gym. 这句话告诉我们？",
+            "options": [
+              "学校里有什么",
+              "体育馆是什么颜色"
+            ],
+            "answer": "学校里有什么",
+            "explanation": "There is 后面说这里有什么。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "a dining hall",
+        "a gym",
+        "a zoo",
+        "a shop"
+      ]
+    },
+    {
+      "id": "u3w2_c7",
+      "tag": "office",
+      "prompt": "Ms Li works in the school ____.（办公室）",
+      "scaffold_hint": "办公室是 office，不是上体育课的 gym。",
+      "explanation": "Ms Li works in the school office. 办公室是 office，不是上体育课的 gym。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-office"
+        ],
+        "reading_hint": "Ms Li works in the school office.\n办公室是 office，不是上体育课的 gym。",
+        "checks": [
+          {
+            "prompt": "office 的意思是？",
+            "options": [
+              "特别的；特殊的",
+              "办公室"
+            ],
+            "answer": "办公室",
+            "explanation": "office 表示办公室。"
+          },
+          {
+            "prompt": "Ms Li works in the school ____.（办公室）",
+            "options": [
+              "office",
+              "gym"
+            ],
+            "answer": "office",
+            "explanation": "办公室是 office，不是上体育课的 gym。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "office",
+        "gym",
+        "field",
+        "hall"
+      ],
+      "answer": "office"
+    },
+    {
+      "id": "u3w2_c8",
+      "tag": "drawer",
+      "prompt": "I open the ____ of my desk to get my pencil.（我拉开课桌的抽屉。）",
+      "scaffold_hint": "课桌上可以拉开的小格子是 drawer。",
+      "explanation": "I open the drawer of my desk to get my pencil. 课桌上可以拉开的小格子是 drawer。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-drawer"
+        ],
+        "reading_hint": "I open the drawer of my desk to get my pencil.\n课桌上可以拉开的小格子是 drawer。",
+        "checks": [
+          {
+            "prompt": "drawer 的意思是？",
+            "options": [
+              "抽屉",
+              "特别的；特殊的"
+            ],
+            "answer": "抽屉",
+            "explanation": "drawer 表示抽屉。"
+          },
+          {
+            "prompt": "I open the ____ of my desk to get my pencil.（我拉开课桌的抽屉。）",
+            "options": [
+              "drawer",
+              "locker"
+            ],
+            "answer": "drawer",
+            "explanation": "课桌上可以拉开的小格子是 drawer。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "locker",
+        "drawer",
+        "screen",
+        "seat"
+      ],
+      "answer": "drawer"
+    },
+    {
+      "id": "u3w2_c9",
+      "tag": "whiteboard",
+      "prompt": "Our teacher writes on the smart ____.（智能白板）",
+      "scaffold_hint": "smart whiteboard 合起来表示智能白板。",
+      "explanation": "Our teacher writes on the smart whiteboard. smart whiteboard 合起来表示智能白板。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-whiteboard"
+        ],
+        "reading_hint": "Our teacher writes on the smart whiteboard.\nsmart whiteboard 合起来表示智能白板。",
+        "checks": [
+          {
+            "prompt": "whiteboard 的意思是？",
+            "options": [
+              "智能的；聪明的",
+              "白板；白色书写板"
+            ],
+            "answer": "白板；白色书写板",
+            "explanation": "whiteboard 表示白板；白色书写板。"
+          },
+          {
+            "prompt": "Our teacher writes on the smart ____.（智能白板）",
+            "options": [
+              "whiteboard",
+              "flag"
+            ],
+            "answer": "whiteboard",
+            "explanation": "smart whiteboard 合起来表示智能白板。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "flag",
+        "building",
+        "whiteboard",
+        "locker"
+      ],
+      "answer": "whiteboard"
+    },
+    {
+      "id": "u3w2_c10",
+      "tag": "sports field",
+      "prompt": "Where do we run on Sports Day? We run on the ____.（运动场）",
+      "scaffold_hint": "run 是跑步，这里说的是室外运动场 sports field。",
+      "explanation": "Where do we run on Sports Day? We run on the sports field. run 是跑步，这里说的是室外运动场 sports field。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-sports-field"
+        ],
+        "reading_hint": "Where do we run on Sports Day? We run on the sports field.\nrun 是跑步，这里说的是室外运动场 sports field。",
+        "checks": [
+          {
+            "prompt": "sports field 的意思是？",
+            "options": [
+              "运动场",
+              "和……相似"
+            ],
+            "answer": "运动场",
+            "explanation": "sports field 表示运动场。"
+          },
+          {
+            "prompt": "Where do we run on Sports Day? We run on the ____.（运动场）",
+            "options": [
+              "bookcase",
+              "sports field"
+            ],
+            "answer": "sports field",
+            "explanation": "run 是跑步，这里说的是室外运动场 sports field。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "bookcase",
+        "office",
+        "dining hall",
+        "sports field"
+      ],
+      "answer": "sports field"
+    },
+    {
+      "id": "u3w2_c11",
+      "tag": "in front of",
+      "prompt": "I stand ____ the school gate.（我站在校门前。）",
+      "scaffold_hint": "校门前用 in front of；across from 表示隔着某处相对。",
+      "explanation": "I stand in front of the school gate. 校门前用 in front of；across from 表示隔着某处相对。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-in-front-of"
+        ],
+        "reading_hint": "I stand in front of the school gate.\n校门前用 in front of；across from 表示隔着某处相对。",
+        "checks": [
+          {
+            "prompt": "in front of 的意思是？",
+            "options": [
+              "再见",
+              "在……前面"
+            ],
+            "answer": "在……前面",
+            "explanation": "in front of 表示在……前面。"
+          },
+          {
+            "prompt": "I stand ____ the school gate.（我站在校门前。）",
+            "options": [
+              "across from",
+              "in front of"
+            ],
+            "answer": "in front of",
+            "explanation": "校门前用 in front of；across from 表示隔着某处相对。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "in front of",
+        "across from",
+        "between",
+        "at the back of"
+      ],
+      "answer": "in front of"
+    },
+    {
+      "id": "u3w2_c12",
+      "tag": "across from",
+      "prompt": "The two buildings face each other on opposite sides of the road. They are ____ each other.",
+      "scaffold_hint": "on opposite sides of the road 表示在路的两侧相对。",
+      "explanation": "The two buildings face each other on opposite sides of the road. They are across from each other. on opposite sides of the road 表示在路的两侧相对。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-across-from"
+        ],
+        "reading_hint": "The two buildings face each other on opposite sides of the road. They are across from each other.\non opposite sides of the road 表示在路的两侧相对。",
+        "checks": [
+          {
+            "prompt": "across from 的意思是？",
+            "options": [
+              "在对面",
+              "餐厅"
+            ],
+            "answer": "在对面",
+            "explanation": "across from 表示在对面。"
+          },
+          {
+            "prompt": "The two buildings face each other on opposite sides of the road. They are ____ each other.",
+            "options": [
+              "in",
+              "across from"
+            ],
+            "answer": "across from",
+            "explanation": "on opposite sides of the road 表示在路的两侧相对。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "in",
+        "across from",
+        "between",
+        "behind"
+      ],
+      "answer": "across from"
+    },
+    {
+      "id": "u3w2_c13",
+      "tag": "in the middle of",
+      "prompt": "The flag is ____ the field.（旗子在场地正中央。）",
+      "scaffold_hint": "正中央是 in the middle of，不是在旁边。",
+      "explanation": "The flag is in the middle of the field. 正中央是 in the middle of，不是在旁边。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-in-the-middle-of"
+        ],
+        "reading_hint": "The flag is in the middle of the field.\n正中央是 in the middle of，不是在旁边。",
+        "checks": [
+          {
+            "prompt": "in the middle of 的意思是？",
+            "options": [
+              "在……前面",
+              "在……中间"
+            ],
+            "answer": "在……中间",
+            "explanation": "in the middle of 表示在……中间。"
+          },
+          {
+            "prompt": "The flag is ____ the field.（旗子在场地正中央。）",
+            "options": [
+              "behind",
+              "in the middle of"
+            ],
+            "answer": "in the middle of",
+            "explanation": "正中央是 in the middle of，不是在旁边。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "behind",
+        "next to",
+        "in the middle of",
+        "across from"
+      ],
+      "answer": "in the middle of"
+    },
+    {
+      "id": "u3w2_c14",
+      "tag": "bookcase",
+      "prompt": "There is ____ old bookcase in this room.",
+      "scaffold_hint": "只有一个书柜；old 开头是元音音素，用 an。",
+      "explanation": "There is an old bookcase in this room. 只有一个书柜；old 开头是元音音素，用 an。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-bookcase"
+        ],
+        "reading_hint": "There is an old bookcase in this room.\n只有一个书柜；old 开头是元音音素，用 an。",
+        "checks": [
+          {
+            "prompt": "bookcase 的意思是？",
+            "options": [
+              "书架；书柜",
+              "抽屉"
+            ],
+            "answer": "书架；书柜",
+            "explanation": "bookcase 表示书架；书柜。"
+          },
+          {
+            "prompt": "There is ____ old bookcase in this room.",
+            "options": [
+              "two",
+              "an"
+            ],
+            "answer": "an",
+            "explanation": "只有一个书柜；old 开头是元音音素，用 an。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "two",
+        "a",
+        "some",
+        "an"
+      ],
+      "answer": "an"
+    },
+    {
+      "id": "u3w2_c15",
+      "tag": "locker",
+      "prompt": "Are there two lockers here? Yes, ____.",
+      "scaffold_hint": "用 Are there 提问，肯定简答是 Yes, there are。",
+      "explanation": "Are there two lockers here? Yes, there are. 用 Are there 提问，肯定简答是 Yes, there are。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-locker"
+        ],
+        "reading_hint": "Are there two lockers here? Yes, there are.\n用 Are there 提问，肯定简答是 Yes, there are。",
+        "checks": [
+          {
+            "prompt": "locker 的意思是？",
+            "options": [
+              "书架；书柜",
+              "有锁储物柜；寄物柜"
+            ],
+            "answer": "有锁储物柜；寄物柜",
+            "explanation": "locker 表示有锁储物柜；寄物柜。"
+          },
+          {
+            "prompt": "Are there two lockers here? Yes, ____.",
+            "options": [
+              "they do",
+              "there are"
+            ],
+            "answer": "there are",
+            "explanation": "用 Are there 提问，肯定简答是 Yes, there are。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "there are",
+        "they do",
+        "there is",
+        "it is"
+      ],
+      "answer": "there are"
+    },
+    {
+      "id": "u3w2_c16",
+      "tag": "screen",
+      "prompt": "I can see the picture on the ____.（我在屏幕上看到图片。）",
+      "scaffold_hint": "显示图片的屏幕是 screen。",
+      "explanation": "I can see the picture on the screen. 显示图片的屏幕是 screen。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-screen"
+        ],
+        "reading_hint": "I can see the picture on the screen.\n显示图片的屏幕是 screen。",
+        "checks": [
+          {
+            "prompt": "screen 的意思是？",
+            "options": [
+              "屏幕；银幕",
+              "书架；书柜"
+            ],
+            "answer": "屏幕；银幕",
+            "explanation": "screen 表示屏幕；银幕。"
+          },
+          {
+            "prompt": "I can see the picture on the ____.（我在屏幕上看到图片。）",
+            "options": [
+              "seat",
+              "screen"
+            ],
+            "answer": "screen",
+            "explanation": "显示图片的屏幕是 screen。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "seat",
+        "screen",
+        "flag",
+        "drawer"
+      ],
+      "answer": "screen"
+    },
+    {
+      "id": "u3w2_c17",
+      "tag": "building",
+      "prompt": "This is ____ classroom building. We have English here.（这是我们的教学楼。）",
+      "scaffold_hint": "名词 classroom building 前用 our 表示“我们的”。",
+      "explanation": "This is our classroom building. We have English here. 名词 classroom building 前用 our 表示“我们的”。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-building"
+        ],
+        "reading_hint": "This is our classroom building. We have English here.\n名词 classroom building 前用 our 表示“我们的”。",
+        "checks": [
+          {
+            "prompt": "building 的意思是？",
+            "options": [
+              "现代的；当代的",
+              "建筑物；房子"
+            ],
+            "answer": "建筑物；房子",
+            "explanation": "building 表示建筑物；房子。"
+          },
+          {
+            "prompt": "This is ____ classroom building. We have English here.（这是我们的教学楼。）",
+            "options": [
+              "we",
+              "our"
+            ],
+            "answer": "our",
+            "explanation": "名词 classroom building 前用 our 表示“我们的”。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "we",
+        "us",
+        "our",
+        "ours"
+      ],
+      "answer": "our"
+    },
+    {
+      "id": "u3w2_c18",
+      "tag": "gym",
+      "prompt": "My friends ____ to the gym after school.",
+      "scaffold_hint": "friends 是多个人，一般现在时用 go。",
+      "explanation": "My friends go to the gym after school. friends 是多个人，一般现在时用 go。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-gym"
+        ],
+        "reading_hint": "My friends go to the gym after school.\nfriends 是多个人，一般现在时用 go。",
+        "checks": [
+          {
+            "prompt": "gym 的意思是？",
+            "options": [
+              "体育馆；健身房",
+              "令人惊奇的"
+            ],
+            "answer": "体育馆；健身房",
+            "explanation": "gym 表示体育馆；健身房。"
+          },
+          {
+            "prompt": "My friends ____ to the gym after school.",
+            "options": [
+              "goes",
+              "go"
+            ],
+            "answer": "go",
+            "explanation": "friends 是多个人，一般现在时用 go。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "goes",
+        "going",
+        "is",
+        "go"
+      ],
+      "answer": "go"
+    },
+    {
+      "id": "u3w2_c19",
+      "tag": "notice",
+      "prompt": "Please ____ the notice on the wall.（请把通知张贴在墙上。）",
+      "scaffold_hint": "把通知贴上去，用 put up。",
+      "explanation": "Please put up the notice on the wall. 把通知贴上去，用 put up。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-notice"
+        ],
+        "reading_hint": "Please put up the notice on the wall.\n把通知贴上去，用 put up。",
+        "checks": [
+          {
+            "prompt": "notice 的意思是？",
+            "options": [
+              "使升高；提高",
+              "通知；注意；注意到"
+            ],
+            "answer": "通知；注意；注意到",
+            "explanation": "notice 表示通知；注意；注意到。"
+          },
+          {
+            "prompt": "Please ____ the notice on the wall.（请把通知张贴在墙上。）",
+            "options": [
+              "sit down",
+              "put up"
+            ],
+            "answer": "put up",
+            "explanation": "把通知贴上去，用 put up。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "put up",
+        "sit down",
+        "come in",
+        "stand up"
+      ],
+      "answer": "put up"
+    },
+    {
+      "id": "u3w2_c20",
+      "tag": "corner",
+      "prompt": "The bookcase is in the ____ of the classroom.（书柜在教室内的角落。）",
+      "scaffold_hint": "in the corner of 表示在某个空间内部的角落。",
+      "explanation": "The bookcase is in the corner of the classroom. in the corner of 表示在某个空间内部的角落。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-corner"
+        ],
+        "reading_hint": "The bookcase is in the corner of the classroom.\nin the corner of 表示在某个空间内部的角落。",
+        "checks": [
+          {
+            "prompt": "corner 的意思是？",
+            "options": [
+              "角；墙角；街角",
+              "旗；旗帜"
+            ],
+            "answer": "角；墙角；街角",
+            "explanation": "corner 表示角；墙角；街角。"
+          },
+          {
+            "prompt": "The bookcase is in the ____ of the classroom.（书柜在教室内的角落。）",
+            "options": [
+              "centre",
+              "corner"
+            ],
+            "answer": "corner",
+            "explanation": "in the corner of 表示在某个空间内部的角落。"
+          }
+        ]
+      },
+      "type": "choice",
+      "options": [
+        "centre",
+        "corner",
+        "screen",
+        "office"
+      ],
+      "answer": "corner"
+    }
+  ],
+  "stage2_grammar": [
+    {
+      "id": "u3w2_g1",
+      "tag": "There be 问答",
+      "prompt": "图书馆旁边有一个体育馆吗？\n有的。",
+      "answer": [
+        "Is",
+        "is"
+      ],
+      "scaffold_hint": "a gym 是一个体育馆；问句和简短回答里的 be 要对应。",
+      "explanation": "Is there a gym next to the library? Yes, there is. 询问一个东西用 Is there，肯定回答用 there is。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-gym",
+          "u2-next-to"
+        ],
+        "reading_hint": "Is there / a gym / next to the library?\n有没有 / 一个体育馆 / 在图书馆旁边？",
+        "checks": [
+          {
+            "prompt": "a gym 表示？",
+            "options": [
+              "一个体育馆",
+              "几个体育馆"
+            ],
+            "answer": "一个体育馆",
+            "explanation": "a 提示是一个。"
+          },
+          {
+            "prompt": "Is there a gym? 肯定回答选哪句？",
+            "options": [
+              "Yes, there is.",
+              "Yes, there are."
+            ],
+            "answer": "Yes, there is.",
+            "explanation": "用 is 提问，这里的简短回答也用 is。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "",
+        " there a gym next to the library? Yes, there ",
+        "."
+      ],
+      "options": [
+        [
+          "Are",
+          "Is",
+          "Do"
+        ],
+        [
+          "are",
+          "have",
+          "is"
+        ]
+      ]
+    },
+    {
+      "id": "u3w2_g2",
+      "tag": "There are 与方位",
+      "prompt": "教室里有两个储物柜，它们在书柜旁边。",
+      "answer": [
+        "are",
+        "next to"
+      ],
+      "scaffold_hint": "two lockers 是多个；“旁边”是 next to。",
+      "explanation": "There are two lockers next to the bookcase. 多个东西用 are，next to 表示在旁边。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-locker",
+          "u3-bookcase"
+        ],
+        "reading_hint": "There are / two lockers / next to the bookcase.\n有 / 两个储物柜 / 在书柜旁边。",
+        "checks": [
+          {
+            "prompt": "two lockers 应该与哪个词搭配？",
+            "options": [
+              "are",
+              "is"
+            ],
+            "answer": "are",
+            "explanation": "两个储物柜是多个，用 are。"
+          },
+          {
+            "prompt": "next to the bookcase 表示？",
+            "options": [
+              "在书柜旁边",
+              "在书柜里面"
+            ],
+            "answer": "在书柜旁边",
+            "explanation": "next to 是在旁边，不是里面。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "There ",
+        " two lockers ",
+        " the bookcase."
+      ],
+      "options": [
+        [
+          "is",
+          "are",
+          "has"
+        ],
+        [
+          "across from",
+          "next to",
+          "under"
+        ]
+      ]
+    },
+    {
+      "id": "u3w2_g3",
+      "tag": "旧知：is 与 her",
+      "prompt": "这是我的朋友，她叫 Emma。",
+      "answer": [
+        "is",
+        "Her"
+      ],
+      "scaffold_hint": "my friend 在这里是一个人；后一句是“她的名字”。",
+      "explanation": "My friend is Emma. Her name is Emma. 一个朋友用 is；说她的名字用 Her name。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · 旧知复习",
+      "support": {
+        "word_ids": [
+          "u1-classmate",
+          "u1-first-name"
+        ],
+        "reading_hint": "My friend is Emma. / Her name is Emma.\n我的朋友是 Emma。/ 她的名字是 Emma。",
+        "checks": [
+          {
+            "prompt": "my friend 这里说的是？",
+            "options": [
+              "一个朋友",
+              "很多朋友"
+            ],
+            "answer": "一个朋友",
+            "explanation": "没有复数 s，这里是一个朋友。"
+          },
+          {
+            "prompt": "“她的名字”选哪个？",
+            "options": [
+              "Her name",
+              "She name"
+            ],
+            "answer": "Her name",
+            "explanation": "她是 she，她的用 her。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "My friend ",
+        " Emma. ",
+        " name is Emma."
+      ],
+      "options": [
+        [
+          "are",
+          "is",
+          "am"
+        ],
+        [
+          "She",
+          "His",
+          "Her"
+        ]
+      ]
+    },
+    {
+      "id": "u3w2_g4",
+      "tag": "旧知：have 与 our",
+      "prompt": "我们有一个很大的教室。我们的教室很漂亮。",
+      "answer": [
+        "have",
+        "Our"
+      ],
+      "scaffold_hint": "We 后面表示拥有用 have；“我们的”是 Our。",
+      "explanation": "We have a large classroom. Our classroom is nice. we 是我们，our 是我们的。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · 旧知复习",
+      "support": {
+        "word_ids": [
+          "u3-large",
+          "u3-building"
+        ],
+        "reading_hint": "We have / a large classroom. / Our classroom / is nice.\n我们有 / 一间大教室。/ 我们的教室 / 很漂亮。",
+        "checks": [
+          {
+            "prompt": "We have a classroom. 中 We have 是？",
+            "options": [
+              "我们有",
+              "他有"
+            ],
+            "answer": "我们有",
+            "explanation": "We 是我们，have 是有。"
+          },
+          {
+            "prompt": "“我们的教室”应该选？",
+            "options": [
+              "Our classroom",
+              "We classroom"
+            ],
+            "answer": "Our classroom",
+            "explanation": "名词 classroom 前表示我们的，用 Our。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "We ",
+        " a large classroom. ",
+        " classroom is nice."
+      ],
+      "options": [
+        [
+          "has",
+          "have",
+          "is"
+        ],
+        [
+          "We",
+          "Our",
+          "Us"
+        ]
+      ]
+    },
+    {
+      "id": "u3w2_g5",
+      "tag": "between ... and ...",
+      "prompt": "看地图：体育馆在图书馆和美术楼之间。",
+      "answer": [
+        "between",
+        "and"
+      ],
+      "scaffold_hint": "先在上排找到 gym，两边分别是什么？",
+      "explanation": "The gym is between the library and the art building. between ... and ... 把两边的地点连起来。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-gym",
+          "u3-building"
+        ],
+        "reading_hint": "The gym / is between / the library and the art building.\n体育馆 / 在……之间 / 图书馆和美术楼。",
+        "checks": [
+          {
+            "prompt": "between A and B 中，一共提到了两边的几个地点？",
+            "options": [
+              "两个",
+              "一个"
+            ],
+            "answer": "两个",
+            "explanation": "A 和 B 是两边的两个地点。"
+          },
+          {
+            "prompt": "between the library ______ the gym",
+            "options": [
+              "and",
+              "of"
+            ],
+            "answer": "and",
+            "explanation": "between 与 and 搭配，表示在两者之间。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "The gym is ",
+        " the library ",
+        " the art building."
+      ],
+      "options": [
+        [
+          "between",
+          "across from",
+          "in"
+        ],
+        [
+          "but",
+          "and",
+          "of"
+        ]
+      ],
+      "scene": "campus"
+    },
+    {
+      "id": "u3w2_g6",
+      "tag": "Section B：补全介绍",
+      "prompt": "我们的学校很大，里面有一个体育馆。",
+      "answer": [
+        "is",
+        "is"
+      ],
+      "scaffold_hint": "Our school 是一个学校；a gym 是一个体育馆。",
+      "explanation": "Our school is large. There is a gym in it. 两处都在说一个事物，用 is。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section B 入门",
+      "support": {
+        "word_ids": [
+          "u3-large",
+          "u3-gym"
+        ],
+        "reading_hint": "Our school is large. / There is a gym in it.\n我们的学校很大。/ 里面有一个体育馆。",
+        "checks": [
+          {
+            "prompt": "Our school is large. 说的是？",
+            "options": [
+              "学校很大",
+              "体育馆很小"
+            ],
+            "answer": "学校很大",
+            "explanation": "这一句介绍学校的大小。"
+          },
+          {
+            "prompt": "There ______ a gym in it.",
+            "options": [
+              "is",
+              "are"
+            ],
+            "answer": "is",
+            "explanation": "a gym 是一个体育馆，用 is。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "Our school ",
+        " large. There ",
+        " a gym in it."
+      ],
+      "options": [
+        [
+          "are",
+          "is",
+          "am"
+        ],
+        [
+          "are",
+          "have",
+          "is"
+        ]
+      ]
+    },
+    {
+      "id": "u3w2_o1",
+      "tag": "校园方位",
+      "prompt": "图书馆在体育馆旁边。",
+      "answer": [
+        "is",
+        "next to"
+      ],
+      "scaffold_hint": "先说“有一个图书馆”，再说在哪里。",
+      "explanation": "There is a library next to the gym. There is 表示这里有，next to the gym 说清位置。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u2-next-to",
+          "u3-gym"
+        ],
+        "reading_hint": "There is / a library / next to / the gym.\n有 / 一个图书馆 / 在……旁边 / 体育馆。",
+        "checks": [
+          {
+            "prompt": "先说“有一个图书馆”，应选？",
+            "options": [
+              "There is a library",
+              "A library there is"
+            ],
+            "answer": "There is a library",
+            "explanation": "先用 There is 说这里有，再接地点。"
+          },
+          {
+            "prompt": "说“在体育馆旁边”，应选？",
+            "options": [
+              "next to the gym",
+              "the gym next to"
+            ],
+            "answer": "next to the gym",
+            "explanation": "next to 放在地点 the gym 前面。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "There ",
+        " a library ",
+        " the gym."
+      ],
+      "options": [
+        [
+          "are",
+          "is",
+          "am"
+        ],
+        [
+          "next to",
+          "between",
+          "across"
+        ]
+      ]
+    },
+    {
+      "id": "u3w2_o2",
+      "tag": "There be 问句",
+      "prompt": "书柜里有书吗？",
+      "answer": [
+        "Are",
+        "in"
+      ],
+      "scaffold_hint": "books 是多本；先找提问的开头，再找“在书柜里”。",
+      "explanation": "Are there any books in the bookcase? 询问多个东西用 Are there；in the bookcase 表示在书柜里。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-bookcase",
+          "u3-locker"
+        ],
+        "reading_hint": "Are there / any books / in the bookcase?\n有没有 / 一些书 / 在书柜里？",
+        "checks": [
+          {
+            "prompt": "询问“有没有多本书”，开头选？",
+            "options": [
+              "Are there",
+              "Is there"
+            ],
+            "answer": "Are there",
+            "explanation": "books 是多个，用 Are there。"
+          },
+          {
+            "prompt": "“在书柜里”的顺序是？",
+            "options": [
+              "in the bookcase",
+              "the bookcase in"
+            ],
+            "answer": "in the bookcase",
+            "explanation": "先放 in，再接 the bookcase。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "",
+        " there any books ",
+        " the bookcase?"
+      ],
+      "options": [
+        [
+          "Is",
+          "Are",
+          "Am"
+        ],
+        [
+          "between",
+          "across",
+          "in"
+        ]
+      ]
+    },
+    {
+      "id": "u3w2_g7",
+      "tag": "locker",
+      "prompt": "教室里有一个储物柜。",
+      "scaffold_hint": "a 提示一个，前面用 is，后面用单数 locker。",
+      "explanation": "There is a locker in the classroom. a 提示一个，前面用 is，后面用单数 locker。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-locker"
+        ],
+        "reading_hint": "There is a locker in the classroom.\na 提示一个，前面用 is，后面用单数 locker。",
+        "checks": [
+          {
+            "prompt": "locker 的意思是？",
+            "options": [
+              "大的；大号的",
+              "有锁储物柜；寄物柜"
+            ],
+            "answer": "有锁储物柜；寄物柜",
+            "explanation": "locker 表示有锁储物柜；寄物柜。"
+          },
+          {
+            "prompt": "There ____ a locker in the classroom.",
+            "options": [
+              "is",
+              "are"
+            ],
+            "answer": "is",
+            "explanation": "a 提示一个，前面用 is，后面用单数 locker。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "There ",
+        " a ",
+        " in the classroom."
+      ],
+      "options": [
+        [
+          "is",
+          "are",
+          "am"
+        ],
+        [
+          "lockers",
+          "flags",
+          "locker"
+        ]
+      ],
+      "answer": [
+        "is",
+        "locker"
+      ]
+    },
+    {
+      "id": "u3w2_g8",
+      "tag": "bookcase",
+      "prompt": "两个书柜都在教室后部。",
+      "scaffold_hint": "两个书柜配 are；at the back of 表示在后部。",
+      "explanation": "The two bookcases are at the back of the classroom. 两个书柜配 are；at the back of 表示在后部。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-bookcase"
+        ],
+        "reading_hint": "The two bookcases are at the back of the classroom.\n两个书柜配 are；at the back of 表示在后部。",
+        "checks": [
+          {
+            "prompt": "bookcase 的意思是？",
+            "options": [
+              "书架；书柜",
+              "特别的；特殊的"
+            ],
+            "answer": "书架；书柜",
+            "explanation": "bookcase 表示书架；书柜。"
+          },
+          {
+            "prompt": "The two bookcases ____ at the back of the classroom.",
+            "options": [
+              "are",
+              "is"
+            ],
+            "answer": "are",
+            "explanation": "两个书柜配 are；at the back of 表示在后部。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "The two bookcases ",
+        " at the ",
+        " of the classroom."
+      ],
+      "options": [
+        [
+          "is",
+          "am",
+          "are"
+        ],
+        [
+          "centre",
+          "back",
+          "front"
+        ]
+      ],
+      "answer": [
+        "are",
+        "back"
+      ]
+    },
+    {
+      "id": "u3w2_g9",
+      "tag": "across from",
+      "prompt": "食堂在运动场对面。",
+      "scaffold_hint": "一个食堂用 is；across from 两个词连用。",
+      "explanation": "The dining hall is across from the sports field. 一个食堂用 is；across from 两个词连用。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-across-from"
+        ],
+        "reading_hint": "The dining hall is across from the sports field.\n一个食堂用 is；across from 两个词连用。",
+        "checks": [
+          {
+            "prompt": "across from 的意思是？",
+            "options": [
+              "……怎么样？",
+              "在对面"
+            ],
+            "answer": "在对面",
+            "explanation": "across from 表示在对面。"
+          },
+          {
+            "prompt": "The dining hall ____ across from the sports field.",
+            "options": [
+              "is",
+              "are"
+            ],
+            "answer": "is",
+            "explanation": "一个食堂用 is；across from 两个词连用。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "The dining hall ",
+        " across ",
+        " the sports field."
+      ],
+      "options": [
+        [
+          "am",
+          "is",
+          "are"
+        ],
+        [
+          "from",
+          "with",
+          "to"
+        ]
+      ],
+      "answer": [
+        "is",
+        "from"
+      ]
+    },
+    {
+      "id": "u3w2_g10",
+      "tag": "gym",
+      "prompt": "体育馆和办公室之间有一棵树。",
+      "scaffold_hint": "说清两个地点之间，用 between A and B。",
+      "explanation": "There is a tree between the gym and the office. 说清两个地点之间，用 between A and B。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-gym"
+        ],
+        "reading_hint": "There is a tree between the gym and the office.\n说清两个地点之间，用 between A and B。",
+        "checks": [
+          {
+            "prompt": "gym 的意思是？",
+            "options": [
+              "体育馆；健身房",
+              "重要的"
+            ],
+            "answer": "体育馆；健身房",
+            "explanation": "gym 表示体育馆；健身房。"
+          },
+          {
+            "prompt": "There is a tree ____ the gym and the office.",
+            "options": [
+              "behind",
+              "between"
+            ],
+            "answer": "between",
+            "explanation": "说清两个地点之间，用 between A and B。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "There is a tree ",
+        " the gym ",
+        " the office."
+      ],
+      "options": [
+        [
+          "between",
+          "behind",
+          "across"
+        ],
+        [
+          "or",
+          "but",
+          "and"
+        ]
+      ],
+      "answer": [
+        "between",
+        "and"
+      ]
+    },
+    {
+      "id": "u3w2_g11",
+      "tag": "whiteboard",
+      "prompt": "教室里没有智能白板。",
+      "scaffold_hint": "一个用 is；smart whiteboard 是智能白板。",
+      "explanation": "There is not a smart whiteboard in the classroom. 一个用 is；smart whiteboard 是智能白板。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-whiteboard"
+        ],
+        "reading_hint": "There is not a smart whiteboard in the classroom.\n一个用 is；smart whiteboard 是智能白板。",
+        "checks": [
+          {
+            "prompt": "whiteboard 的意思是？",
+            "options": [
+              "通知；注意；注意到",
+              "白板；白色书写板"
+            ],
+            "answer": "白板；白色书写板",
+            "explanation": "whiteboard 表示白板；白色书写板。"
+          },
+          {
+            "prompt": "There ____ not a smart whiteboard in the classroom.",
+            "options": [
+              "are",
+              "is"
+            ],
+            "answer": "is",
+            "explanation": "一个用 is；smart whiteboard 是智能白板。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "There ",
+        " not a smart ",
+        " in the classroom."
+      ],
+      "options": [
+        [
+          "are",
+          "am",
+          "is"
+        ],
+        [
+          "flag",
+          "whiteboard",
+          "locker"
+        ]
+      ],
+      "answer": [
+        "is",
+        "whiteboard"
+      ]
+    },
+    {
+      "id": "u3w2_g12",
+      "tag": "drawer",
+      "prompt": "抽屉里有铅笔吗？",
+      "scaffold_hint": "pencils 是多支，问句用 Are there any ...?",
+      "explanation": "Are there any pencils in the drawer? pencils 是多支，问句用 Are there any ...?",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-drawer"
+        ],
+        "reading_hint": "Are there any pencils in the drawer?\npencils 是多支，问句用 Are there any ...?",
+        "checks": [
+          {
+            "prompt": "drawer 的意思是？",
+            "options": [
+              "抽屉",
+              "通知；注意；注意到"
+            ],
+            "answer": "抽屉",
+            "explanation": "drawer 表示抽屉。"
+          },
+          {
+            "prompt": "____ there any pencils in the drawer?",
+            "options": [
+              "Is",
+              "Are"
+            ],
+            "answer": "Are",
+            "explanation": "pencils 是多支，问句用 Are there any ...?"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "",
+        " there ",
+        " pencils in the drawer?"
+      ],
+      "options": [
+        [
+          "Am",
+          "Are",
+          "Is"
+        ],
+        [
+          "any",
+          "a",
+          "an"
+        ]
+      ],
+      "answer": [
+        "Are",
+        "any"
+      ]
+    },
+    {
+      "id": "u3w2_g13",
+      "tag": "building",
+      "prompt": "那是我的教学楼。我每天都去那里。",
+      "scaffold_hint": "名词前用 my；第二句说谁去，用 I。",
+      "explanation": "That is my classroom building. I go there every day. 名词前用 my；第二句说谁去，用 I。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-building"
+        ],
+        "reading_hint": "That is my classroom building. I go there every day.\n名词前用 my；第二句说谁去，用 I。",
+        "checks": [
+          {
+            "prompt": "building 的意思是？",
+            "options": [
+              "抽屉",
+              "建筑物；房子"
+            ],
+            "answer": "建筑物；房子",
+            "explanation": "building 表示建筑物；房子。"
+          },
+          {
+            "prompt": "That is ____ classroom building. I go there every day.",
+            "options": [
+              "I",
+              "my"
+            ],
+            "answer": "my",
+            "explanation": "名词前用 my；第二句说谁去，用 I。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "That is ",
+        " classroom building. ",
+        " go there every day."
+      ],
+      "options": [
+        [
+          "my",
+          "I",
+          "me"
+        ],
+        [
+          "My",
+          "Me",
+          "I"
+        ]
+      ],
+      "answer": [
+        "my",
+        "I"
+      ]
+    },
+    {
+      "id": "u3w2_g14",
+      "tag": "office",
+      "prompt": "这是李老师。她的办公室在楼里。",
+      "scaffold_hint": "This is 用来介绍一个人；office 前用 Her。",
+      "explanation": "This is Ms Li. Her office is in the building. This is 用来介绍一个人；office 前用 Her。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-office"
+        ],
+        "reading_hint": "This is Ms Li. Her office is in the building.\nThis is 用来介绍一个人；office 前用 Her。",
+        "checks": [
+          {
+            "prompt": "office 的意思是？",
+            "options": [
+              "办公室",
+              "角；墙角；街角"
+            ],
+            "answer": "办公室",
+            "explanation": "office 表示办公室。"
+          },
+          {
+            "prompt": "This ____ Ms Li. Her office is in the building.",
+            "options": [
+              "are",
+              "is"
+            ],
+            "answer": "is",
+            "explanation": "This is 用来介绍一个人；office 前用 Her。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "This ",
+        " Ms Li. ",
+        " office is in the building."
+      ],
+      "options": [
+        [
+          "are",
+          "am",
+          "is"
+        ],
+        [
+          "He",
+          "Her",
+          "She"
+        ]
+      ],
+      "answer": [
+        "is",
+        "Her"
+      ]
+    },
+    {
+      "id": "u3w2_g15",
+      "tag": "sports field",
+      "prompt": "我弟弟放学后在运动场踢足球。",
+      "scaffold_hint": "my brother 是一个人，用 plays；放学后是 after school。",
+      "explanation": "My brother plays football on the sports field after school. my brother 是一个人，用 plays；放学后是 after school。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-sports-field"
+        ],
+        "reading_hint": "My brother plays football on the sports field after school.\nmy brother 是一个人，用 plays；放学后是 after school。",
+        "checks": [
+          {
+            "prompt": "sports field 的意思是？",
+            "options": [
+              "在对面",
+              "运动场"
+            ],
+            "answer": "运动场",
+            "explanation": "sports field 表示运动场。"
+          },
+          {
+            "prompt": "My brother ____ football on the sports field after school.",
+            "options": [
+              "play",
+              "plays"
+            ],
+            "answer": "plays",
+            "explanation": "my brother 是一个人，用 plays；放学后是 after school。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "My brother ",
+        " football on the sports field ",
+        " school."
+      ],
+      "options": [
+        [
+          "playing",
+          "plays",
+          "play"
+        ],
+        [
+          "after",
+          "between",
+          "across"
+        ]
+      ],
+      "answer": [
+        "plays",
+        "after"
+      ]
+    },
+    {
+      "id": "u3w2_g16",
+      "tag": "flag",
+      "prompt": "我们早上升旗。",
+      "scaffold_hint": "We 后面用 raise；在早上是 in the morning。",
+      "explanation": "We raise the flag in the morning. We 后面用 raise；在早上是 in the morning。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-flag"
+        ],
+        "reading_hint": "We raise the flag in the morning.\nWe 后面用 raise；在早上是 in the morning。",
+        "checks": [
+          {
+            "prompt": "flag 的意思是？",
+            "options": [
+              "旗；旗帜",
+              "书架；书柜"
+            ],
+            "answer": "旗；旗帜",
+            "explanation": "flag 表示旗；旗帜。"
+          },
+          {
+            "prompt": "We ____ the flag in the morning.",
+            "options": [
+              "raises",
+              "raise"
+            ],
+            "answer": "raise",
+            "explanation": "We 后面用 raise；在早上是 in the morning。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "We ",
+        " the flag ",
+        " the morning."
+      ],
+      "options": [
+        [
+          "raise",
+          "raises",
+          "raising"
+        ],
+        [
+          "on",
+          "at",
+          "in"
+        ]
+      ],
+      "answer": [
+        "raise",
+        "in"
+      ]
+    },
+    {
+      "id": "u3w2_g17",
+      "tag": "seat",
+      "prompt": "这些是我们的座位。",
+      "scaffold_hint": "seats 是多个，用 These；座位前用 our。",
+      "explanation": "These are our seats. seats 是多个，用 These；座位前用 our。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-seat"
+        ],
+        "reading_hint": "These are our seats.\nseats 是多个，用 These；座位前用 our。",
+        "checks": [
+          {
+            "prompt": "seat 的意思是？",
+            "options": [
+              "屏幕；银幕",
+              "座位"
+            ],
+            "answer": "座位",
+            "explanation": "seat 表示座位。"
+          },
+          {
+            "prompt": "____ are our seats.",
+            "options": [
+              "This",
+              "These"
+            ],
+            "answer": "These",
+            "explanation": "seats 是多个，用 These；座位前用 our。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "",
+        " are ",
+        " seats."
+      ],
+      "options": [
+        [
+          "This",
+          "That",
+          "These"
+        ],
+        [
+          "us",
+          "our",
+          "we"
+        ]
+      ],
+      "answer": [
+        "These",
+        "our"
+      ]
+    },
+    {
+      "id": "u3w2_g18",
+      "tag": "large",
+      "prompt": "我们的学校很大。里面有两个运动场。",
+      "scaffold_hint": "一所学校用 is；两个运动场用 are。",
+      "explanation": "Our school is large. There are two sports fields in it. 一所学校用 is；两个运动场用 are。",
+      "source_note": "项目原创巩固题；按任课教师提供的进度编排，非教材逐字摘录 · Section A",
+      "support": {
+        "word_ids": [
+          "u3-large"
+        ],
+        "reading_hint": "Our school is large. There are two sports fields in it.\n一所学校用 is；两个运动场用 are。",
+        "checks": [
+          {
+            "prompt": "large 的意思是？",
+            "options": [
+              "大的；大号的",
+              "令人惊奇的"
+            ],
+            "answer": "大的；大号的",
+            "explanation": "large 表示大的；大号的。"
+          },
+          {
+            "prompt": "Our school ____ large. There are two sports fields in it.",
+            "options": [
+              "are",
+              "is"
+            ],
+            "answer": "is",
+            "explanation": "一所学校用 is；两个运动场用 are。"
+          }
+        ]
+      },
+      "type": "cloze",
+      "segments": [
+        "Our school ",
+        " large. There ",
+        " two sports fields in it."
+      ],
+      "options": [
+        [
+          "am",
+          "is",
+          "are"
+        ],
+        [
+          "are",
+          "is",
+          "am"
+        ]
+      ],
+      "answer": [
+        "is",
+        "are"
+      ]
+    }
+  ],
+  "stage3_challenge": {
+    "title": "介绍校园一角",
+    "prompt": "用三句话介绍校园的一角。说说有什么、在哪里；用上 There is / There are 和一个方位词块。",
+    "min_sentences": 3,
+    "required_keywords": [
+      "next to",
+      "across from",
+      "in front of",
+      "between",
+      "at the back of"
+    ],
+    "target_phrases": [
+      "There is",
+      "There are"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+[Unit]
+Description=Weekly Learn student platform
+After=network.target
+
+[Service]
+Type=simple
+User=weekly-learn
+Group=weekly-learn
+WorkingDirectory=/opt/weekly-learn/current
+EnvironmentFile=/etc/weekly-learn.env
+ExecStart=/usr/bin/node --max-old-space-size=160 /opt/weekly-learn/current/server.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+StateDirectory=weekly-learn
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/weekly-learn
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

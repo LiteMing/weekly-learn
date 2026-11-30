@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "sentence-park",
+  "title": "我的游乐场",
+  "subtitle": "拼出一句英语，建起一处风景",
+  "description": "用 There is / There are 和方位词布置自己的游乐场。建造、移动和拆除都要用英语下指令，再和同学比较布局评分。",
+  "category": "兴趣探索",
+  "subject": "英语 × 空间设计",
+  "edition_label": "第一期",
+  "cover_text": "FUN",
+  "sort_order": 30,
+  "status": "draft",
+  "lessons": [
+    {
+      "id": "build-your-park",
+      "version": 1,
+      "title": "开园计划",
+      "summary": "用句子安排设施的位置，设计自己的游乐场。",
+      "goals": [
+        "用 There is / There are 描述设施",
+        "用方位词表达布局",
+        "用英语调整自己的设计"
+      ],
+      "status": "draft",
+      "source_note": "项目原创空间语言活动。评分仅用于比较本活动内的布局，不是英语成绩。",
+      "prerequisites": [],
+      "steps": [
+        {
+          "id": "park",
+          "kind": "park",
+          "title": "我的游乐场",
+          "instruction": "选设施，定位置，拼一句英语让它落地。",
+          "park": { "season_id": "u3-park-v1", "budget": 18 }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "bank_id": "whiteboard-classroom-v1",
+  "title": "同屏英语练习",
+  "source_status": "demo",
+  "source_reference": "白板独立练习题库",
+  "questions": [
+    {
+      "id": "board-1",
+      "pool": "core",
+      "topic": "am / is / are",
+      "prompt": "My friends ___ in the art room.",
+      "type": "choice",
+      "options": ["am", "is", "are"],
+      "answer": "are",
+      "explanation": "friends 指多个朋友，和 are 搭配。"
+    },
+    {
+      "id": "board-2",
+      "pool": "core",
+      "topic": "There be",
+      "prompt": "There ___ three maps on the wall.",
+      "type": "choice",
+      "options": ["are", "am", "is"],
+      "answer": "are",
+      "explanation": "three maps 是复数，表示“有三张地图”用 There are。"
+    },
+    {
+      "id": "board-3",
+      "pool": "core",
+      "topic": "校园地点",
+      "prompt": "Where do students usually eat lunch?",
+      "type": "choice",
+      "options": ["In the gym.", "In the dining hall.", "On the sports field."],
+      "answer": "In the dining hall.",
+      "explanation": "dining hall 是餐厅。"
+    },
+    {
+      "id": "board-4",
+      "pool": "core",
+      "topic": "人称代词",
+      "prompt": "Amy and I are in Class Eight. ___ are classmates.",
+      "type": "choice",
+      "options": ["They", "She", "We"],
+      "answer": "We",
+      "explanation": "Amy and I 指“我和艾米”，可以用 We 代替。"
+    },
+    {
+      "id": "board-5",
+      "pool": "core",
+      "topic": "方位表达",
+      "prompt": "“球在盒子里面。” The ball is ___ the box.",
+      "type": "choice",
+      "options": ["next to", "in", "on"],
+      "answer": "in",
+      "explanation": "in 表示“在……里面”。"
+    },
+    {
+      "id": "board-6",
+      "pool": "core",
+      "topic": "There be",
+      "prompt": "___ there a clock in your classroom?",
+      "type": "choice",
+      "options": ["Is", "Are", "Do"],
+      "answer": "Is",
+      "explanation": "a clock 表示一个钟，提问用 Is there 开头。"
+    },
+    {
+      "id": "board-7",
+      "pool": "core",
+      "topic": "打招呼",
+      "prompt": "A: Good afternoon, Ella. B: ___",
+      "type": "choice",
+      "options": ["Good night.", "Good morning.", "Good afternoon."],
+      "answer": "Good afternoon.",
+      "explanation": "Good afternoon 用来在下午打招呼。"
+    },
+    {
+      "id": "board-8",
+      "pool": "core",
+      "topic": "单复数",
+      "prompt": "One box, two ___.",
+      "type": "choice",
+      "options": ["boxs", "boxes", "box"],
+      "answer": "boxes",
+      "explanation": "box 以 x 结尾，复数加 -es。"
+    },
+    {
+      "id": "board-9",
+      "pool": "core",
+      "topic": "方位表达",
+      "prompt": "“图书馆在体育馆旁边。” The library is ___ the gym.",
+      "type": "choice",
+      "options": ["behind", "between", "next to"],
+      "answer": "next to",
+      "explanation": "next to 表示“紧挨着，在……旁边”。"
+    },
+    {
+      "id": "board-10",
+      "pool": "core",
+      "topic": "课堂用语",
+      "prompt": "The teacher says, “Open your books, please.” What should you do?",
+      "type": "choice",
+      "options": ["打开书", "关上门", "举手"],
+      "answer": "打开书",
+      "explanation": "Open your books 的意思是“打开你们的书”。"
+    },
+    {
+      "id": "board-11",
+      "pool": "core",
+      "topic": "some / any",
+      "prompt": "Are there ___ pictures on the wall?",
+      "type": "choice",
+      "options": ["some", "a", "any"],
+      "answer": "any",
+      "explanation": "这里是在问“有没有图片”，用 any。"
+    },
+    {
+      "id": "board-12",
+      "pool": "core",
+      "topic": "物主代词",
+      "prompt": "Tom has a blue bag. ___ bag is on the chair.",
+      "type": "choice",
+      "options": ["His", "Her", "My"],
+      "answer": "His",
+      "explanation": "Tom 是男生，His bag 表示“他的书包”。"
+    },
+    {
+      "id": "board-13",
+      "pool": "core",
+      "topic": "方位表达",
+      "prompt": "“花园在教室后面。” The garden is ___ the classroom.",
+      "type": "choice",
+      "options": ["on", "behind", "in"],
+      "answer": "behind",
+      "explanation": "behind 表示“在……后面”。"
+    },
+    {
+      "id": "board-14",
+      "pool": "core",
+      "topic": "基本问句",
+      "prompt": "___ is your classroom? — It is next to the library.",
+      "type": "choice",
+      "options": ["What", "Who", "Where"],
+      "answer": "Where",
+      "explanation": "答句说的是位置，用 Where 提问。"
+    },
+    {
+      "id": "board-15",
+      "pool": "core",
+      "topic": "词块",
+      "prompt": "“和朋友一起玩”怎么说？",
+      "type": "choice",
+      "options": [
+        "play with friends",
+        "play for friends",
+        "play between friends"
+      ],
+      "answer": "play with friends",
+      "explanation": "with 在这里表示“和……一起”。"
+    },
+    {
+      "id": "board-16",
+      "pool": "core",
+      "topic": "There be",
+      "prompt": "There is ___ old desk near the door.",
+      "type": "choice",
+      "options": ["a", "an", "two"],
+      "answer": "an",
+      "explanation": "old 开头是元音音素，前面用 an。"
+    },
+    {
+      "id": "board-17",
+      "pool": "core",
+      "topic": "校园地点",
+      "prompt": "You can read many books in the ___.",
+      "type": "choice",
+      "options": ["library", "gym", "dining hall"],
+      "answer": "library",
+      "explanation": "library 是图书馆。"
+    },
+    {
+      "id": "board-18",
+      "pool": "core",
+      "topic": "方位表达",
+      "prompt": "“铅笔在书和尺子之间。” The pencil is ___ the book and the ruler.",
+      "type": "choice",
+      "options": ["under", "on", "between"],
+      "answer": "between",
+      "explanation": "between A and B 表示“在 A 和 B 之间”。"
+    },
+    {
+      "id": "board-19",
+      "pool": "core",
+      "topic": "There be",
+      "prompt": "Are there any trees here? — Yes, ___.",
+      "type": "choice",
+      "options": ["there is", "there are", "they do"],
+      "answer": "there are",
+      "explanation": "Are there 开头的问句，可以用 Yes, there are 回答。"
+    },
+    {
+      "id": "board-20",
+      "pool": "core",
+      "topic": "am / is / are",
+      "prompt": "I ___ in the school library now.",
+      "type": "choice",
+      "options": ["is", "are", "am"],
+      "answer": "am",
+      "explanation": "I 和 am 搭配。"
+    },
+    {
+      "id": "board-21",
+      "pool": "preview",
+      "topic": "学科词汇",
+      "prompt": "In ___, we work with numbers.",
+      "type": "choice",
+      "options": ["art", "music", "maths"],
+      "answer": "maths",
+      "explanation": "maths 是数学。"
+    },
+    {
+      "id": "board-22",
+      "pool": "preview",
+      "topic": "Why / Because",
+      "prompt": "Why do you like science? — ___ I like to learn how things work.",
+      "type": "choice",
+      "options": ["But", "Because", "Where"],
+      "answer": "Because",
+      "explanation": "Why 问原因，用 Because 说明原因。"
+    },
+    {
+      "id": "board-23",
+      "pool": "preview",
+      "topic": "星期",
+      "prompt": "Today is Monday. Tomorrow is ___.",
+      "type": "choice",
+      "options": ["Tuesday", "Sunday", "Friday"],
+      "answer": "Tuesday",
+      "explanation": "Monday 是星期一，下一天是 Tuesday（星期二）。"
+    },
+    {
+      "id": "board-24",
+      "pool": "preview",
+      "topic": "频率表达",
+      "prompt": "I read English every day. How often do I read it?",
+      "type": "choice",
+      "options": ["只读一次", "每天", "每周五"],
+      "answer": "每天",
+      "explanation": "every day 表示“每天”。"
+    },
+    {
+      "id": "board-25",
+      "pool": "preview",
+      "topic": "能力表达",
+      "prompt": "I can draw pictures. I want to join the ___ club.",
+      "type": "choice",
+      "options": ["music", "sports", "art"],
+      "answer": "art",
+      "explanation": "draw pictures 是画画，可以参加 art club（美术社团）。"
+    },
+    {
+      "id": "board-26",
+      "pool": "preview",
+      "topic": "时间表达",
+      "prompt": "Our first class starts ___ eight o'clock.",
+      "type": "choice",
+      "options": ["on", "at", "in"],
+      "answer": "at",
+      "explanation": "具体时刻 eight o'clock 前面用 at。"
+    },
+    {
+      "id": "board-27",
+      "pool": "preview",
+      "topic": "连词",
+      "prompt": "I like art, ___ my brother likes music.",
+      "type": "choice",
+      "options": ["but", "because", "so"],
+      "answer": "but",
+      "explanation": "前后两个人的喜好不同，这里可以用 but 连接。"
+    },
+    {
+      "id": "board-28",
+      "pool": "extension",
+      "topic": "校园导览",
+      "prompt": "“体育馆在餐厅对面。”",
+      "explanation": "across from 表示“在……对面”。",
+      "type": "order",
+      "tokens": ["The gym", "is", "across from", "the dining hall", "."],
+      "answer": ["The gym", "is", "across from", "the dining hall", "."]
+    },
+    {
+      "id": "board-29",
+      "pool": "extension",
+      "topic": "There be",
+      "prompt": "“窗边有两把椅子。”",
+      "explanation": "two chairs 是两把椅子，用 There are。",
+      "type": "order",
+      "tokens": ["There", "are", "two chairs", "by the window", "."],
+      "answer": ["There", "are", "two chairs", "by the window", "."]
+    },
+    {
+      "id": "board-30",
+      "pool": "extension",
+      "topic": "提问方位",
+      "prompt": "“运动场在哪里？”",
+      "explanation": "问地点先用 Where，再说 is 和地点。",
+      "type": "order",
+      "tokens": ["Where", "is", "the sports field", "?"],
+      "answer": ["Where", "is", "the sports field", "?"]
+    },
+    {
+      "id": "board-31",
+      "pool": "extension",
+      "topic": "There be",
+      "prompt": "“教室里有地图吗？”",
+      "explanation": "提问时把 Are 放在 There 前面。",
+      "type": "order",
+      "tokens": ["Are", "there", "any maps", "in the classroom", "?"],
+      "answer": ["Are", "there", "any maps", "in the classroom", "?"]
+    },
+    {
+      "id": "board-32",
+      "pool": "extension",
+      "topic": "方位表达",
+      "prompt": "“墙上有一块钟。”",
+      "explanation": "a clock 是一个钟，on the wall 表示“在墙上”。",
+      "type": "order",
+      "tokens": ["There", "is", "a clock", "on the wall", "."],
+      "answer": ["There", "is", "a clock", "on the wall", "."]
+    },
+    {
+      "id": "board-33",
+      "pool": "extension",
+      "topic": "方位表达",
+      "prompt": "“这张桌子在房间的角落。”",
+      "explanation": "in the corner of the room 表示“在房间里面的角落”。",
+      "type": "order",
+      "tokens": ["The desk", "is", "in the corner", "of the room", "."],
+      "answer": ["The desk", "is", "in the corner", "of the room", "."]
+    },
+    {
+      "id": "board-34",
+      "pool": "extension",
+      "topic": "方位表达",
+      "prompt": "“美术室在图书馆和体育馆之间。”",
+      "explanation": "between A and B 表示“在 A 和 B 之间”。",
+      "type": "order",
+      "tokens": [
+        "The art room",
+        "is",
+        "between",
+        "the library",
+        "and",
+        "the gym",
+        "."
+      ],
+      "answer": [
+        "The art room",
+        "is",
+        "between",
+        "the library",
+        "and",
+        "the gym",
+        "."
+      ]
+    },
+    {
+      "id": "board-35",
+      "pool": "extension",
+      "topic": "There be",
+      "prompt": "“门旁边有一个箱子吗？”",
+      "explanation": "一个箱子是 a box，可以用 Is there 提问。",
+      "type": "order",
+      "tokens": ["Is", "there", "a box", "next to the door", "?"],
+      "answer": ["Is", "there", "a box", "next to the door", "?"]
+    }
+  ]
+}

@@ -1,0 +1,1131 @@
+{
+  "schema_version": 1,
+  "bank_id": "demo-ladder-v3-foundations",
+  "title": "Starter–U3 · 复习 / 预习 / 拓展",
+  "source_status": "demo",
+  "source_reference": "项目原创练习：Starter Unit 1–3、Unit 1–2 的主题复习与 U3 校园题；预习题保持独立。不是教材原题，未核验 2026 版词表和具体进度，待任课教师审核。",
+  "questions": [
+    {
+      "id": "core-be-1",
+      "pool": "core",
+      "topic": "There be 单复数",
+      "prompt": "There ____ a library in our school.",
+      "options": ["is", "are", "have", "has"],
+      "answer": "is",
+      "explanation": "一座图书馆：这里说的是一个，用 There is。",
+      "type": "choice"
+    },
+    {
+      "id": "core-be-2",
+      "pool": "core",
+      "topic": "There be 单复数",
+      "prompt": "There ____ two gyms in our school.",
+      "options": ["is", "are", "have", "has"],
+      "answer": "are",
+      "explanation": "两个体育馆：这里说的是多个，用 There are。",
+      "type": "choice"
+    },
+    {
+      "id": "core-be-3",
+      "pool": "core",
+      "topic": "There be 单复数",
+      "prompt": "There ____ a dining hall in our school.",
+      "options": ["is", "are", "have", "has"],
+      "answer": "is",
+      "explanation": "一个食堂：这里说的是一个，用 There is。",
+      "type": "choice"
+    },
+    {
+      "id": "core-be-4",
+      "pool": "core",
+      "topic": "There be 单复数",
+      "prompt": "There ____ three classrooms in our school.",
+      "options": ["is", "are", "have", "has"],
+      "answer": "are",
+      "explanation": "三间教室：这里说的是多个，用 There are。",
+      "type": "choice"
+    },
+    {
+      "id": "core-be-5",
+      "pool": "core",
+      "topic": "There be 单复数",
+      "prompt": "There ____ an art building in our school.",
+      "options": ["is", "are", "have", "has"],
+      "answer": "is",
+      "explanation": "一栋美术楼：这里说的是一个，用 There is。",
+      "type": "choice"
+    },
+    {
+      "id": "core-be-6",
+      "pool": "core",
+      "topic": "There be 单复数",
+      "prompt": "There ____ two notice boards in our school.",
+      "options": ["is", "are", "have", "has"],
+      "answer": "are",
+      "explanation": "两块公告板：这里说的是多个，用 There are。",
+      "type": "choice"
+    },
+    {
+      "id": "core-words-1",
+      "pool": "core",
+      "topic": "校园与方位",
+      "prompt": "The gym is ____ the library.\n体育馆紧挨着图书馆。",
+      "options": ["next to", "across from", "between", "behind"],
+      "answer": "next to",
+      "explanation": "next to 表示紧挨着；across from 表示在对面。",
+      "type": "choice"
+    },
+    {
+      "id": "core-words-2",
+      "pool": "core",
+      "topic": "校园与方位",
+      "prompt": "The library is ____ the gym.\n图书馆在体育馆的对面。",
+      "options": ["next to", "across from", "under", "in"],
+      "answer": "across from",
+      "explanation": "across from 用来说明两个地点相对的位置。",
+      "type": "choice"
+    },
+    {
+      "id": "core-words-3",
+      "pool": "core",
+      "topic": "校园与方位",
+      "prompt": "The art building is ____ the gym and the library.",
+      "options": ["next to", "between", "across", "front"],
+      "answer": "between",
+      "explanation": "between A and B 表示在 A 和 B 之间。",
+      "type": "choice"
+    },
+    {
+      "id": "core-words-4",
+      "pool": "core",
+      "topic": "校园与方位",
+      "prompt": "We have lunch in the ____.",
+      "options": ["dining hall", "sports field", "art building", "locker"],
+      "answer": "dining hall",
+      "explanation": "dining hall 是食堂；have lunch 是吃午饭。",
+      "type": "choice"
+    },
+    {
+      "id": "core-words-5",
+      "pool": "core",
+      "topic": "校园与方位",
+      "prompt": "Are there any lockers in the classroom?\n选择肯定回答。",
+      "options": [
+        "Yes, there are.",
+        "Yes, there is.",
+        "Yes, they do.",
+        "Yes, it is."
+      ],
+      "answer": "Yes, there are.",
+      "explanation": "Are there 开头询问多个东西，肯定回答用 Yes, there are.",
+      "type": "choice"
+    },
+    {
+      "id": "core-words-6",
+      "pool": "core",
+      "topic": "校园与方位",
+      "prompt": "There ____ two books on the desk.",
+      "options": ["is", "are", "has", "am"],
+      "answer": "are",
+      "explanation": "two books 是两本书，用 There are。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-1",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "I ____ English every day.",
+      "options": ["study", "studies", "studying", "is study"],
+      "answer": "study",
+      "explanation": "主语是 I，这里用 study 原形。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-2",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "She ____ English every day.",
+      "options": ["study", "studies", "studying", "are study"],
+      "answer": "studies",
+      "explanation": "这里说的是她一个人，每天学习，用 studies。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-3",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "He ____ to school on Monday.",
+      "options": ["go", "goes", "going", "are go"],
+      "answer": "goes",
+      "explanation": "he 后面在这里用 goes，表示经常发生的动作。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-4",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "____ you like music?",
+      "options": ["Do", "Does", "Is", "Are"],
+      "answer": "Do",
+      "explanation": "问 you 喜不喜欢，普通一般现在时动作问句用 Do you ...?",
+      "type": "choice"
+    },
+    {
+      "id": "preview-5",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "____ she like music?",
+      "options": ["Do", "Does", "Is", "Are"],
+      "answer": "Does",
+      "explanation": "问 she 喜不喜欢，用 Does she like ...?，like 保持原形。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-6",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "He does not ____ basketball on Monday.",
+      "options": ["play", "plays", "playing", "is play"],
+      "answer": "play",
+      "explanation": "does not 已经帮忙表示否定，后面的动作 play 用原形。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-7",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "I like English ____ it is interesting.",
+      "options": ["because", "but", "or", "so"],
+      "answer": "because",
+      "explanation": "后半句在说明喜欢的原因，用 because。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-8",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "I like maths, ____ my brother likes music.\n表达两个人的喜好不同。",
+      "options": ["but", "because", "so", "if"],
+      "answer": "but",
+      "explanation": "这里用 but 对比两个人不同的喜好。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-9",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "We have English ____ Monday.",
+      "options": ["on", "in", "at", "to"],
+      "answer": "on",
+      "explanation": "表示在星期几，用 on。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-10",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "Which subject is about numbers?",
+      "options": ["Maths.", "Music.", "Art.", "PE."],
+      "answer": "Maths.",
+      "explanation": "numbers 是数字，这里指向 Maths（数学）。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-11",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "Music is my favourite subject.\n这句话主要谈的是：",
+      "options": ["最喜欢的学科", "学校的位置", "午餐地点", "教室数量"],
+      "answer": "最喜欢的学科",
+      "explanation": "favourite subject 表示最喜欢的学科。",
+      "type": "choice"
+    },
+    {
+      "id": "preview-12",
+      "pool": "preview",
+      "topic": "新句型预览 · 教师确认进度",
+      "prompt": "What subject do you like?\n选择合适回答。",
+      "options": [
+        "I like art.",
+        "It is next to the gym.",
+        "There are two.",
+        "On the desk."
+      ],
+      "answer": "I like art.",
+      "explanation": "问题问你喜欢什么学科，直接回答 I like art.。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-read-1",
+      "pool": "extension",
+      "topic": "语篇找线索",
+      "prompt": "Our library is next to the art building. The gym is across from the library. We read books in the library.\n\nWhere do we read books?",
+      "options": [
+        "In the library.",
+        "In the gym.",
+        "On the sports field.",
+        "In the dining hall."
+      ],
+      "answer": "In the library.",
+      "explanation": "最后一句直接给出 read books in the library。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-read-2",
+      "pool": "extension",
+      "topic": "语篇找线索",
+      "prompt": "There are two gyms in our school. There is one dining hall. The library is behind the dining hall.\n\nHow many gyms are there?",
+      "options": ["One.", "Two.", "Three.", "Four."],
+      "answer": "Two.",
+      "explanation": "two gyms 说明体育馆有两个。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-read-3",
+      "pool": "extension",
+      "topic": "语篇找线索",
+      "prompt": "The classroom has a whiteboard. There are no lockers. We put our books in the desk drawers.\n\nWhere are the books?",
+      "options": [
+        "In the desk drawers.",
+        "In the lockers.",
+        "Under the gym.",
+        "On the sports field."
+      ],
+      "answer": "In the desk drawers.",
+      "explanation": "最后一句说书放在课桌抽屉里，不能只看到 lockers 就选它。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-read-4",
+      "pool": "extension",
+      "topic": "语篇找线索",
+      "prompt": "The library is between the gym and the art building. The dining hall is behind the gym.\n\nWhich building is between two places?",
+      "options": [
+        "The library.",
+        "The dining hall.",
+        "The gym.",
+        "The art building."
+      ],
+      "answer": "The library.",
+      "explanation": "第一句的主语是 the library，它位于两个地点之间。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-read-5",
+      "pool": "extension",
+      "topic": "语篇找线索",
+      "prompt": "Lily likes art because she likes drawing. Her brother likes music. They both like English.\n\nWhich subject do both children like?",
+      "options": ["English.", "Art.", "Music.", "Maths."],
+      "answer": "English.",
+      "explanation": "both 表示两者都，最后一句说明两人都喜欢英语。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-read-6",
+      "pool": "extension",
+      "topic": "语篇找线索",
+      "prompt": "We have English on Monday and Tuesday. We have PE on Wednesday. We have art on Friday.\n\nOn which day do we have PE?",
+      "options": ["Monday.", "Tuesday.", "Wednesday.", "Friday."],
+      "answer": "Wednesday.",
+      "explanation": "找到 PE 所在的句子，对应 Wednesday。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-logic-1",
+      "pool": "extension",
+      "topic": "阅读与轻推理",
+      "prompt": "There are four desks. Each desk has two books.\nHow many books are there?",
+      "options": ["Two.", "Four.", "Six.", "Eight."],
+      "answer": "Eight.",
+      "explanation": "四张课桌，每张两本，共八本；先读 each desk has two books。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-logic-2",
+      "pool": "extension",
+      "topic": "阅读与轻推理",
+      "prompt": "The gym is next to the library. The library is next to the dining hall.\n能否确定体育馆就在食堂旁边？",
+      "options": [
+        "不能，仅凭这两句话还不够。",
+        "能，两个 next to 一定可以连起来。",
+        "能，体育馆就是食堂。",
+        "能，三个地点一定在同一条直线上。"
+      ],
+      "answer": "不能，仅凭这两句话还不够。",
+      "explanation": "邻接关系不能直接传递；不要补出原文没有说明的位置。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-logic-3",
+      "pool": "extension",
+      "topic": "阅读与轻推理",
+      "prompt": "There is a library in our school. There are many books in it.\n第二句中的 it 指什么？",
+      "options": ["The library.", "Our school bus.", "The books.", "The gym."],
+      "answer": "The library.",
+      "explanation": "根据前后句，书在刚提到的图书馆里，it 指 the library。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-logic-4",
+      "pool": "extension",
+      "topic": "阅读与轻推理",
+      "prompt": "Sam likes PE. He plays basketball after school.\n哪句话最有原文依据？",
+      "options": [
+        "Sam plays basketball after school.",
+        "Sam never reads books.",
+        "Sam dislikes English.",
+        "Sam has no friends."
+      ],
+      "answer": "Sam plays basketball after school.",
+      "explanation": "只能根据已有信息判断，其他说法原文没有提到。",
+      "type": "choice"
+    },
+    {
+      "id": "extension-order-1",
+      "type": "order",
+      "pool": "extension",
+      "topic": "连词成句",
+      "prompt": "教室里有储物柜吗？\n点击下方词块，排成一个问句。",
+      "tokens": ["lockers", "in", "Are", "the classroom", "any", "there", "?"],
+      "answer": ["Are", "there", "any", "lockers", "in", "the classroom", "?"],
+      "explanation": "Are there any lockers in the classroom? 问有没有一些储物柜，用 Are there 开头。"
+    },
+    {
+      "id": "extension-order-2",
+      "type": "order",
+      "pool": "extension",
+      "topic": "连词成句",
+      "prompt": "教师楼在学校礼堂的对面。\n把地点和方位连起来。",
+      "tokens": [
+        "across from",
+        "the school hall",
+        ".",
+        "The teachers' building",
+        "is"
+      ],
+      "answer": [
+        "The teachers' building",
+        "is",
+        "across from",
+        "the school hall",
+        "."
+      ],
+      "explanation": "The teachers' building is across from the school hall. ‘地点 + is + 方位 + 地点’可以说明位置。"
+    },
+    {
+      "id": "foundation-su1_hello",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU1 · W1 · 日常问候",
+      "prompt": "早上见到老师，你会说：",
+      "options": ["Good morning!", "Good night!", "Goodbye!", "Thank you!"],
+      "answer": "Good morning!",
+      "explanation": "Good morning! 用于早晨问候；Good night! 通常用于晚间告别或睡前。"
+    },
+    {
+      "id": "foundation-su1_letters",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU1 · W1 · 字母大小写",
+      "prompt": "Which is the lowercase form of B?\n大写 B 对应哪个小写字母？",
+      "options": ["d", "p", "b", "q"],
+      "answer": "b",
+      "explanation": "大写 B 对应小写 b。这里只检查字形；字母发音需要另外听、读。"
+    },
+    {
+      "id": "foundation-su1_name-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU1 · W1 · 姓名问答",
+      "prompt": "介绍自己：我的名字是 Lin。\nMy ____ is Lin.",
+      "options": ["name", "colour", "book"],
+      "answer": "name",
+      "explanation": "My name is Lin. 用来介绍名字；如果以 I 开头，可以说 I am Lin。"
+    },
+    {
+      "id": "foundation-su1_name-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU1 · W1 · 姓名问答",
+      "prompt": "介绍自己：我的名字是 Lin。\nMy name ____ Lin.",
+      "options": ["is", "am", "are"],
+      "answer": "is",
+      "explanation": "My name is Lin. 用来介绍名字；如果以 I 开头，可以说 I am Lin。"
+    },
+    {
+      "id": "foundation-su1_am",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU1 · W1 · I am",
+      "prompt": "I ____ Chen.\n我是 Chen。",
+      "options": ["is", "are", "am", "be"],
+      "answer": "am",
+      "explanation": "I 和 am 搭配：I am Chen. 不用 I is 或 I are。"
+    },
+    {
+      "id": "foundation-su1_reply",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU1 · W1 · 问候回应",
+      "prompt": "— Nice to meet you.\n— ____",
+      "options": [
+        "Goodbye.",
+        "Nice to meet you too.",
+        "It is a pen.",
+        "I am ten."
+      ],
+      "answer": "Nice to meet you too.",
+      "explanation": "初次见面时，Nice to meet you. 常回应 Nice to meet you too."
+    },
+    {
+      "id": "foundation-su1_how-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU1 · W1 · How are you",
+      "prompt": "— 你好吗？ — 我很好。\n— How ____ you? — I am fine.",
+      "options": ["are", "am", "is"],
+      "answer": "are",
+      "explanation": "How are you? 用来问候近况。I am fine. 是一种回应。"
+    },
+    {
+      "id": "foundation-su1_how-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU1 · W1 · How are you",
+      "prompt": "— 你好吗？ — 我很好。\n— How are you? — I ____ fine.",
+      "options": ["am", "are", "is"],
+      "answer": "am",
+      "explanation": "How are you? 用来问候近况。I am fine. 是一种回应。"
+    },
+    {
+      "id": "foundation-su2_ruler",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU2 · W1 · 常见物品",
+      "prompt": "I use a ____ to draw a straight line.\n我用尺子画直线。",
+      "options": ["ruler", "cap", "bike", "bag"],
+      "answer": "ruler",
+      "explanation": "ruler 是尺子。a ruler 是“一把尺子”。"
+    },
+    {
+      "id": "foundation-su2_blue",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU2 · W1 · 颜色词块",
+      "prompt": "My bag is ____.\n我的书包是蓝色的。",
+      "options": ["green", "yellow", "blue", "red"],
+      "answer": "blue",
+      "explanation": "blue 是蓝色，green 是绿色，yellow 是黄色，red 是红色。"
+    },
+    {
+      "id": "foundation-su2_my_bag-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU2 · W1 · 物品与颜色",
+      "prompt": "这是我的书包。它是黑色的。\nThis ____ my bag. It is black.",
+      "options": ["is", "are", "am"],
+      "answer": "is",
+      "explanation": "This is my bag. It is black. This is 用来介绍一个物品。"
+    },
+    {
+      "id": "foundation-su2_my_bag-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU2 · W1 · 物品与颜色",
+      "prompt": "这是我的书包。它是黑色的。\nThis is my bag. It is ____.",
+      "options": ["black", "red", "white"],
+      "answer": "black",
+      "explanation": "This is my bag. It is black. This is 用来介绍一个物品。"
+    },
+    {
+      "id": "foundation-su2_an",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU2 · W1 · a / an",
+      "prompt": "This is ____ eraser.",
+      "options": ["a", "an", "are", "am"],
+      "answer": "an",
+      "explanation": "eraser 以元音音素开头，前面用 an：an eraser。判断依据是读音，不只是首字母。"
+    },
+    {
+      "id": "foundation-su2_this",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU2 · W1 · 物品问答",
+      "prompt": "— What is this?\n— ____\n回答：它是一支钢笔。",
+      "options": ["It is a pen.", "I am Lin.", "It is blue.", "Good morning."],
+      "answer": "It is a pen.",
+      "explanation": "What is this? 问物品身份，可以回答 It is a pen. 颜色要用 What colour 问。"
+    },
+    {
+      "id": "foundation-su2_colour-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU2 · W1 · 颜色问答",
+      "prompt": "问自行车的颜色，并回答“它是蓝色的”。\nWhat ____ is your bike? It is blue.",
+      "options": ["colour", "name", "class"],
+      "answer": "colour",
+      "explanation": "What colour is your bike? It is blue. colour 表示颜色，It 和 is 搭配。"
+    },
+    {
+      "id": "foundation-su2_colour-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU2 · W1 · 颜色问答",
+      "prompt": "问自行车的颜色，并回答“它是蓝色的”。\nWhat colour is your bike? It ____ blue.",
+      "options": ["is", "are", "am"],
+      "answer": "is",
+      "explanation": "What colour is your bike? It is blue. colour 表示颜色，It 和 is 搭配。"
+    },
+    {
+      "id": "foundation-su3_cows",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU3 · W1 · 农场动物",
+      "prompt": "There are three ____.\n有三头奶牛。",
+      "options": ["cows", "ducks", "cats", "dogs"],
+      "answer": "cows",
+      "explanation": "cow 是奶牛；三头用 three cows。"
+    },
+    {
+      "id": "foundation-su3_plants",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU3 · W1 · 农场植物",
+      "prompt": "These are tomato ____.\n这些是番茄植株。",
+      "options": ["bags", "plants", "pens", "bikes"],
+      "answer": "plants",
+      "explanation": "tomato plants 是番茄植株。这里的 tomato 说明是哪种植物，plants 用复数。"
+    },
+    {
+      "id": "foundation-su3_how_many-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU3 · W1 · How many 问数量",
+      "prompt": "你能看见多少头奶牛？\nHow ____ cows can you see?",
+      "options": ["many", "colour", "old"],
+      "answer": "many",
+      "explanation": "How many cows can you see? How many 后接可数名词复数，如 cows。"
+    },
+    {
+      "id": "foundation-su3_how_many-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU3 · W1 · How many 问数量",
+      "prompt": "你能看见多少头奶牛？\nHow many ____ can you see?",
+      "options": ["cows", "cow", "a cow"],
+      "answer": "cows",
+      "explanation": "How many cows can you see? How many 后接可数名词复数，如 cows。"
+    },
+    {
+      "id": "foundation-su3_those",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU3 · W1 · those 与 are",
+      "prompt": "Those ____ ducks.",
+      "options": ["is", "are", "am", "a"],
+      "answer": "are",
+      "explanation": "Those 和复数 ducks 对应，句子用 Those are ducks。"
+    },
+    {
+      "id": "foundation-su3_sheep",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU3 · W1 · 名词单复数",
+      "prompt": "I can see two ____.\n我能看见两只绵羊。",
+      "options": ["sheep", "sheeps", "a sheep", "an sheep"],
+      "answer": "sheep",
+      "explanation": "sheep 单复数同形：one sheep、two sheep，不加 s。"
+    },
+    {
+      "id": "foundation-su3_these-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU3 · W1 · these 与 are",
+      "prompt": "这些是番茄植株。\n____ are tomato plants.",
+      "options": ["These", "This", "That"],
+      "answer": "These",
+      "explanation": "These are tomato plants. These 表示这些，与 are 及复数名词搭配。"
+    },
+    {
+      "id": "foundation-su3_these-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "SU3 · W1 · these 与 are",
+      "prompt": "这些是番茄植株。\nThese ____ tomato plants.",
+      "options": ["are", "is", "am"],
+      "answer": "are",
+      "explanation": "These are tomato plants. These 表示这些，与 are 及复数名词搭配。"
+    },
+    {
+      "id": "foundation-u1w1_from",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W1 · be from",
+      "prompt": "I am ____ China.\n我来自中国。",
+      "options": ["from", "under", "on", "with"],
+      "answer": "from",
+      "explanation": "be from 表示来自：I am from China。"
+    },
+    {
+      "id": "foundation-u1w1_old",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W1 · 年龄问答",
+      "prompt": "— ____ are you?\n— I am twelve.",
+      "options": ["What colour", "How old", "Where", "What class"],
+      "answer": "How old",
+      "explanation": "How old are you? 问年龄；I am twelve. 回答十二岁。"
+    },
+    {
+      "id": "foundation-u1w1_friend-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W1 · 介绍朋友",
+      "prompt": "她叫 May，她来自中国。\nHer name ____ May. She is from China.",
+      "options": ["is", "are", "am"],
+      "answer": "is",
+      "explanation": "Her name is May. She is from China. name 和 She 在这里都与 is 搭配。"
+    },
+    {
+      "id": "foundation-u1w1_friend-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W1 · 介绍朋友",
+      "prompt": "她叫 May，她来自中国。\nHer name is May. She is ____ China.",
+      "options": ["from", "in front of", "under"],
+      "answer": "from",
+      "explanation": "Her name is May. She is from China. name 和 She 在这里都与 is 搭配。"
+    },
+    {
+      "id": "foundation-u1w1_we",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W1 · we 与 are",
+      "prompt": "We ____ new friends.",
+      "options": ["is", "am", "are", "a"],
+      "answer": "are",
+      "explanation": "We 和 are 搭配：We are new friends. new friends 是新朋友。"
+    },
+    {
+      "id": "foundation-u1w1_he",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W1 · 人称代词",
+      "prompt": "Ming is a boy. ____ is my friend.",
+      "options": ["She", "He", "It", "They"],
+      "answer": "He",
+      "explanation": "这里用 He 指代前句的男孩；句首 H 要大写。"
+    },
+    {
+      "id": "foundation-u1w1_be-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W1 · am / is / are",
+      "prompt": "我叫 Lin，她叫 May。\nI ____ Lin. She is May.",
+      "options": ["am", "is", "are"],
+      "answer": "am",
+      "explanation": "I am Lin. She is May. I 用 am，she 在这里用 is。"
+    },
+    {
+      "id": "foundation-u1w1_be-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W1 · am / is / are",
+      "prompt": "我叫 Lin，她叫 May。\nI am Lin. She ____ May.",
+      "options": ["is", "am", "are"],
+      "answer": "is",
+      "explanation": "I am Lin. She is May. I 用 am，she 在这里用 is。"
+    },
+    {
+      "id": "foundation-u1w2_class",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W2 · 班级与年级",
+      "prompt": "I am in Class 2, ____ 7.\n我在七年级二班。",
+      "options": ["Grade", "Name", "Colour", "Friend"],
+      "answer": "Grade",
+      "explanation": "Grade 表示年级。Class 2, Grade 7 是七年级二班。"
+    },
+    {
+      "id": "foundation-u1w2_name",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W2 · 英文姓名信息",
+      "prompt": "My name is Tom Brown. Tom is my ____.\n按常见英文姓名顺序，Tom 是我的名字。",
+      "options": ["last name", "first name", "class", "country"],
+      "answer": "first name",
+      "explanation": "在这个姓名例子中，Tom 是 first name（名字），Brown 是 last name（姓）。姓名习惯并非所有语言都相同。"
+    },
+    {
+      "id": "foundation-u1w2_yes-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W2 · be 简短回答",
+      "prompt": "你是 Lin 吗？——是的，我是。\n____ you Lin? Yes, I am.",
+      "options": ["Are", "Is", "Am"],
+      "answer": "Are",
+      "explanation": "Are you Lin? Yes, I am. 回答时把 you 换成 I，也要把 are 换成 am。"
+    },
+    {
+      "id": "foundation-u1w2_yes-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W2 · be 简短回答",
+      "prompt": "你是 Lin 吗？——是的，我是。\nAre you Lin? Yes, I ____.",
+      "options": ["am", "are", "is"],
+      "answer": "am",
+      "explanation": "Are you Lin? Yes, I am. 回答时把 you 换成 I，也要把 are 换成 am。"
+    },
+    {
+      "id": "foundation-u1w2_not",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W2 · be 否定回答",
+      "prompt": "— Is May in Class 2?\n— No, she ____.",
+      "options": ["is", "is not", "are not", "am not"],
+      "answer": "is not",
+      "explanation": "No, she is not. 也可以写 No, she isn't。"
+    },
+    {
+      "id": "foundation-u1w2_are",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W2 · be 一般疑问句",
+      "prompt": "____ you and Lin friends?",
+      "options": ["Is", "Am", "Are", "A"],
+      "answer": "Are",
+      "explanation": "you and Lin 表示你和 Lin，两个人用 Are 开头提问。"
+    },
+    {
+      "id": "foundation-u1w2_class_be-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W2 · 班级表达",
+      "prompt": "我在二班，我们是朋友。\nI ____ in Class 2. We are friends.",
+      "options": ["am", "is", "are"],
+      "answer": "am",
+      "explanation": "I am in Class 2. We are friends. I 用 am，We 用 are。"
+    },
+    {
+      "id": "foundation-u1w2_class_be-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U1 · W2 · 班级表达",
+      "prompt": "我在二班，我们是朋友。\nI am in Class 2. We ____ friends.",
+      "options": ["are", "is", "am"],
+      "answer": "are",
+      "explanation": "I am in Class 2. We are friends. I 用 am，We 用 are。"
+    },
+    {
+      "id": "foundation-u2w1_grandmother",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W1 · 家庭关系",
+      "prompt": "My mother's mother is my ____.",
+      "options": ["sister", "aunt", "grandmother", "daughter"],
+      "answer": "grandmother",
+      "explanation": "mother's mother 是外祖母，英语可用 grandmother 表达。"
+    },
+    {
+      "id": "foundation-u2w1_son",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W1 · 家庭成员",
+      "prompt": "My brother is my parents' ____.",
+      "options": ["daughter", "son", "mother", "aunt"],
+      "answer": "son",
+      "explanation": "男孩是父母的 son（儿子），女孩是 daughter（女儿）。"
+    },
+    {
+      "id": "foundation-u2w1_parents-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W1 · this / these",
+      "prompt": "这些是我的父母。\n____ are my parents.",
+      "options": ["These", "This", "That"],
+      "answer": "These",
+      "explanation": "These are my parents. parents 指父母两人，配 These are。"
+    },
+    {
+      "id": "foundation-u2w1_parents-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W1 · this / these",
+      "prompt": "这些是我的父母。\nThese are my ____.",
+      "options": ["parents", "parent", "brother"],
+      "answer": "parents",
+      "explanation": "These are my parents. parents 指父母两人，配 These are。"
+    },
+    {
+      "id": "foundation-u2w1_her",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W1 · my / his / her",
+      "prompt": "May is a girl. This is ____ father.",
+      "options": ["his", "her", "she", "he"],
+      "answer": "her",
+      "explanation": "her father 表示她的父亲。she 表示她本人，不能直接用 she father。"
+    },
+    {
+      "id": "foundation-u2w1_cousin",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W1 · 家庭关系",
+      "prompt": "My aunt's daughter is my ____.",
+      "options": ["mother", "sister", "grandmother", "cousin"],
+      "answer": "cousin",
+      "explanation": "aunt's daughter 是堂姐、堂妹、表姐或表妹等关系，英语用 cousin。"
+    },
+    {
+      "id": "foundation-u2w1_this-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W1 · this / these",
+      "prompt": "这是我的姐姐。那些是我的弟弟们。\nThis ____ my sister. Those are my brothers.",
+      "options": ["is", "are", "am"],
+      "answer": "is",
+      "explanation": "This is my sister. Those are my brothers. 根据一个还是多个选择 is / are。"
+    },
+    {
+      "id": "foundation-u2w1_this-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W1 · this / these",
+      "prompt": "这是我的姐姐。那些是我的弟弟们。\nThis is my sister. Those ____ my brothers.",
+      "options": ["are", "is", "am"],
+      "answer": "are",
+      "explanation": "This is my sister. Those are my brothers. 根据一个还是多个选择 is / are。"
+    },
+    {
+      "id": "foundation-u2w2_likes",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W2 · like / likes",
+      "prompt": "My sister ____ music.\n我的姐姐喜欢音乐。",
+      "options": ["like", "likes", "liking", "is like"],
+      "answer": "likes",
+      "explanation": "My sister likes music. 这里主语为她一个人，用 likes；不用 is like 来表达喜欢。"
+    },
+    {
+      "id": "foundation-u2w2_play",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W2 · 活动词块",
+      "prompt": "My father can play the ____.\n我的爸爸会弹钢琴。",
+      "options": ["basketball", "football", "piano", "sport"],
+      "answer": "piano",
+      "explanation": "play the piano 表示弹钢琴。这里按常用词块表达。"
+    },
+    {
+      "id": "foundation-u2w2_do-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W2 · do / does 问答",
+      "prompt": "你的弟弟喜欢足球吗？——是的，他喜欢。\n____ your brother like football? Yes, he does.",
+      "options": ["Does", "Do", "Is"],
+      "answer": "Does",
+      "explanation": "Does your brother like football? Yes, he does. 问句用 Does + like，简短回答用 does。"
+    },
+    {
+      "id": "foundation-u2w2_do-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W2 · do / does 问答",
+      "prompt": "你的弟弟喜欢足球吗？——是的，他喜欢。\nDoes your brother like football? Yes, he ____.",
+      "options": ["does", "do", "is"],
+      "answer": "does",
+      "explanation": "Does your brother like football? Yes, he does. 问句用 Does + like，简短回答用 does。"
+    },
+    {
+      "id": "foundation-u2w2_dont",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W2 · 否定句后的动词",
+      "prompt": "I don't ____ football.",
+      "options": ["likes", "liking", "like", "am like"],
+      "answer": "like",
+      "explanation": "I don't like football. don't 后接 like 原形。"
+    },
+    {
+      "id": "foundation-u2w2_like",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W2 · do / does 问答",
+      "prompt": "Does your mother ____ books?",
+      "options": ["likes", "like", "liking", "is like"],
+      "answer": "like",
+      "explanation": "Does your mother like books? Does 后面的动作词用原形 like。"
+    },
+    {
+      "id": "foundation-u2w2_family_hobbies-g1",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W2 · like / likes",
+      "prompt": "我喜欢音乐。他也喜欢音乐。\nI ____ music. He likes music too.",
+      "options": ["like", "likes", "am like"],
+      "answer": "like",
+      "explanation": "I like music. He likes music too. 这两个肯定句里，I 用 like，He 用 likes。"
+    },
+    {
+      "id": "foundation-u2w2_family_hobbies-g2",
+      "type": "choice",
+      "pool": "core",
+      "topic": "U2 · W2 · like / likes",
+      "prompt": "我喜欢音乐。他也喜欢音乐。\nI like music. He ____ music too.",
+      "options": ["likes", "like", "is like"],
+      "answer": "likes",
+      "explanation": "I like music. He likes music too. 这两个肯定句里，I 用 like，He 用 likes。"
+    },
+    {
+      "id": "ext-su1-order",
+      "type": "order",
+      "pool": "extension",
+      "topic": "SU1 · 自我介绍",
+      "prompt": "按提示连词成句：我的名字是 Lin。",
+      "answer": ["My", "name", "is", "Lin", "."],
+      "tokens": ["is", "Lin", ".", "My", "name"],
+      "explanation": "My name is Lin. My 后面先接 name，再用 is 引出名字。"
+    },
+    {
+      "id": "ext-su1-read",
+      "type": "choice",
+      "pool": "extension",
+      "topic": "SU1 · 问候阅读",
+      "prompt": "It is morning. Lin meets Mr Brown at school.\nWhat can Lin say first?",
+      "options": [
+        "Good night, Mr Brown.",
+        "Good morning, Mr Brown.",
+        "Goodbye, Mr Brown.",
+        "Good evening, Mr Brown."
+      ],
+      "answer": "Good morning, Mr Brown.",
+      "explanation": "morning 给出了时间线索；见面先用 Good morning。"
+    },
+    {
+      "id": "ext-su2-order",
+      "type": "order",
+      "pool": "extension",
+      "topic": "SU2 · 颜色问答",
+      "prompt": "连词成句：你的书包是什么颜色的？",
+      "answer": ["What", "colour", "is", "your bag", "?"],
+      "tokens": ["is", "your bag", "?", "What", "colour"],
+      "explanation": "What colour 一起问颜色，接 is your bag。"
+    },
+    {
+      "id": "ext-su2-read",
+      "type": "choice",
+      "pool": "extension",
+      "topic": "SU2 · 物品阅读",
+      "prompt": "Lin has a red bag. A black pen is in the bag.\nWhat is black?",
+      "options": ["The bag.", "The pen.", "The bike.", "The cap."],
+      "answer": "The pen.",
+      "explanation": "black 修饰 pen，所以黑色的是钢笔；书包是 red。"
+    },
+    {
+      "id": "ext-su3-order",
+      "type": "order",
+      "pool": "extension",
+      "topic": "SU3 · 数量问答",
+      "prompt": "连词成句：你能看见多少只鸭子？",
+      "answer": ["How many", "ducks", "can", "you", "see", "?"],
+      "tokens": ["can", "you", "see", "?", "How many", "ducks"],
+      "explanation": "How many ducks 问鸭子的数量，后面接 can you see。"
+    },
+    {
+      "id": "ext-su3-read",
+      "type": "choice",
+      "pool": "extension",
+      "topic": "SU3 · 农场阅读",
+      "prompt": "Lin can see two cows and three ducks on the farm.\nHow many ducks can Lin see?",
+      "options": ["Two.", "Three.", "Five.", "One."],
+      "answer": "Three.",
+      "explanation": "问题只问 ducks 的数量，不用把 cows 加进去。"
+    },
+    {
+      "id": "ext-u1w1-order",
+      "type": "order",
+      "pool": "extension",
+      "topic": "U1 · 来自哪里",
+      "prompt": "连词成句：你来自哪里？",
+      "answer": ["Where", "are", "you", "from", "?"],
+      "tokens": ["you", "from", "?", "Where", "are"],
+      "explanation": "Where are you from? 用来问你来自哪里。"
+    },
+    {
+      "id": "ext-u1w1-read",
+      "type": "choice",
+      "pool": "extension",
+      "topic": "U1 · 人物信息阅读",
+      "prompt": "I am May. I am twelve. I am from China. Lin is my new friend.\nHow old is May?",
+      "options": ["Ten.", "Eleven.", "Twelve.", "Thirteen."],
+      "answer": "Twelve.",
+      "explanation": "May 自己说 I am twelve，所以她十二岁；不需要根据名字猜。"
+    },
+    {
+      "id": "ext-u1w2-order",
+      "type": "order",
+      "pool": "extension",
+      "topic": "U1 · 班级表达",
+      "prompt": "连词成句：我们在七年级。",
+      "answer": ["We", "are", "in", "Grade 7", "."],
+      "tokens": ["in", "Grade 7", ".", "We", "are"],
+      "explanation": "We are in Grade 7. 用 in 表示在某个年级。"
+    },
+    {
+      "id": "ext-u1w2-read",
+      "type": "choice",
+      "pool": "extension",
+      "topic": "U1 · 班级信息阅读",
+      "prompt": "May is in Class 2. Lin is in Class 3. They are in Grade 7.\nWhich is true?",
+      "options": [
+        "They are in the same class.",
+        "May is in Class 3.",
+        "Lin is in Class 2.",
+        "They are in the same grade."
+      ],
+      "answer": "They are in the same grade.",
+      "explanation": "两人的班级不同，但最后一句说他们都在 Grade 7，所以年级相同。"
+    },
+    {
+      "id": "ext-u2w1-order",
+      "type": "order",
+      "pool": "extension",
+      "topic": "U2 · 家庭介绍",
+      "prompt": "连词成句：这是我的姐姐。",
+      "answer": ["This", "is", "my", "sister", "."],
+      "tokens": ["my", "sister", ".", "This", "is"],
+      "explanation": "This is my sister. 用 This is 介绍一个人。"
+    },
+    {
+      "id": "ext-u2w1-read",
+      "type": "choice",
+      "pool": "extension",
+      "topic": "U2 · 家庭关系阅读",
+      "prompt": "May is Lin's sister. They have the same father and mother.\nLin is a boy. Who is Lin to May?",
+      "options": ["Her father.", "Her brother.", "Her mother.", "Her aunt."],
+      "answer": "Her brother.",
+      "explanation": "他们父母相同，May 是 Lin 的姐妹；Lin 是男孩，所以是 May 的 brother。"
+    },
+    {
+      "id": "ext-u2w2-order",
+      "type": "order",
+      "pool": "extension",
+      "topic": "U2 · 家人爱好",
+      "prompt": "连词成句：他喜欢音乐。",
+      "answer": ["He", "likes", "music", "."],
+      "tokens": ["music", ".", "He", "likes"],
+      "explanation": "He likes music. 这里用 likes，不能写 He like 或 He is like。"
+    },
+    {
+      "id": "ext-u2w2-read",
+      "type": "choice",
+      "pool": "extension",
+      "topic": "U2 · 爱好阅读",
+      "prompt": "I like music. My sister likes music too. My brother likes football, but he doesn't like music.\nWho does NOT like music?",
+      "options": ["I do.", "My sister.", "My brother.", "All three of us."],
+      "answer": "My brother.",
+      "explanation": "最后一句里的 he doesn't like music 指 My brother；不要只看到 like 就忽略否定。"
+    }
+  ]
+}

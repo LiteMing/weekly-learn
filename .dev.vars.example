@@ -1,0 +1,7 @@
+# npm run setup creates .dev.vars for local development only.
+APP_ENV=local
+TEACHER_PASSWORD=replace-with-a-private-local-password
+# No real AI request unless all three fields are set.
+AI_API_KEY=
+AI_BASE_URL=
+AI_MODEL=

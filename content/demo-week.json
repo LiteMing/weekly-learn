@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "week_id": "demo-G7-U3-W1-r3",
+  "unit_title": "Unit 3 · My School",
+  "week_label": "U3 · 第 1 周",
+  "edition_note": "七年级上册 · 人教版主题演示；尚未核验 2026 版教材",
+  "source_status": "demo",
+  "source_reference": "项目原创演示题，用于验证交互。不是教材逐字摘录；正式使用前由任课教师对照实际教材核验。",
+  "focus_summary": "说清校园里有什么，也说清它们在哪里。",
+  "targets": [
+    "认出校园地点与方位词块",
+    "分清 There is 和 There are",
+    "用 3 句话介绍一个校园角落",
+    "用 2 道题回顾 be 与家人介绍"
+  ],
+  "study_plan": {
+    "study_week": 8,
+    "textbook_progress": "U3 · Section A，校园地点与方位（示例进度）",
+    "knowledge_points": [
+      "校园地点词块",
+      "There is / There are",
+      "方位词块",
+      "some / any 入门",
+      "旧知回顾：be 与家人介绍"
+    ]
+  },
+  "stage1_base": [
+    {
+      "id": "s1_q1",
+      "type": "choice",
+      "tag": "方位词块",
+      "prompt": "The dining hall is ______ the library.\n食堂在图书馆的对面。",
+      "options": ["next to", "across from", "between", "put up"],
+      "answer": "across from",
+      "scaffold_hint": "想一想：‘旁边’和‘对面’一样吗？找出表示‘在……对面’的两个词。",
+      "explanation": "across from 表示‘在……对面’；next to 表示‘紧挨着’。",
+      "source_note": "原创演示 · 校园方位情境，待教师核验"
+    },
+    {
+      "id": "s1_q2",
+      "type": "choice",
+      "tag": "校园词块",
+      "prompt": "We have lunch in the ______.\n我们在食堂吃午饭。",
+      "options": ["sports field", "classroom", "dining hall", "art building"],
+      "answer": "dining hall",
+      "scaffold_hint": "lunch 是午饭。四个地点中，哪个是大家一起吃饭的地方？",
+      "explanation": "dining hall 是‘食堂’，sports field 是‘运动场’。",
+      "source_note": "原创演示 · 校园词块，待教师核验"
+    },
+    {
+      "id": "s1_q3",
+      "type": "cloze",
+      "tag": "There be 问句",
+      "prompt": "教室里有储物柜吗？",
+      "answer": ["Are", "any"],
+      "scaffold_hint": "先看 lockers，是多个储物柜。普通地问‘有没有一些’，第二空该选哪个词？",
+      "explanation": "Are there any lockers in the classroom? 问多个东西有没有，用 Are there；这里的普通疑问句用 any。",
+      "source_note": "原创演示句 · 非教材原句认证",
+      "segments": ["", " there ", " lockers in the classroom?"],
+      "options": [
+        ["Are", "Is", "Do"],
+        ["any", "a", "an"]
+      ]
+    },
+    {
+      "id": "s1_q4",
+      "type": "cloze",
+      "tag": "方位词块",
+      "prompt": "教师楼在学校礼堂的对面。",
+      "answer": ["is", "across from"],
+      "scaffold_hint": "一栋教师楼，先选 is 还是 are？‘在对面’对应哪个词块？",
+      "explanation": "The teachers' building is across from the school hall. ‘地点 + is + 方位 + 地点’可以说明位置。",
+      "source_note": "原创演示句 · 非教材原句认证",
+      "segments": ["The teachers' building ", " ", " the school hall."],
+      "options": [
+        ["is", "are", "have"],
+        ["across from", "between", "under"]
+      ]
+    }
+  ],
+  "stage2_grammar": [
+    {
+      "id": "s2_q1",
+      "type": "choice",
+      "tag": "There be 单复数",
+      "prompt": "There ______ a smart whiteboard and two blackboards in our classroom.",
+      "options": ["are", "have", "is", "has"],
+      "answer": "is",
+      "scaffold_hint": "先看空格后面紧挨着的 a smart whiteboard：是一块还是好几块？这里先按它来选。",
+      "explanation": "这里 There be 后面先出现 a smart whiteboard，是单数，所以选 is。该用法是否在本周教学范围内，须教师确认。",
+      "source_note": "原创演示 · 并列名词就近用法，须教师确认本周范围"
+    },
+    {
+      "id": "s2_q2",
+      "type": "choice",
+      "tag": "some / any",
+      "prompt": "Are there ______ books in the classroom?\n这是一个普通的‘有没有’问句。",
+      "options": ["some", "a", "any", "an"],
+      "answer": "any",
+      "scaffold_hint": "句尾有问号，是在普通地问‘有没有一些书’。想想 some 和 any，哪个更常用于这种问句？",
+      "explanation": "这个普通疑问句中用 any。some 也可用于某些表达请求、建议或期待肯定回答的问句，不要记成‘所有问句只能用 any’。",
+      "source_note": "原创演示 · 普通疑问句，待教师核验"
+    },
+    {
+      "id": "s2_q3",
+      "type": "choice",
+      "tag": "内外方位辨析",
+      "prompt": "The teacher's desk is ______ the classroom.\n讲台在教室里面的前部。",
+      "options": ["in front of", "in the front of", "across from", "between"],
+      "answer": "in the front of",
+      "scaffold_hint": "讲台在教室里面，还是在教室门外？在一个空间‘里面的前部’，需要多一个 the。",
+      "explanation": "in the front of 表示空间内部的前部；in front of 表示在某物外部的前面。",
+      "source_note": "原创演示 · 内外方位辨析，须教师确认教学范围"
+    },
+    {
+      "id": "s2_q4",
+      "type": "choice",
+      "tag": "There be 单复数",
+      "prompt": "There ______ two gyms next to the sports field.",
+      "options": ["is", "has", "are", "have"],
+      "answer": "are",
+      "scaffold_hint": "看清 two gyms：两个体育馆，不是一个。There 后面该请 is 还是 are？",
+      "explanation": "two gyms 是复数，表示‘有两个体育馆’用 There are。have 通常表示某人或某物拥有。",
+      "source_note": "原创演示 · There be 单复数，待教师核验"
+    },
+    {
+      "id": "review_u1_be",
+      "type": "choice",
+      "tag": "旧知回顾 · U1 be",
+      "prompt": "My friend ____ in Class 2.\n我的朋友在二班。",
+      "options": ["am", "is", "are", "be"],
+      "answer": "is",
+      "scaffold_hint": "My friend 只说一个朋友；想想 he 或 she 在这里用什么。",
+      "explanation": "My friend is in Class 2. 这里把“一个朋友”看作 he / she，和 is 搭配。",
+      "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+    },
+    {
+      "id": "review_u2_family",
+      "type": "cloze",
+      "tag": "旧知回顾 · U2 家庭",
+      "prompt": "这是我的弟弟。他喜欢音乐。",
+      "segments": ["This ", " my brother. He ", " music."],
+      "options": [
+        ["is", "are", "am"],
+        ["likes", "like", "is like"]
+      ],
+      "answer": ["is", "likes"],
+      "scaffold_hint": "This 介绍一个人；第二句说“他喜欢”，想想 like 要不要变化。",
+      "explanation": "This is my brother. He likes music. 一个弟弟用 is，He 表示他一个人，肯定句中用 likes。",
+      "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+    }
+  ],
+  "stage3_challenge": {
+    "title": "做一次校园小导游",
+    "prompt": "用 3 句话向新同学介绍教室或学校。用上 There is / There are，以及至少两个方位词块。可以参考 next to、across from、in front of、at the back of、between ... and ...。",
+    "required_keywords": [
+      "next to",
+      "across from",
+      "in front of",
+      "at the back of",
+      "between"
+    ],
+    "min_sentences": 3,
+    "target_phrases": ["There is", "There are"]
+  }
+}

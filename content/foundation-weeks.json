@@ -1,0 +1,782 @@
+[
+  {
+    "schema_version": 1,
+    "week_id": "demo-G7-SU1-W1",
+    "unit_title": "Starter Unit 1 · Hello!",
+    "week_label": "SU1 · 问候与认识",
+    "edition_note": "七年级上册 · 人教版主题复习示例；2026 版词汇和进度待任课教师核验",
+    "source_status": "demo",
+    "source_reference": "项目原创复习题，不是课本逐字摘录。单元主题用于组织复习；字母、语音、听力不能仅用文字题代替，实际词表与进度须按手头教材核验。",
+    "focus_summary": "见面会问好，也能介绍自己的名字。",
+    "targets": [
+      "见面会问好，也能介绍自己的名字。",
+      "根据句子线索选词，答错后看提示订正",
+      "选做一个贴近日常的小表达"
+    ],
+    "study_plan": {
+      "study_week": 1,
+      "textbook_progress": "Starter Unit 1 · 问候、名字与字母大小写（主题复习；页码待核验）",
+      "knowledge_points": [
+        "日常问候",
+        "姓名问答",
+        "字母大小写",
+        "I am / My name is"
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "su1_hello",
+        "type": "choice",
+        "tag": "日常问候",
+        "prompt": "早上见到老师，你会说：",
+        "options": ["Good morning!", "Good night!", "Goodbye!", "Thank you!"],
+        "answer": "Good morning!",
+        "scaffold_hint": "看清是早上见面，不是晚上告别。",
+        "explanation": "Good morning! 用于早晨问候；Good night! 通常用于晚间告别或睡前。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su1_letters",
+        "type": "choice",
+        "tag": "字母大小写",
+        "prompt": "Which is the lowercase form of B?\n大写 B 对应哪个小写字母？",
+        "options": ["d", "p", "b", "q"],
+        "answer": "b",
+        "scaffold_hint": "比较字母的竖线和圆弧，找出 B 对应的小写形式。",
+        "explanation": "大写 B 对应小写 b。这里只检查字形；字母发音需要另外听、读。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su1_name",
+        "type": "cloze",
+        "tag": "姓名问答",
+        "prompt": "介绍自己：我的名字是 Lin。",
+        "segments": ["My ", " ", " Lin."],
+        "options": [
+          ["name", "colour", "book"],
+          ["is", "am", "are"]
+        ],
+        "answer": ["name", "is"],
+        "scaffold_hint": "前半句说的是“我的名字”，不是“我”；后面选与它搭配的词。",
+        "explanation": "My name is Lin. 用来介绍名字；如果以 I 开头，可以说 I am Lin。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "su1_am",
+        "type": "choice",
+        "tag": "I am",
+        "prompt": "I ____ Chen.\n我是 Chen。",
+        "options": ["is", "are", "am", "be"],
+        "answer": "am",
+        "scaffold_hint": "句首是 I，想想自我介绍时常连在一起的两个词。",
+        "explanation": "I 和 am 搭配：I am Chen. 不用 I is 或 I are。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su1_reply",
+        "type": "choice",
+        "tag": "问候回应",
+        "prompt": "— Nice to meet you.\n— ____",
+        "options": [
+          "Goodbye.",
+          "Nice to meet you too.",
+          "It is a pen.",
+          "I am ten."
+        ],
+        "answer": "Nice to meet you too.",
+        "scaffold_hint": "对方说“很高兴认识你”，选择同样表达认识之乐的回应。",
+        "explanation": "初次见面时，Nice to meet you. 常回应 Nice to meet you too.",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su1_how",
+        "type": "cloze",
+        "tag": "How are you",
+        "prompt": "— 你好吗？ — 我很好。",
+        "segments": ["— How ", " you? — I ", " fine."],
+        "options": [
+          ["are", "am", "is"],
+          ["am", "are", "is"]
+        ],
+        "answer": ["are", "am"],
+        "scaffold_hint": "前一处紧跟 you，后一处紧跟 I，分别想它们常和谁搭配。",
+        "explanation": "How are you? 用来问候近况。I am fine. 是一种回应。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "认识新朋友",
+      "prompt": "选做：写 3 句简短的英语，问好、介绍名字，再向新朋友表达问候。不要求写真实姓名，可使用代号。",
+      "required_keywords": ["hello", "name", "meet"],
+      "target_phrases": ["My name is", "I am"],
+      "min_sentences": 3
+    }
+  },
+  {
+    "schema_version": 1,
+    "week_id": "demo-G7-SU2-W1",
+    "unit_title": "Starter Unit 2 · Keep Tidy",
+    "week_label": "SU2 · 物品与颜色",
+    "edition_note": "七年级上册 · 人教版主题复习示例；2026 版词汇和进度待任课教师核验",
+    "source_status": "demo",
+    "source_reference": "项目原创复习题，不是课本逐字摘录。单元主题用于组织复习；字母、语音、听力不能仅用文字题代替，实际词表与进度须按手头教材核验。",
+    "focus_summary": "认出常用物品，并说清它的颜色。",
+    "targets": [
+      "认出常用物品，并说清它的颜色。",
+      "根据句子线索选词，答错后看提示订正",
+      "选做一个贴近日常的小表达"
+    ],
+    "study_plan": {
+      "study_week": 2,
+      "textbook_progress": "Starter Unit 2 · 物品、颜色与辨认（主题复习；页码待核验）",
+      "knowledge_points": [
+        "常见物品词块",
+        "颜色问答",
+        "What is this",
+        "a / an 入门"
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "su2_ruler",
+        "type": "choice",
+        "tag": "常见物品",
+        "prompt": "I use a ____ to draw a straight line.\n我用尺子画直线。",
+        "options": ["ruler", "cap", "bike", "bag"],
+        "answer": "ruler",
+        "scaffold_hint": "中文告诉你要找一种文具，不是帽子或交通工具。",
+        "explanation": "ruler 是尺子。a ruler 是“一把尺子”。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su2_blue",
+        "type": "choice",
+        "tag": "颜色词块",
+        "prompt": "My bag is ____.\n我的书包是蓝色的。",
+        "options": ["green", "yellow", "blue", "red"],
+        "answer": "blue",
+        "scaffold_hint": "先看中文颜色，再找对应英文。",
+        "explanation": "blue 是蓝色，green 是绿色，yellow 是黄色，red 是红色。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su2_my_bag",
+        "type": "cloze",
+        "tag": "物品与颜色",
+        "prompt": "这是我的书包。它是黑色的。",
+        "segments": ["This ", " my bag. It is ", "."],
+        "options": [
+          ["is", "are", "am"],
+          ["black", "red", "white"]
+        ],
+        "answer": ["is", "black"],
+        "scaffold_hint": "This 说一个物品；第二空按中文的“黑色”选。",
+        "explanation": "This is my bag. It is black. This is 用来介绍一个物品。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "su2_an",
+        "type": "choice",
+        "tag": "a / an",
+        "prompt": "This is ____ eraser.",
+        "options": ["a", "an", "are", "am"],
+        "answer": "an",
+        "scaffold_hint": "试着读 eraser 的开头音，再想 a 和 an 的搭配。",
+        "explanation": "eraser 以元音音素开头，前面用 an：an eraser。判断依据是读音，不只是首字母。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su2_this",
+        "type": "choice",
+        "tag": "物品问答",
+        "prompt": "— What is this?\n— ____\n回答：它是一支钢笔。",
+        "options": [
+          "It is a pen.",
+          "I am Lin.",
+          "It is blue.",
+          "Good morning."
+        ],
+        "answer": "It is a pen.",
+        "scaffold_hint": "What is this 问“这是什么”，需要说物品名称。",
+        "explanation": "What is this? 问物品身份，可以回答 It is a pen. 颜色要用 What colour 问。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su2_colour",
+        "type": "cloze",
+        "tag": "颜色问答",
+        "prompt": "问自行车的颜色，并回答“它是蓝色的”。",
+        "segments": ["What ", " is your bike? It ", " blue."],
+        "options": [
+          ["colour", "name", "class"],
+          ["is", "are", "am"]
+        ],
+        "answer": ["colour", "is"],
+        "scaffold_hint": "第一个空问的是颜色；第二处 It 指这一辆自行车。",
+        "explanation": "What colour is your bike? It is blue. colour 表示颜色，It 和 is 搭配。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "介绍两件随身物品",
+      "prompt": "选做：用 3 句英语介绍书包、文具或其他常用物品，至少说到一种颜色。",
+      "required_keywords": ["bag", "pen", "blue", "black"],
+      "target_phrases": ["This is", "It is"],
+      "min_sentences": 3
+    }
+  },
+  {
+    "schema_version": 1,
+    "week_id": "demo-G7-SU3-W1",
+    "unit_title": "Starter Unit 3 · Welcome!",
+    "week_label": "SU3 · 农场与数量",
+    "edition_note": "七年级上册 · 人教版主题复习示例；2026 版词汇和进度待任课教师核验",
+    "source_status": "demo",
+    "source_reference": "项目原创复习题，不是课本逐字摘录。单元主题用于组织复习；字母、语音、听力不能仅用文字题代替，实际词表与进度须按手头教材核验。",
+    "focus_summary": "认出农场里的动植物，并问答数量。",
+    "targets": [
+      "认出农场里的动植物，并问答数量。",
+      "根据句子线索选词，答错后看提示订正",
+      "选做一个贴近日常的小表达"
+    ],
+    "study_plan": {
+      "study_week": 3,
+      "textbook_progress": "Starter Unit 3 · 农场动植物与数量（主题复习；页码待核验）",
+      "knowledge_points": [
+        "农场动植物",
+        "How many 问数量",
+        "this / these / those",
+        "名词单复数"
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "su3_cows",
+        "type": "choice",
+        "tag": "农场动物",
+        "prompt": "There are three ____.\n有三头奶牛。",
+        "options": ["cows", "ducks", "cats", "dogs"],
+        "answer": "cows",
+        "scaffold_hint": "按中文先找到奶牛，再看数量是不是一个。",
+        "explanation": "cow 是奶牛；三头用 three cows。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su3_plants",
+        "type": "choice",
+        "tag": "农场植物",
+        "prompt": "These are tomato ____.\n这些是番茄植株。",
+        "options": ["bags", "plants", "pens", "bikes"],
+        "answer": "plants",
+        "scaffold_hint": "句子介绍的是生长的植物，不是文具或交通工具。",
+        "explanation": "tomato plants 是番茄植株。这里的 tomato 说明是哪种植物，plants 用复数。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su3_how_many",
+        "type": "cloze",
+        "tag": "How many 问数量",
+        "prompt": "你能看见多少头奶牛？",
+        "segments": ["How ", " ", " can you see?"],
+        "options": [
+          ["many", "colour", "old"],
+          ["cows", "cow", "a cow"]
+        ],
+        "answer": ["many", "cows"],
+        "scaffold_hint": "问数量先组成 How many，后面再接多个东西的说法。",
+        "explanation": "How many cows can you see? How many 后接可数名词复数，如 cows。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "su3_those",
+        "type": "choice",
+        "tag": "those 与 are",
+        "prompt": "Those ____ ducks.",
+        "options": ["is", "are", "am", "a"],
+        "answer": "are",
+        "scaffold_hint": "Those 表示远处的“那些”，不止一个。",
+        "explanation": "Those 和复数 ducks 对应，句子用 Those are ducks。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su3_sheep",
+        "type": "choice",
+        "tag": "名词单复数",
+        "prompt": "I can see two ____.\n我能看见两只绵羊。",
+        "options": ["sheep", "sheeps", "a sheep", "an sheep"],
+        "answer": "sheep",
+        "scaffold_hint": "sheep 很特别：说一只或几只，单词外形都一样。",
+        "explanation": "sheep 单复数同形：one sheep、two sheep，不加 s。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "su3_these",
+        "type": "cloze",
+        "tag": "these 与 are",
+        "prompt": "这些是番茄植株。",
+        "segments": ["", " ", " tomato plants."],
+        "options": [
+          ["These", "This", "That"],
+          ["are", "is", "am"]
+        ],
+        "answer": ["These", "are"],
+        "scaffold_hint": "中文是“这些”，后面也是多个 plants；两个空都按多个来选。",
+        "explanation": "These are tomato plants. These 表示这些，与 are 及复数名词搭配。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "我的小农场",
+      "prompt": "选做：想象你看到一个小农场，用 3 句英语说说动植物或数量；不要求配图。",
+      "required_keywords": ["cows", "ducks", "plants", "sheep"],
+      "target_phrases": ["These are", "Those are", "I can see"],
+      "min_sentences": 3
+    }
+  },
+  {
+    "schema_version": 1,
+    "week_id": "demo-G7-U1-W1",
+    "unit_title": "Unit 1 · You and Me",
+    "week_label": "U1 · 第 1 周",
+    "edition_note": "七年级上册 · 人教版主题复习示例；2026 版词汇和进度待任课教师核验",
+    "source_status": "demo",
+    "source_reference": "项目原创复习题，不是课本逐字摘录。单元主题用于组织复习；字母、语音、听力不能仅用文字题代替，实际词表与进度须按手头教材核验。",
+    "focus_summary": "介绍自己，问一问新同学来自哪里。",
+    "targets": [
+      "介绍自己，问一问新同学来自哪里。",
+      "根据句子线索选词，答错后看提示订正",
+      "选做一个贴近日常的小表达"
+    ],
+    "study_plan": {
+      "study_week": 4,
+      "textbook_progress": "Unit 1 · 认识同学、自我介绍（主题复习；页码待核验）",
+      "knowledge_points": [
+        "姓名与年龄",
+        "be from 问答",
+        "I / you / he / she",
+        "am / is / are"
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "u1w1_from",
+        "type": "choice",
+        "tag": "be from",
+        "prompt": "I am ____ China.\n我来自中国。",
+        "options": ["from", "under", "on", "with"],
+        "answer": "from",
+        "scaffold_hint": "找出跟在 am 后面、表示“来自”的词。",
+        "explanation": "be from 表示来自：I am from China。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u1w1_old",
+        "type": "choice",
+        "tag": "年龄问答",
+        "prompt": "— ____ are you?\n— I am twelve.",
+        "options": ["What colour", "How old", "Where", "What class"],
+        "answer": "How old",
+        "scaffold_hint": "回答 twelve 表示年龄；问题要问“多大”。",
+        "explanation": "How old are you? 问年龄；I am twelve. 回答十二岁。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u1w1_friend",
+        "type": "cloze",
+        "tag": "介绍朋友",
+        "prompt": "她叫 May，她来自中国。",
+        "segments": ["Her name ", " May. She is ", " China."],
+        "options": [
+          ["is", "are", "am"],
+          ["from", "in front of", "under"]
+        ],
+        "answer": ["is", "from"],
+        "scaffold_hint": "名字当一个整体，用哪个 be？后一句要说的是“来自”。",
+        "explanation": "Her name is May. She is from China. name 和 She 在这里都与 is 搭配。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "u1w1_we",
+        "type": "choice",
+        "tag": "we 与 are",
+        "prompt": "We ____ new friends.",
+        "options": ["is", "am", "are", "a"],
+        "answer": "are",
+        "scaffold_hint": "We 是“我们”，有不止一个人。",
+        "explanation": "We 和 are 搭配：We are new friends. new friends 是新朋友。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u1w1_he",
+        "type": "choice",
+        "tag": "人称代词",
+        "prompt": "Ming is a boy. ____ is my friend.",
+        "options": ["She", "He", "It", "They"],
+        "answer": "He",
+        "scaffold_hint": "后一句只指前面这个男孩 Ming。",
+        "explanation": "这里用 He 指代前句的男孩；句首 H 要大写。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u1w1_be",
+        "type": "cloze",
+        "tag": "am / is / are",
+        "prompt": "我叫 Lin，她叫 May。",
+        "segments": ["I ", " Lin. She ", " May."],
+        "options": [
+          ["am", "is", "are"],
+          ["is", "am", "are"]
+        ],
+        "answer": ["am", "is"],
+        "scaffold_hint": "分别看两个句子的开头：I 与谁搭配，She 与谁搭配？",
+        "explanation": "I am Lin. She is May. I 用 am，she 在这里用 is。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "给新同学留个介绍",
+      "prompt": "选做：用代号写 3 句自我介绍，可写名字、年龄与来自哪里，不写真实联系方式。",
+      "required_keywords": ["name", "from", "years"],
+      "target_phrases": ["My name is", "I am"],
+      "min_sentences": 3
+    }
+  },
+  {
+    "schema_version": 1,
+    "week_id": "demo-G7-U1-W2",
+    "unit_title": "Unit 1 · You and Me",
+    "week_label": "U1 · 第 2 周",
+    "edition_note": "七年级上册 · 人教版主题复习示例；2026 版词汇和进度待任课教师核验",
+    "source_status": "demo",
+    "source_reference": "项目原创复习题，不是课本逐字摘录。单元主题用于组织复习；字母、语音、听力不能仅用文字题代替，实际词表与进度须按手头教材核验。",
+    "focus_summary": "读懂同学的介绍，并作简短问答。",
+    "targets": [
+      "读懂同学的介绍，并作简短问答。",
+      "根据句子线索选词，答错后看提示订正",
+      "选做一个贴近日常的小表达"
+    ],
+    "study_plan": {
+      "study_week": 5,
+      "textbook_progress": "Unit 1 · 班级信息、姓名与结识朋友（主题复习；页码待核验）",
+      "knowledge_points": [
+        "班级与年级",
+        "英文姓名信息",
+        "be 一般疑问句",
+        "be 简短回答"
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "u1w2_class",
+        "type": "choice",
+        "tag": "班级与年级",
+        "prompt": "I am in Class 2, ____ 7.\n我在七年级二班。",
+        "options": ["Grade", "Name", "Colour", "Friend"],
+        "answer": "Grade",
+        "scaffold_hint": "Class 表示班级；另一个词要表示年级。",
+        "explanation": "Grade 表示年级。Class 2, Grade 7 是七年级二班。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u1w2_name",
+        "type": "choice",
+        "tag": "英文姓名信息",
+        "prompt": "My name is Tom Brown. Tom is my ____.\n按常见英文姓名顺序，Tom 是我的名字。",
+        "options": ["last name", "first name", "class", "country"],
+        "answer": "first name",
+        "scaffold_hint": "题目已说明采用常见英文姓名顺序，Tom 在 Brown 前面。",
+        "explanation": "在这个姓名例子中，Tom 是 first name（名字），Brown 是 last name（姓）。姓名习惯并非所有语言都相同。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u1w2_yes",
+        "type": "cloze",
+        "tag": "be 简短回答",
+        "prompt": "你是 Lin 吗？——是的，我是。",
+        "segments": ["", " you Lin? Yes, I ", "."],
+        "options": [
+          ["Are", "Is", "Am"],
+          ["am", "are", "is"]
+        ],
+        "answer": ["Are", "am"],
+        "scaffold_hint": "问对方 you 时选一个 be；答自己的 I 时换成和 I 搭配的 be。",
+        "explanation": "Are you Lin? Yes, I am. 回答时把 you 换成 I，也要把 are 换成 am。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "u1w2_not",
+        "type": "choice",
+        "tag": "be 否定回答",
+        "prompt": "— Is May in Class 2?\n— No, she ____.",
+        "options": ["is", "is not", "are not", "am not"],
+        "answer": "is not",
+        "scaffold_hint": "No 表示否定；She 仍用 is，只要补上否定的意思。",
+        "explanation": "No, she is not. 也可以写 No, she isn't。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u1w2_are",
+        "type": "choice",
+        "tag": "be 一般疑问句",
+        "prompt": "____ you and Lin friends?",
+        "options": ["Is", "Am", "Are", "A"],
+        "answer": "Are",
+        "scaffold_hint": "you and Lin 是两个人，不是一个人。",
+        "explanation": "you and Lin 表示你和 Lin，两个人用 Are 开头提问。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u1w2_class_be",
+        "type": "cloze",
+        "tag": "班级表达",
+        "prompt": "我在二班，我们是朋友。",
+        "segments": ["I ", " in Class 2. We ", " friends."],
+        "options": [
+          ["am", "is", "are"],
+          ["are", "is", "am"]
+        ],
+        "answer": ["am", "are"],
+        "scaffold_hint": "两个句子分别从 I、We 开始，别把它们的 be 混在一起。",
+        "explanation": "I am in Class 2. We are friends. I 用 am，We 用 are。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "介绍一位新朋友",
+      "prompt": "选做：用虚构信息写 3 句，介绍一位朋友的名字、班级或来自哪里。",
+      "required_keywords": ["friend", "class", "from"],
+      "target_phrases": ["is in", "is from", "name is"],
+      "min_sentences": 3
+    }
+  },
+  {
+    "schema_version": 1,
+    "week_id": "demo-G7-U2-W1",
+    "unit_title": "Unit 2 · We're Family!",
+    "week_label": "U2 · 第 1 周",
+    "edition_note": "七年级上册 · 人教版主题复习示例；2026 版词汇和进度待任课教师核验",
+    "source_status": "demo",
+    "source_reference": "项目原创复习题，不是课本逐字摘录。单元主题用于组织复习；字母、语音、听力不能仅用文字题代替，实际词表与进度须按手头教材核验。",
+    "focus_summary": "从人物关系中认出家庭成员，并介绍他们。",
+    "targets": [
+      "从人物关系中认出家庭成员，并介绍他们。",
+      "根据句子线索选词，答错后看提示订正",
+      "选做一个贴近日常的小表达"
+    ],
+    "study_plan": {
+      "study_week": 6,
+      "textbook_progress": "Unit 2 · 家庭成员与关系（主题复习；页码待核验）",
+      "knowledge_points": [
+        "家庭成员词块",
+        "家庭关系",
+        "this / these",
+        "my / his / her"
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "u2w1_grandmother",
+        "type": "choice",
+        "tag": "家庭关系",
+        "prompt": "My mother's mother is my ____.",
+        "options": ["sister", "aunt", "grandmother", "daughter"],
+        "answer": "grandmother",
+        "scaffold_hint": "从“妈妈的妈妈”向上一辈想，不是妈妈的姐妹。",
+        "explanation": "mother's mother 是外祖母，英语可用 grandmother 表达。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u2w1_son",
+        "type": "choice",
+        "tag": "家庭成员",
+        "prompt": "My brother is my parents' ____.",
+        "options": ["daughter", "son", "mother", "aunt"],
+        "answer": "son",
+        "scaffold_hint": "brother 是男孩；换到父母的角度，他是什么关系？",
+        "explanation": "男孩是父母的 son（儿子），女孩是 daughter（女儿）。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u2w1_parents",
+        "type": "cloze",
+        "tag": "this / these",
+        "prompt": "这些是我的父母。",
+        "segments": ["", " are my ", "."],
+        "options": [
+          ["These", "This", "That"],
+          ["parents", "parent", "brother"]
+        ],
+        "answer": ["These", "parents"],
+        "scaffold_hint": "句子说父母两个人；指示词和名词都选“多个”的形式。",
+        "explanation": "These are my parents. parents 指父母两人，配 These are。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "u2w1_her",
+        "type": "choice",
+        "tag": "my / his / her",
+        "prompt": "May is a girl. This is ____ father.",
+        "options": ["his", "her", "she", "he"],
+        "answer": "her",
+        "scaffold_hint": "空后面是 father；要表达“她的”，不是“她”。",
+        "explanation": "her father 表示她的父亲。she 表示她本人，不能直接用 she father。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u2w1_cousin",
+        "type": "choice",
+        "tag": "家庭关系",
+        "prompt": "My aunt's daughter is my ____.",
+        "options": ["mother", "sister", "grandmother", "cousin"],
+        "answer": "cousin",
+        "scaffold_hint": "aunt 是姑姑、姨妈等长一辈的女性亲属；她的孩子与你同辈。",
+        "explanation": "aunt's daughter 是堂姐、堂妹、表姐或表妹等关系，英语用 cousin。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u2w1_this",
+        "type": "cloze",
+        "tag": "this / these",
+        "prompt": "这是我的姐姐。那些是我的弟弟们。",
+        "segments": ["This ", " my sister. Those ", " my brothers."],
+        "options": [
+          ["is", "are", "am"],
+          ["are", "is", "am"]
+        ],
+        "answer": ["is", "are"],
+        "scaffold_hint": "前句只有一个 sister，后句有多个 brothers。",
+        "explanation": "This is my sister. Those are my brothers. 根据一个还是多个选择 is / are。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "虚构一张家庭介绍卡",
+      "prompt": "选做：用 3 句英语介绍一个虚构家庭的成员，不需要上传照片、姓名或其他家庭信息。",
+      "required_keywords": ["mother", "father", "sister", "brother"],
+      "target_phrases": ["This is", "These are"],
+      "min_sentences": 3
+    }
+  },
+  {
+    "schema_version": 1,
+    "week_id": "demo-G7-U2-W2",
+    "unit_title": "Unit 2 · We're Family!",
+    "week_label": "U2 · 第 2 周",
+    "edition_note": "七年级上册 · 人教版主题复习示例；2026 版词汇和进度待任课教师核验",
+    "source_status": "demo",
+    "source_reference": "项目原创复习题，不是课本逐字摘录。单元主题用于组织复习；字母、语音、听力不能仅用文字题代替，实际词表与进度须按手头教材核验。",
+    "focus_summary": "介绍家人的爱好，并问一问他们喜欢什么。",
+    "targets": [
+      "介绍家人的爱好，并问一问他们喜欢什么。",
+      "根据句子线索选词，答错后看提示订正",
+      "选做一个贴近日常的小表达"
+    ],
+    "study_plan": {
+      "study_week": 7,
+      "textbook_progress": "Unit 2 · 家人爱好与单元复习（主题复习；页码待核验）",
+      "knowledge_points": [
+        "家人爱好",
+        "like / likes",
+        "do / does 问答",
+        "否定句后的动词"
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "u2w2_likes",
+        "type": "choice",
+        "tag": "like / likes",
+        "prompt": "My sister ____ music.\n我的姐姐喜欢音乐。",
+        "options": ["like", "likes", "liking", "is like"],
+        "answer": "likes",
+        "scaffold_hint": "My sister 在这里相当于 she，一个“她”每天喜欢什么时，动作词会有变化。",
+        "explanation": "My sister likes music. 这里主语为她一个人，用 likes；不用 is like 来表达喜欢。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u2w2_play",
+        "type": "choice",
+        "tag": "活动词块",
+        "prompt": "My father can play the ____.\n我的爸爸会弹钢琴。",
+        "options": ["basketball", "football", "piano", "sport"],
+        "answer": "piano",
+        "scaffold_hint": "中文提示是一种乐器，不是球类活动。",
+        "explanation": "play the piano 表示弹钢琴。这里按常用词块表达。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u2w2_do",
+        "type": "cloze",
+        "tag": "do / does 问答",
+        "prompt": "你的弟弟喜欢足球吗？——是的，他喜欢。",
+        "segments": ["", " your brother like football? Yes, he ", "."],
+        "options": [
+          ["Does", "Do", "Is"],
+          ["does", "do", "is"]
+        ],
+        "answer": ["Does", "does"],
+        "scaffold_hint": "前后都在说“他”；问句已有 does 时，like 保持原形。",
+        "explanation": "Does your brother like football? Yes, he does. 问句用 Does + like，简短回答用 does。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "u2w2_dont",
+        "type": "choice",
+        "tag": "否定句后的动词",
+        "prompt": "I don't ____ football.",
+        "options": ["likes", "liking", "like", "am like"],
+        "answer": "like",
+        "scaffold_hint": "前面已经有 don't，后面的动作词用最基本的样子。",
+        "explanation": "I don't like football. don't 后接 like 原形。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u2w2_like",
+        "type": "choice",
+        "tag": "do / does 问答",
+        "prompt": "Does your mother ____ books?",
+        "options": ["likes", "like", "liking", "is like"],
+        "answer": "like",
+        "scaffold_hint": "句首已经请了 Does，后面的 like 不再加 s。",
+        "explanation": "Does your mother like books? Does 后面的动作词用原形 like。",
+        "source_note": "原创复习题 · 单元主题对应示例，待实际教材核验"
+      },
+      {
+        "id": "u2w2_family_hobbies",
+        "type": "cloze",
+        "tag": "like / likes",
+        "prompt": "我喜欢音乐。他也喜欢音乐。",
+        "segments": ["I ", " music. He ", " music too."],
+        "options": [
+          ["like", "likes", "am like"],
+          ["likes", "like", "is like"]
+        ],
+        "answer": ["like", "likes"],
+        "scaffold_hint": "分别看句首 I 和 He：先用基本形式，再想 He 对应的变化。",
+        "explanation": "I like music. He likes music too. 这两个肯定句里，I 用 like，He 用 likes。",
+        "source_note": "原创复习题 · 非课本原句，待实际教材核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "说说家人的爱好",
+      "prompt": "选做：用虚构信息写 3 句，说自己和两位家人喜欢什么。关注 I like 与 He/She likes 的区别。",
+      "required_keywords": ["like", "likes", "music", "football"],
+      "target_phrases": ["I like", "He likes", "She likes"],
+      "min_sentences": 3
+    }
+  }
+]

@@ -1,0 +1,40 @@
+.answer-sync-status {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #2b6251;
+  font-size: 12px;
+}
+.answer-sync-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.answer-sync-counter svg {
+  flex: none;
+}
+.answer-sync-notice {
+  position: absolute;
+  z-index: 8;
+  top: 100%;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: min(235px, 70vw);
+  padding: 6px 8px;
+  border: 1px solid #e3bd9b;
+  border-radius: 6px;
+  background: #fff7ed;
+  color: #743f24;
+}
+.answer-sync-notice button {
+  flex: none;
+}
+.answer-sync-embedded {
+  display: flex;
+  justify-content: end;
+  padding: 6px 10px 0;
+}

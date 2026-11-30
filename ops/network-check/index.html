@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>每周自检 · 日本节点访问测试</title>
+    <link rel="stylesheet" href="./probe.css" />
+    <script src="./probe.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header><span class="brand">每周自检</span><span>网络检测</span></header>
+      <h1>日本节点 · 访问测试</h1>
+      <p class="intro">先看看你当前的网络，能否顺畅打开学习平台。</p>
+      <section class="status" aria-live="polite" aria-atomic="true">
+        <span id="status-label">正在连接…</span>
+        <p id="status-detail">准备检测服务器响应和小文件下载。</p>
+      </section>
+      <section class="measurements" aria-label="检测结果">
+        <div>
+          <span>服务器响应</span><strong id="latency">—</strong
+          ><small>三次请求的中位数</small>
+        </div>
+        <div>
+          <span>256 KB 下载</span><strong id="download">—</strong
+          ><small id="download-rate">等待检测</small>
+        </div>
+      </section>
+      <div class="actions">
+        <button id="retry" disabled>正在检测…</button>
+        <button id="copy" class="secondary" disabled>复制测试结果</button>
+      </div>
+      <p id="copy-status" class="copy-status" role="status"></p>
+      <details id="report-details">
+        <summary>查看详细结果</summary>
+        <textarea
+          id="report"
+          readonly
+          aria-label="可复制的检测报告"
+          rows="9"
+        ></textarea>
+      </details>
+      <details class="help">
+        <summary>手机上怎么测？</summary>
+        <ol>
+          <li>用家里 Wi-Fi 打开，等待结果并复制记录。</li>
+          <li>关掉 Wi-Fi，改用手机移动数据，再点“重新检测”。</li>
+          <li>也可以在微信里打开同一链接，比较是否正常。</li>
+        </ol>
+        <p>
+          请附上网络类型，如“移动流量”或“家里联通
+          Wi-Fi”。单次结果用于线路对比，稳定性需要多次观察。
+        </p>
+      </details>
+      <footer>当前是独立线路测试页，尚未部署学生登录与学习内容。</footer>
+    </main>
+  </body>
+</html>

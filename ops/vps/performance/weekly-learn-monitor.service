@@ -1,0 +1,27 @@
+[Unit]
+Description=Weekly Learn weekend performance recorder
+After=network.target nginx.service weekly-learn.service
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=simple
+EnvironmentFile=/etc/weekly-learn-monitor.env
+ExecStart=/usr/bin/python3 /opt/weekly-learn-monitor/monitor.py run --until ${MONITOR_UNTIL} --host ${MONITOR_HOST}
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=10
+Nice=10
+CPUWeight=10
+MemoryMax=64M
+IOWeight=10
+UMask=0027
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/log/weekly-learn /var/lib/weekly-learn-monitor /var/log/nginx
+InaccessiblePaths=/etc/weekly-learn.env
+
+[Install]
+WantedBy=multi-user.target

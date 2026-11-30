@@ -1,0 +1,1083 @@
+{
+  "week": {
+    "schema_version": 1,
+    "week_id": "demo-G7-U3-W1-r2",
+    "unit_title": "Unit 3 · My School",
+    "week_label": "U3 · 第 1 周",
+    "edition_note": "七年级上册 · 人教版主题演示；尚未核验 2026 版教材",
+    "source_status": "demo",
+    "source_reference": "项目原创演示题，用于验证交互。不是教材逐字摘录；正式使用前由任课教师对照实际教材核验。",
+    "focus_summary": "说清校园里有什么，也说清它们在哪里。",
+    "targets": [
+      "认出校园地点与方位词块",
+      "分清 There is 和 There are",
+      "用 3 句话介绍一个校园角落"
+    ],
+    "study_plan": {
+      "study_week": 1,
+      "textbook_progress": "U3 · Section A，校园地点与方位（示例进度）",
+      "knowledge_points": [
+        "校园地点词块",
+        "There is / There are",
+        "方位词块",
+        "some / any 入门"
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "s1_q1",
+        "type": "choice",
+        "tag": "方位词块",
+        "prompt": "The dining hall is ______ the library.\n食堂在图书馆的对面。",
+        "options": [
+          "next to",
+          "across from",
+          "between",
+          "put up"
+        ],
+        "answer": "across from",
+        "scaffold_hint": "想一想：‘旁边’和‘对面’一样吗？找出表示‘在……对面’的两个词。",
+        "explanation": "across from 表示‘在……对面’；next to 表示‘紧挨着’。",
+        "source_note": "原创演示 · 校园方位情境，待教师核验"
+      },
+      {
+        "id": "s1_q2",
+        "type": "choice",
+        "tag": "校园词块",
+        "prompt": "We have lunch in the ______.\n我们在食堂吃午饭。",
+        "options": [
+          "sports field",
+          "classroom",
+          "dining hall",
+          "art building"
+        ],
+        "answer": "dining hall",
+        "scaffold_hint": "lunch 是午饭。四个地点中，哪个是大家一起吃饭的地方？",
+        "explanation": "dining hall 是‘食堂’，sports field 是‘运动场’。",
+        "source_note": "原创演示 · 校园词块，待教师核验"
+      },
+      {
+        "id": "s1_q3",
+        "type": "cloze",
+        "tag": "There be 问句",
+        "prompt": "教室里有储物柜吗？",
+        "answer": [
+          "Are",
+          "any"
+        ],
+        "scaffold_hint": "先看 lockers，是多个储物柜。普通地问‘有没有一些’，第二空该选哪个词？",
+        "explanation": "Are there any lockers in the classroom? 问多个东西有没有，用 Are there；这里的普通疑问句用 any。",
+        "source_note": "原创演示句 · 非教材原句认证",
+        "segments": [
+          "",
+          " there ",
+          " lockers in the classroom?"
+        ],
+        "options": [
+          [
+            "Are",
+            "Is",
+            "Do"
+          ],
+          [
+            "any",
+            "a",
+            "an"
+          ]
+        ]
+      },
+      {
+        "id": "s1_q4",
+        "type": "cloze",
+        "tag": "方位词块",
+        "prompt": "教师楼在学校礼堂的对面。",
+        "answer": [
+          "is",
+          "across from"
+        ],
+        "scaffold_hint": "一栋教师楼，先选 is 还是 are？‘在对面’对应哪个词块？",
+        "explanation": "The teachers' building is across from the school hall. ‘地点 + is + 方位 + 地点’可以说明位置。",
+        "source_note": "原创演示句 · 非教材原句认证",
+        "segments": [
+          "The teachers' building ",
+          " ",
+          " the school hall."
+        ],
+        "options": [
+          [
+            "is",
+            "are",
+            "have"
+          ],
+          [
+            "across from",
+            "between",
+            "under"
+          ]
+        ]
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "s2_q1",
+        "type": "choice",
+        "tag": "There be 单复数",
+        "prompt": "There ______ a smart whiteboard and two blackboards in our classroom.",
+        "options": [
+          "are",
+          "have",
+          "is",
+          "has"
+        ],
+        "answer": "is",
+        "scaffold_hint": "先看空格后面紧挨着的 a smart whiteboard：是一块还是好几块？这里先按它来选。",
+        "explanation": "这里 There be 后面先出现 a smart whiteboard，是单数，所以选 is。该用法是否在本周教学范围内，须教师确认。",
+        "source_note": "原创演示 · 并列名词就近用法，须教师确认本周范围"
+      },
+      {
+        "id": "s2_q2",
+        "type": "choice",
+        "tag": "some / any",
+        "prompt": "Are there ______ books in the classroom?\n这是一个普通的‘有没有’问句。",
+        "options": [
+          "some",
+          "a",
+          "any",
+          "an"
+        ],
+        "answer": "any",
+        "scaffold_hint": "句尾有问号，是在普通地问‘有没有一些书’。想想 some 和 any，哪个更常用于这种问句？",
+        "explanation": "这个普通疑问句中用 any。some 也可用于某些表达请求、建议或期待肯定回答的问句，不要记成‘所有问句只能用 any’。",
+        "source_note": "原创演示 · 普通疑问句，待教师核验"
+      },
+      {
+        "id": "s2_q3",
+        "type": "choice",
+        "tag": "内外方位辨析",
+        "prompt": "The teacher's desk is ______ the classroom.\n讲台在教室里面的前部。",
+        "options": [
+          "in front of",
+          "in the front of",
+          "across from",
+          "between"
+        ],
+        "answer": "in the front of",
+        "scaffold_hint": "讲台在教室里面，还是在教室门外？在一个空间‘里面的前部’，需要多一个 the。",
+        "explanation": "in the front of 表示空间内部的前部；in front of 表示在某物外部的前面。",
+        "source_note": "原创演示 · 内外方位辨析，须教师确认教学范围"
+      },
+      {
+        "id": "s2_q4",
+        "type": "choice",
+        "tag": "There be 单复数",
+        "prompt": "There ______ two gyms next to the sports field.",
+        "options": [
+          "is",
+          "has",
+          "are",
+          "have"
+        ],
+        "answer": "are",
+        "scaffold_hint": "看清 two gyms：两个体育馆，不是一个。There 后面该请 is 还是 are？",
+        "explanation": "two gyms 是复数，表示‘有两个体育馆’用 There are。have 通常表示某人或某物拥有。",
+        "source_note": "原创演示 · There be 单复数，待教师核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "做一次校园小导游",
+      "prompt": "用 3 句话向新同学介绍教室或学校。用上 There is / There are，以及至少两个方位词块。可以参考 next to、across from、in front of、at the back of、between ... and ...。",
+      "required_keywords": [
+        "next to",
+        "across from",
+        "in front of",
+        "at the back of",
+        "between"
+      ],
+      "min_sentences": 3,
+      "target_phrases": [
+        "There is",
+        "There are"
+      ]
+    }
+  },
+  "next": {
+    "schema_version": 1,
+    "week_id": "demo-G7-U3-W2",
+    "unit_title": "Unit 3 · My School",
+    "week_label": "U3 · 第 2 周",
+    "edition_note": "七年级上册 · 人教版主题演示；下周预置草案，尚未核验 2026 版教材",
+    "source_status": "demo",
+    "source_reference": "项目原创的 U3 后半段与单元复习演示，不是教材原句。Section A/B 进度仅为编排建议，正式发布前请按实际教材与授课进度调整。",
+    "focus_summary": "读懂校园介绍，再把自己的校园说清楚。",
+    "targets": [
+      "读懂校园介绍中的地点和位置关系",
+      "用 There be 句型提问并作简短回答",
+      "区分本周情境中的 some 和 any",
+      "连贯地介绍一个校园角落"
+    ],
+    "study_plan": {
+      "study_week": 2,
+      "textbook_progress": "U3 · Section B 与单元复习，校园介绍（示例进度）",
+      "knowledge_points": [
+        "校园介绍阅读",
+        "There be 问答",
+        "some / any 巩固",
+        "between ... and ..."
+      ]
+    },
+    "stage1_base": [
+      {
+        "id": "w2_s1_q1",
+        "type": "choice",
+        "tag": "校园地点词块",
+        "prompt": "We play football on the ______.\n我们在运动场踢足球。",
+        "options": [
+          "dining hall",
+          "sports field",
+          "library",
+          "classroom"
+        ],
+        "answer": "sports field",
+        "scaffold_hint": "play football 是踢足球。哪一个地点是室外的运动场？",
+        "explanation": "sports field 表示‘运动场’。这里 on the sports field 表示‘在运动场上’。",
+        "source_note": "原创演示 · 下周预置，待教师核验"
+      },
+      {
+        "id": "w2_s1_q2",
+        "type": "choice",
+        "tag": "校园介绍阅读",
+        "prompt": "There is a library in our school. It is next to the art building.\nWhere is the library?",
+        "options": [
+          "Across from the gym.",
+          "In the dining hall.",
+          "Next to the art building.",
+          "In front of the classroom."
+        ],
+        "answer": "Next to the art building.",
+        "scaffold_hint": "第二句的 It 指图书馆。找一找，It is 后面是哪一个位置？",
+        "explanation": "第二句直接说明图书馆紧挨着艺术楼。阅读时先找到问题里的地点，再看它的位置。",
+        "source_note": "原创短文 · 非教材摘录，待教师核验"
+      },
+      {
+        "id": "w2_s1_q3",
+        "type": "cloze",
+        "tag": "between 词块",
+        "prompt": "图书馆在体育馆和食堂之间。",
+        "segments": [
+          "The library is ",
+          " the gym ",
+          " the dining hall."
+        ],
+        "options": [
+          [
+            "between",
+            "under",
+            "on"
+          ],
+          [
+            "and",
+            "but",
+            "or"
+          ]
+        ],
+        "answer": [
+          "between",
+          "and"
+        ],
+        "scaffold_hint": "‘在两者之间’是一个搭配。先找 between，再找和它成对出现的词。",
+        "explanation": "between A and B 表示‘在 A 和 B 之间’。这里两处地点分别是体育馆和食堂。",
+        "source_note": "原创演示 · 下周预置，待教师核验"
+      },
+      {
+        "id": "w2_s1_q4",
+        "type": "cloze",
+        "tag": "There be 简短回答",
+        "prompt": "学校里有图书馆吗？有。",
+        "segments": [
+          "",
+          " there a library in your school? Yes, there ",
+          "."
+        ],
+        "options": [
+          [
+            "Is",
+            "Are",
+            "Do"
+          ],
+          [
+            "is",
+            "are",
+            "do"
+          ]
+        ],
+        "answer": [
+          "Is",
+          "is"
+        ],
+        "scaffold_hint": "a library 是一座图书馆。问题开头与回答末尾，都选表示单个东西的那个词。",
+        "explanation": "问一座图书馆有没有，用 Is there；肯定回答是 Yes, there is.。",
+        "source_note": "原创演示 · 下周预置，待教师核验"
+      }
+    ],
+    "stage2_grammar": [
+      {
+        "id": "w2_s2_q1",
+        "type": "choice",
+        "tag": "There be 问句",
+        "prompt": "______ there any books on the desk?",
+        "options": [
+          "Is",
+          "Are",
+          "Have",
+          "Has"
+        ],
+        "answer": "Are",
+        "scaffold_hint": "看 books，末尾的 s 告诉你不止一本。问‘有没有多本书’，该用 Is 还是 Are？",
+        "explanation": "books 是复数，问有没有用 Are there。这里不用表示‘拥有’的 Have 或 Has。",
+        "source_note": "原创演示 · 下周预置，待教师核验"
+      },
+      {
+        "id": "w2_s2_q2",
+        "type": "choice",
+        "tag": "some / any 巩固",
+        "prompt": "There are ______ books on the desk.\n桌子上有一些书。这是普通的肯定陈述。",
+        "options": [
+          "a",
+          "an",
+          "some",
+          "any"
+        ],
+        "answer": "some",
+        "scaffold_hint": "这里在告诉别人‘有一些’，没有提问，也没有否定。哪个词最适合普通的肯定句？",
+        "explanation": "这个普通肯定句中用 some 表示‘一些’。不要把它扩大成所有肯定句都不能用 any 的规则。",
+        "source_note": "原创演示 · 下周预置，待教师核验"
+      },
+      {
+        "id": "w2_s2_q3",
+        "type": "choice",
+        "tag": "There be 简短回答",
+        "prompt": "Are there any lockers in the classroom?\nNo, there ______.",
+        "options": [
+          "isn't",
+          "aren't",
+          "don't",
+          "doesn't"
+        ],
+        "answer": "aren't",
+        "scaffold_hint": "问题以 Are there 开头。否定回答也请 are 来帮忙，再给它加上 not。",
+        "explanation": "Are there ...? 的否定简短回答是 No, there aren't.。aren't 是 are not 的缩写。",
+        "source_note": "原创演示 · 下周预置，待教师核验"
+      },
+      {
+        "id": "w2_s2_q4",
+        "type": "choice",
+        "tag": "校园介绍阅读",
+        "prompt": "The gym is between the library and the dining hall. The art building is next to the gym.\nWhich building is next to the gym?",
+        "options": [
+          "The art building.",
+          "The classroom.",
+          "The school hall.",
+          "The teachers' building."
+        ],
+        "answer": "The art building.",
+        "scaffold_hint": "这次要找 next to，不是 between。读第二句，哪个地点在体育馆旁边？",
+        "explanation": "第二句明确说明艺术楼紧挨着体育馆。先认出问题中的方位词，再回原文找对应关系。",
+        "source_note": "原创短文 · 非教材摘录，待教师核验"
+      }
+    ],
+    "stage3_challenge": {
+      "title": "介绍我喜欢的校园角落",
+      "prompt": "用 3 句话介绍一个校园角落。先用 There is / There are 说那里有什么，再用两个学过的方位词块说明位置。最后检查句首大写、句末标点和单复数。",
+      "required_keywords": [
+        "next to",
+        "across from",
+        "between",
+        "in front of",
+        "at the back of"
+      ],
+      "min_sentences": 3,
+      "target_phrases": [
+        "There is",
+        "There are"
+      ]
+    }
+  },
+  "term": {
+    "schema_version": 1,
+    "term_id": "demo-G7-A",
+    "title": "七年级上册 · 英语",
+    "subject": "英语",
+    "grade": "七年级",
+    "edition": "人教版七年级上册（示例；实际印次待教师核验）",
+    "source_status": "demo",
+    "source_reference": "学期编排为项目示例，用于演示从学期到周的路线图。单元标题、先后顺序与每周进度须由任课教师对照实际使用的教材和校历核对后修改。",
+    "focus_summary": "从校园生活到日常表达，每周积累一点能直接用上的词块和句型。",
+    "weeks": [
+      {
+        "study_week": 1,
+        "week_label": "U3 · 第 1 周",
+        "unit_title": "Unit 3 · My School",
+        "textbook_progress": "U3 · Section A，校园地点与方位（示例进度）",
+        "focus": "说清校园里有什么，也说清它们在哪里。",
+        "knowledge_points": [
+          "校园地点词块",
+          "There is / There are",
+          "方位词块",
+          "some / any 入门"
+        ]
+      },
+      {
+        "study_week": 2,
+        "week_label": "U3 · 第 2 周",
+        "unit_title": "Unit 3 · My School",
+        "textbook_progress": "U3 · Section B 与单元复习，校园介绍（示例进度）",
+        "focus": "读懂校园介绍，再把自己的校园说清楚。",
+        "knowledge_points": [
+          "校园介绍阅读",
+          "There be 问答",
+          "some / any 巩固",
+          "between ... and ..."
+        ]
+      },
+      {
+        "study_week": 3,
+        "week_label": "U4 · 第 1 周",
+        "unit_title": "Unit 4 · My Favourite Subject",
+        "textbook_progress": "U4 · Section A（示例进度）",
+        "focus": "说出喜欢的科目，并给出一个理由。",
+        "knowledge_points": [
+          "学科名称词块",
+          "favourite 问答",
+          "because 说明原因"
+        ]
+      },
+      {
+        "study_week": 4,
+        "week_label": "U4 · 第 2 周",
+        "unit_title": "Unit 4 · My Favourite Subject",
+        "textbook_progress": "U4 · Section B 与单元复习（示例进度）",
+        "focus": "读懂别人的课程安排，写一写自己的。",
+        "knowledge_points": [
+          "课程表与星期",
+          "and / but / because",
+          "描述课程的形容词"
+        ]
+      },
+      {
+        "study_week": 5,
+        "week_label": "阶段回顾",
+        "unit_title": "阶段回顾 · 前几个单元",
+        "textbook_progress": "不上新课，回看之前的易错点（示例安排）",
+        "focus": "回头看看之前答错的地方，再确认一次。",
+        "knowledge_points": [
+          "错点回访",
+          "单元词块回顾"
+        ],
+        "note": "是否安排回顾周、放在第几周，以学校校历和教学进度为准。"
+      },
+      {
+        "study_week": 6,
+        "week_label": "U5 · 第 1 周",
+        "unit_title": "Unit 5 · Fun Clubs",
+        "textbook_progress": "U5 · Section A（示例进度）",
+        "focus": "说说自己会做什么、想参加什么社团。",
+        "knowledge_points": [
+          "社团与活动词块",
+          "can 表示能力",
+          "can 的问与答"
+        ]
+      },
+      {
+        "study_week": 7,
+        "week_label": "U6 · 第 1 周",
+        "unit_title": "Unit 6 · A Day in the Life",
+        "textbook_progress": "U6 · Section A（示例进度）",
+        "focus": "说清一天里几点做什么。",
+        "knowledge_points": [
+          "时间表达",
+          "日常活动词块",
+          "频度副词入门"
+        ]
+      },
+      {
+        "study_week": 8,
+        "week_label": "U7 · 第 1 周",
+        "unit_title": "Unit 7 · Happy Birthday!",
+        "textbook_progress": "U7 · Section A（示例进度）",
+        "focus": "问答生日与日期，说说怎么庆祝。",
+        "knowledge_points": [
+          "月份与序数词",
+          "日期问答",
+          "How much 问价"
+        ]
+      }
+    ]
+  },
+  "bank": {
+    "schema_version": 1,
+    "bank_id": "demo-ladder-v2",
+    "title": "校园主题 · 同步 / 预习 / 拓展",
+    "source_status": "demo",
+    "source_reference": "项目原创演示题。预习内容仅为新知识示例，未对应或核验2026版后续教材，正式使用前须任课教师审核进度及内容。",
+    "questions": [
+      {
+        "id": "core-be-1",
+        "pool": "core",
+        "topic": "There be 单复数",
+        "prompt": "There ____ a library in our school.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "has"
+        ],
+        "answer": "is",
+        "explanation": "一座图书馆：这里说的是一个，用 There is。",
+        "type": "choice"
+      },
+      {
+        "id": "core-be-2",
+        "pool": "core",
+        "topic": "There be 单复数",
+        "prompt": "There ____ two gyms in our school.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "has"
+        ],
+        "answer": "are",
+        "explanation": "两个体育馆：这里说的是多个，用 There are。",
+        "type": "choice"
+      },
+      {
+        "id": "core-be-3",
+        "pool": "core",
+        "topic": "There be 单复数",
+        "prompt": "There ____ a dining hall in our school.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "has"
+        ],
+        "answer": "is",
+        "explanation": "一个食堂：这里说的是一个，用 There is。",
+        "type": "choice"
+      },
+      {
+        "id": "core-be-4",
+        "pool": "core",
+        "topic": "There be 单复数",
+        "prompt": "There ____ three classrooms in our school.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "has"
+        ],
+        "answer": "are",
+        "explanation": "三间教室：这里说的是多个，用 There are。",
+        "type": "choice"
+      },
+      {
+        "id": "core-be-5",
+        "pool": "core",
+        "topic": "There be 单复数",
+        "prompt": "There ____ an art building in our school.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "has"
+        ],
+        "answer": "is",
+        "explanation": "一栋美术楼：这里说的是一个，用 There is。",
+        "type": "choice"
+      },
+      {
+        "id": "core-be-6",
+        "pool": "core",
+        "topic": "There be 单复数",
+        "prompt": "There ____ two notice boards in our school.",
+        "options": [
+          "is",
+          "are",
+          "have",
+          "has"
+        ],
+        "answer": "are",
+        "explanation": "两块公告板：这里说的是多个，用 There are。",
+        "type": "choice"
+      },
+      {
+        "id": "core-words-1",
+        "pool": "core",
+        "topic": "校园与方位",
+        "prompt": "The gym is ____ the library.\n体育馆紧挨着图书馆。",
+        "options": [
+          "next to",
+          "across from",
+          "between",
+          "behind"
+        ],
+        "answer": "next to",
+        "explanation": "next to 表示紧挨着；across from 表示在对面。",
+        "type": "choice"
+      },
+      {
+        "id": "core-words-2",
+        "pool": "core",
+        "topic": "校园与方位",
+        "prompt": "The library is ____ the gym.\n图书馆在体育馆的对面。",
+        "options": [
+          "next to",
+          "across from",
+          "under",
+          "in"
+        ],
+        "answer": "across from",
+        "explanation": "across from 用来说明两个地点相对的位置。",
+        "type": "choice"
+      },
+      {
+        "id": "core-words-3",
+        "pool": "core",
+        "topic": "校园与方位",
+        "prompt": "The art building is ____ the gym and the library.",
+        "options": [
+          "next to",
+          "between",
+          "across",
+          "front"
+        ],
+        "answer": "between",
+        "explanation": "between A and B 表示在 A 和 B 之间。",
+        "type": "choice"
+      },
+      {
+        "id": "core-words-4",
+        "pool": "core",
+        "topic": "校园与方位",
+        "prompt": "We have lunch in the ____.",
+        "options": [
+          "dining hall",
+          "sports field",
+          "art building",
+          "locker"
+        ],
+        "answer": "dining hall",
+        "explanation": "dining hall 是食堂；have lunch 是吃午饭。",
+        "type": "choice"
+      },
+      {
+        "id": "core-words-5",
+        "pool": "core",
+        "topic": "校园与方位",
+        "prompt": "Are there any lockers in the classroom?\n选择肯定回答。",
+        "options": [
+          "Yes, there are.",
+          "Yes, there is.",
+          "Yes, they do.",
+          "Yes, it is."
+        ],
+        "answer": "Yes, there are.",
+        "explanation": "Are there 开头询问多个东西，肯定回答用 Yes, there are.",
+        "type": "choice"
+      },
+      {
+        "id": "core-words-6",
+        "pool": "core",
+        "topic": "校园与方位",
+        "prompt": "There ____ two books on the desk.",
+        "options": [
+          "is",
+          "are",
+          "has",
+          "am"
+        ],
+        "answer": "are",
+        "explanation": "two books 是两本书，用 There are。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-1",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "I ____ English every day.",
+        "options": [
+          "study",
+          "studies",
+          "studying",
+          "is study"
+        ],
+        "answer": "study",
+        "explanation": "主语是 I，这里用 study 原形。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-2",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "She ____ English every day.",
+        "options": [
+          "study",
+          "studies",
+          "studying",
+          "are study"
+        ],
+        "answer": "studies",
+        "explanation": "这里说的是她一个人，每天学习，用 studies。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-3",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "He ____ to school on Monday.",
+        "options": [
+          "go",
+          "goes",
+          "going",
+          "are go"
+        ],
+        "answer": "goes",
+        "explanation": "he 后面在这里用 goes，表示经常发生的动作。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-4",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "____ you like music?",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "answer": "Do",
+        "explanation": "问 you 喜不喜欢，普通一般现在时动作问句用 Do you ...?",
+        "type": "choice"
+      },
+      {
+        "id": "preview-5",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "____ she like music?",
+        "options": [
+          "Do",
+          "Does",
+          "Is",
+          "Are"
+        ],
+        "answer": "Does",
+        "explanation": "问 she 喜不喜欢，用 Does she like ...?，like 保持原形。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-6",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "He does not ____ basketball on Monday.",
+        "options": [
+          "play",
+          "plays",
+          "playing",
+          "is play"
+        ],
+        "answer": "play",
+        "explanation": "does not 已经帮忙表示否定，后面的动作 play 用原形。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-7",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "I like English ____ it is interesting.",
+        "options": [
+          "because",
+          "but",
+          "or",
+          "so"
+        ],
+        "answer": "because",
+        "explanation": "后半句在说明喜欢的原因，用 because。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-8",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "I like maths, ____ my brother likes music.\n表达两个人的喜好不同。",
+        "options": [
+          "but",
+          "because",
+          "so",
+          "if"
+        ],
+        "answer": "but",
+        "explanation": "这里用 but 对比两个人不同的喜好。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-9",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "We have English ____ Monday.",
+        "options": [
+          "on",
+          "in",
+          "at",
+          "to"
+        ],
+        "answer": "on",
+        "explanation": "表示在星期几，用 on。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-10",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "Which subject is about numbers?",
+        "options": [
+          "Maths.",
+          "Music.",
+          "Art.",
+          "PE."
+        ],
+        "answer": "Maths.",
+        "explanation": "numbers 是数字，这里指向 Maths（数学）。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-11",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "Music is my favourite subject.\n这句话主要谈的是：",
+        "options": [
+          "最喜欢的学科",
+          "学校的位置",
+          "午餐地点",
+          "教室数量"
+        ],
+        "answer": "最喜欢的学科",
+        "explanation": "favourite subject 表示最喜欢的学科。",
+        "type": "choice"
+      },
+      {
+        "id": "preview-12",
+        "pool": "preview",
+        "topic": "新句型预览 · 教师确认进度",
+        "prompt": "What subject do you like?\n选择合适回答。",
+        "options": [
+          "I like art.",
+          "It is next to the gym.",
+          "There are two.",
+          "On the desk."
+        ],
+        "answer": "I like art.",
+        "explanation": "问题问你喜欢什么学科，直接回答 I like art.。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-read-1",
+        "pool": "extension",
+        "topic": "语篇找线索",
+        "prompt": "Our library is next to the art building. The gym is across from the library. We read books in the library.\n\nWhere do we read books?",
+        "options": [
+          "In the library.",
+          "In the gym.",
+          "On the sports field.",
+          "In the dining hall."
+        ],
+        "answer": "In the library.",
+        "explanation": "最后一句直接给出 read books in the library。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-read-2",
+        "pool": "extension",
+        "topic": "语篇找线索",
+        "prompt": "There are two gyms in our school. There is one dining hall. The library is behind the dining hall.\n\nHow many gyms are there?",
+        "options": [
+          "One.",
+          "Two.",
+          "Three.",
+          "Four."
+        ],
+        "answer": "Two.",
+        "explanation": "two gyms 说明体育馆有两个。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-read-3",
+        "pool": "extension",
+        "topic": "语篇找线索",
+        "prompt": "The classroom has a whiteboard. There are no lockers. We put our books in the desk drawers.\n\nWhere are the books?",
+        "options": [
+          "In the desk drawers.",
+          "In the lockers.",
+          "Under the gym.",
+          "On the sports field."
+        ],
+        "answer": "In the desk drawers.",
+        "explanation": "最后一句说书放在课桌抽屉里，不能只看到 lockers 就选它。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-read-4",
+        "pool": "extension",
+        "topic": "语篇找线索",
+        "prompt": "The library is between the gym and the art building. The dining hall is behind the gym.\n\nWhich building is between two places?",
+        "options": [
+          "The library.",
+          "The dining hall.",
+          "The gym.",
+          "The art building."
+        ],
+        "answer": "The library.",
+        "explanation": "第一句的主语是 the library，它位于两个地点之间。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-read-5",
+        "pool": "extension",
+        "topic": "语篇找线索",
+        "prompt": "Lily likes art because she likes drawing. Her brother likes music. They both like English.\n\nWhich subject do both children like?",
+        "options": [
+          "English.",
+          "Art.",
+          "Music.",
+          "Maths."
+        ],
+        "answer": "English.",
+        "explanation": "both 表示两者都，最后一句说明两人都喜欢英语。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-read-6",
+        "pool": "extension",
+        "topic": "语篇找线索",
+        "prompt": "We have English on Monday and Tuesday. We have PE on Wednesday. We have art on Friday.\n\nOn which day do we have PE?",
+        "options": [
+          "Monday.",
+          "Tuesday.",
+          "Wednesday.",
+          "Friday."
+        ],
+        "answer": "Wednesday.",
+        "explanation": "找到 PE 所在的句子，对应 Wednesday。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-logic-1",
+        "pool": "extension",
+        "topic": "阅读与轻推理",
+        "prompt": "There are four desks. Each desk has two books.\nHow many books are there?",
+        "options": [
+          "Two.",
+          "Four.",
+          "Six.",
+          "Eight."
+        ],
+        "answer": "Eight.",
+        "explanation": "四张课桌，每张两本，共八本；先读 each desk has two books。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-logic-2",
+        "pool": "extension",
+        "topic": "阅读与轻推理",
+        "prompt": "The gym is next to the library. The library is next to the dining hall.\n能否确定体育馆就在食堂旁边？",
+        "options": [
+          "不能，仅凭这两句话还不够。",
+          "能，两个 next to 一定可以连起来。",
+          "能，体育馆就是食堂。",
+          "能，三个地点一定在同一条直线上。"
+        ],
+        "answer": "不能，仅凭这两句话还不够。",
+        "explanation": "邻接关系不能直接传递；不要补出原文没有说明的位置。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-logic-3",
+        "pool": "extension",
+        "topic": "阅读与轻推理",
+        "prompt": "There is a library in our school. There are many books in it.\n第二句中的 it 指什么？",
+        "options": [
+          "The library.",
+          "Our school bus.",
+          "The books.",
+          "The gym."
+        ],
+        "answer": "The library.",
+        "explanation": "根据前后句，书在刚提到的图书馆里，it 指 the library。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-logic-4",
+        "pool": "extension",
+        "topic": "阅读与轻推理",
+        "prompt": "Sam likes PE. He plays basketball after school.\n哪句话最有原文依据？",
+        "options": [
+          "Sam plays basketball after school.",
+          "Sam never reads books.",
+          "Sam dislikes English.",
+          "Sam has no friends."
+        ],
+        "answer": "Sam plays basketball after school.",
+        "explanation": "只能根据已有信息判断，其他说法原文没有提到。",
+        "type": "choice"
+      },
+      {
+        "id": "extension-order-1",
+        "type": "order",
+        "pool": "extension",
+        "topic": "连词成句",
+        "prompt": "教室里有储物柜吗？\n点击下方词块，排成一个问句。",
+        "tokens": [
+          "lockers",
+          "in",
+          "Are",
+          "the classroom",
+          "any",
+          "there",
+          "?"
+        ],
+        "answer": [
+          "Are",
+          "there",
+          "any",
+          "lockers",
+          "in",
+          "the classroom",
+          "?"
+        ],
+        "explanation": "Are there any lockers in the classroom? 问有没有一些储物柜，用 Are there 开头。"
+      },
+      {
+        "id": "extension-order-2",
+        "type": "order",
+        "pool": "extension",
+        "topic": "连词成句",
+        "prompt": "教师楼在学校礼堂的对面。\n把地点和方位连起来。",
+        "tokens": [
+          "across from",
+          "the school hall",
+          ".",
+          "The teachers' building",
+          "is"
+        ],
+        "answer": [
+          "The teachers' building",
+          "is",
+          "across from",
+          "the school hall",
+          "."
+        ],
+        "explanation": "The teachers' building is across from the school hall. ‘地点 + is + 方位 + 地点’可以说明位置。"
+      }
+    ]
+  }
+}

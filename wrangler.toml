@@ -1,0 +1,14 @@
+name = "weekly-learn"
+compatibility_date = "2025-10-14"
+pages_build_output_dir = "dist"
+
+[vars]
+APP_ENV = "production"
+AI_MODEL = ""
+AI_BASE_URL = ""
+
+[[d1_databases]]
+binding = "DB"
+database_name = "weekly-learn"
+database_id = "00000000-0000-0000-0000-000000000001"
+migrations_dir = "migrations"
