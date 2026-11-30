@@ -86,7 +86,7 @@ describe("VPS SQLite deployment runtime", () => {
     ).toHaveLength(1);
     expect(
       db.native.prepare("SELECT COUNT(*) n FROM schema_migrations").get()?.n,
-    ).toBe(18);
+    ).toBe(19);
     expect(importAccounts(db, [account])).toEqual({ added: 1, matched: 0 });
     expect(importAccounts(db, [account])).toEqual({ added: 0, matched: 1 });
     expect(() =>

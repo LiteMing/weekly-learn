@@ -10,6 +10,8 @@ playwright-report/
 test-results/
 artifacts/
 *.local
+__pycache__/
+*.py[cod]
 
 # Local class materials and printed credentials contain student information.
 /其他材料/

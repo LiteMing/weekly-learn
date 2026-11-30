@@ -182,7 +182,8 @@ export function LearningNavigation() {
     pathname === "/" ||
     pathname.startsWith("/learn/") ||
     pathname === "/memory" ||
-    pathname === "/writing";
+    pathname === "/writing" ||
+    pathname === "/practice/similar";
   const inReview = ["/progress", "/calendar", "/review"].includes(pathname);
   const steps = [
     {

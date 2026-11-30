@@ -27,6 +27,7 @@ import {
   type QuestionSealPayload,
 } from "../shared/answer-seal";
 import { replayPendingSupportOps } from "../shared/practice-support";
+import SimilarPracticeEntry from "./SimilarPracticeEntry";
 
 export default function Exercise({
   weeklyEntry = false,
@@ -71,10 +72,7 @@ export default function Exercise({
       return replayPendingSupportOps(weekData, entries);
     let current = weekData;
     const committed = new Set(weekData.committed_requests ?? []);
-    const all = [
-      ...weekData.week.stage1_base,
-      ...weekData.week.stage2_grammar,
-    ];
+    const all = [...weekData.week.stage1_base, ...weekData.week.stage2_grammar];
     for (const op of entries) {
       if (
         op.endpoint !== "/answer?incremental=1" ||
@@ -411,6 +409,9 @@ export default function Exercise({
                 </Link>
               )}
             </div>
+            {stageNo === 2 && (
+              <SimilarPracticeEntry weekId={data.week.week_id} />
+            )}
           </section>
         </QuestionHistory>
       </main>

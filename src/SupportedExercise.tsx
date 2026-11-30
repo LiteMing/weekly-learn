@@ -27,6 +27,7 @@ import "./practice-support.css";
 import { applyAnswer } from "./learning";
 import { publishWeekProgress } from "./LearningPath";
 import { useAnswerSync, useAnswerSyncState } from "./AnswerSync";
+import SimilarPracticeEntry from "./SimilarPracticeEntry";
 
 export default function SupportedExercise({
   data,
@@ -323,6 +324,7 @@ export default function SupportedExercise({
             >
               {stage === 1 ? "继续选词填空" : "去天梯练习"}
             </Link>
+            {stage === 2 && <SimilarPracticeEntry weekId={data.week.week_id} />}
           </section>
         ) : (
           <>

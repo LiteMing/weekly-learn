@@ -32,6 +32,7 @@ const ColumnLesson = lazy(() => import("./ColumnLesson"));
 const ColumnPrint = lazy(() => import("./ColumnPrint"));
 const TeacherDashboard = lazy(() => import("./TeacherDashboard"));
 const Whiteboard = lazy(() => import("./Whiteboard"));
+const SimilarPractice = lazy(() => import("./SimilarPractice"));
 const loadColumnPage = (content: ReactNode) => (
   <Suspense fallback={<Loading />}>{content}</Suspense>
 );
@@ -306,6 +307,16 @@ export default function App() {
                 element={
                   user.role === "student" ? (
                     <Exercise />
+                  ) : (
+                    <Navigate to="/teacher" replace />
+                  )
+                }
+              />
+              <Route
+                path="/practice/similar"
+                element={
+                  user.role === "student" ? (
+                    loadColumnPage(<SimilarPractice />)
                   ) : (
                     <Navigate to="/teacher" replace />
                   )

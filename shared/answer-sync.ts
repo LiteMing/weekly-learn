@@ -1,5 +1,6 @@
 export type SyncEndpoint =
   | "/answer?incremental=1"
+  | "/similar-practice/answer?incremental=1"
   | "/ladder/answer?incremental=1"
   | "/ladder/board-attempt"
   | "/memory/review?incremental=1"

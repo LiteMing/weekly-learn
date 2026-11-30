@@ -16,6 +16,10 @@ import {
   type SupportReport,
 } from "../shared/practice-support";
 import { ApiError, json, readJson, type Env } from "./env";
+import {
+  similarQuestionJobStatement,
+  wakeSimilarQuestionWorker,
+} from "./similar-practice";
 import type { StudentRow } from "./report";
 import {
   sealAnswer,
@@ -199,6 +203,7 @@ export async function submitSupportedAnswer(
   incremental = false,
   supportId?: string,
   clientRequestId?: string,
+  context?: { waitUntil(task: Promise<unknown>): void },
 ) {
   profile(week, q.id);
   const initial = await initialAnswers(env, studentId, week);
@@ -272,9 +277,11 @@ export async function submitSupportedAnswer(
         q.id,
       ),
     );
+  if (!correct) statements.push(similarQuestionJobStatement(env, week, q, now));
   const result = await env.DB.batch(statements);
   if (!result[0].meta.changes)
     throw new ApiError(409, "先完成眼前的错因反馈与补练");
+  if (!correct) wakeSimilarQuestionWorker(env, context);
   return json({
     correct,
     finished: correct,

@@ -107,7 +107,7 @@ describe("explicit class membership and teacher scopes", () => {
     expect((await api("/classes", assignment)).status).toBe(200);
     db.native
       .prepare("INSERT INTO teacher_student_names VALUES(?,?)")
-      .run("930101", "张小明");
+      .run("930101", "示例学生");
     const week = rawWeek as Week;
     attempt("930101", week, week.stage1_base[0].id, 0);
     attempt("930101", week, week.stage1_base[0].id, 1, 2);
@@ -128,11 +128,11 @@ describe("explicit class membership and teacher scopes", () => {
     }
     const legacy = await api("/report?cohort=real", undefined, student);
     expect(legacy.status).toBe(200);
-    expect(await legacy.text()).not.toContain("张小明");
+    expect(await legacy.text()).not.toContain("示例学生");
     const data = (await (await api(report)).json()) as DashboardData;
     expect(data.students.map((s) => s.id)).toEqual(["930101", "930102"]);
     expect(data.students[0]).toMatchObject({
-      name: "张小明",
+      name: "示例学生",
       homework: {
         firstAnswers: 2,
         corrected: 1,
@@ -177,7 +177,7 @@ describe("explicit class membership and teacher scopes", () => {
       wrong: null,
       hours: null,
     });
-    expect(JSON.stringify(publicDetail)).not.toContain("张小明");
+    expect(JSON.stringify(publicDetail)).not.toContain("示例学生");
     const detail = (await (await api(profile)).json()) as StudentProfile;
     expect(detail.wrong?.map((q) => [q.selected, q.corrected])).toEqual([
       ["wrong", true],

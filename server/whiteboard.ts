@@ -172,7 +172,7 @@ export async function whiteboardEnvironment(
     throw new ApiError(403, "白板面板无效，请重新打开");
   const path = new URL(request.url).pathname.replace(/\/$/, "");
   if (
-    !/^\/api\/(?:config|learning-path|week|calendar|memory|review|answer|answer-sync|ai-grade|ladder|columns|practice-support)(?:\/|$)/.test(
+    !/^\/api\/(?:config|learning-path|week|calendar|memory|review|answer|answer-sync|ai-grade|ladder|columns|practice-support|similar-practice)(?:\/|$)/.test(
       path,
     ) &&
     path !== "/api/auth/me"

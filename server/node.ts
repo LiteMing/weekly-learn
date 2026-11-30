@@ -3,6 +3,8 @@ import { dirname, resolve } from "node:path";
 import { SqliteDatabase } from "./sqlite";
 import { migrate, seedProduction, importAccounts } from "./production";
 import { createAppServer } from "./node-host";
+import { aiEnabled } from "./ai";
+import { runOneSimilarQuestionJob } from "./similar-practice";
 
 const root = resolve(process.env.RELEASE_ROOT || process.cwd());
 const dbPath = process.env.DATABASE_PATH;
@@ -36,28 +38,39 @@ if (process.argv.includes("--init")) {
   const port = Number(process.env.PORT || 18080);
   if (!Number.isInteger(port) || port < 1 || port > 65535)
     throw new Error("Invalid PORT");
-  const server = createAppServer(
-    {
-      DB: db.asD1(),
-      APP_ENV: "production",
-      TEACHER_PASSWORD: teacherPassword,
-      // AI is deliberately disabled for this initial VPS deployment.
-    },
-    {
-      origin,
-      webRoot: resolve(root, "dist"),
-      trustedProxy: process.env.TRUST_PROXY === "nginx-loopback",
-    },
-  );
+  const env = {
+    DB: db.asD1(),
+    APP_ENV: "production",
+    TEACHER_PASSWORD: teacherPassword,
+    AI_API_KEY: process.env.AI_API_KEY,
+    AI_BASE_URL: process.env.AI_BASE_URL,
+    AI_MODEL: process.env.AI_MODEL,
+  };
+  const server = createAppServer(env, {
+    origin,
+    webRoot: resolve(root, "dist"),
+    trustedProxy: process.env.TRUST_PROXY === "nginx-loopback",
+  });
   server.listen(port, "127.0.0.1", () =>
     console.log(`weekly-learn listening on loopback:${port}`),
   );
   server.requestTimeout = 30000;
   server.headersTimeout = 15000;
+  let processingSimilarQuestion = false;
+  const similarQuestionWorker = setInterval(() => {
+    if (!aiEnabled(env) || processingSimilarQuestion) return;
+    processingSimilarQuestion = true;
+    void runOneSimilarQuestionJob(env)
+      .catch(() => false)
+      .finally(() => {
+        processingSimilarQuestion = false;
+      });
+  }, 3000);
   let closing = false;
   const stop = () => {
     if (closing) return;
     closing = true;
+    clearInterval(similarQuestionWorker);
     server.close(() => {
       db.close();
       process.exit(0);

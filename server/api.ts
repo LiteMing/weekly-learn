@@ -54,6 +54,11 @@ import {
 } from "./practice-support";
 import { handleColumns } from "./columns";
 import {
+  handleSimilarPractice,
+  similarQuestionJobStatement,
+  wakeSimilarQuestionWorker,
+} from "./similar-practice";
+import {
   classRoster,
   importClasses,
   listClasses,
@@ -105,7 +110,11 @@ async function studentProgress(
   }
   return [...map.values()];
 }
-export async function handleApi(request: Request, env: Env): Promise<Response> {
+export async function handleApi(
+  request: Request,
+  env: Env,
+  context?: { waitUntil(task: Promise<unknown>): void },
+): Promise<Response> {
   try {
     const url = new URL(request.url);
     const route = `${request.method} ${url.pathname.replace(/\/$/, "")}`;
@@ -140,7 +149,7 @@ export async function handleApi(request: Request, env: Env): Promise<Response> {
                 endpoint: z
                   .string()
                   .regex(
-                    /^(?:\/(?:answer|ladder\/answer|memory\/review)\?incremental=1|\/ladder\/board-attempt|\/practice-support\/[a-f\d-]{36}|\/review\/answer|\/columns\/[\w-]{1,64}\/lessons\/[\w-]{1,64}\/(?:answers|complete|robot-run))$/,
+                    /^(?:\/(?:answer|similar-practice\/answer|ladder\/answer|memory\/review)\?incremental=1|\/ladder\/board-attempt|\/practice-support\/[a-f\d-]{36}|\/review\/answer|\/columns\/[\w-]{1,64}\/lessons\/[\w-]{1,64}\/(?:answers|complete|robot-run))$/,
                   ),
                 body: z.record(z.string(), z.unknown()),
               }),
@@ -172,6 +181,7 @@ export async function handleApi(request: Request, env: Env): Promise<Response> {
             body: JSON.stringify(body),
           }),
           env,
+          context,
         );
         const data = await result.json();
         receipts.push({
@@ -335,6 +345,30 @@ export async function handleApi(request: Request, env: Env): Promise<Response> {
       );
     }
     if (
+      url.pathname === "/api/similar-practice" ||
+      url.pathname.startsWith("/api/similar-practice/")
+    ) {
+      const s = await session(request, env, "student");
+      const week = await activeWeek(env);
+      await requireMemory(
+        env,
+        s.student_id!,
+        week,
+        await previewAccess(env, s.student_id!),
+      );
+      const path = await learningPath(env, s.student_id!, week);
+      if (!path.preview_access && path.week_done < path.week_total)
+        throw new ApiError(403, "完成本周练习后再进入错点加练");
+      return await handleSimilarPractice(
+        request,
+        env,
+        week,
+        s.student_id!,
+        route,
+        context,
+      );
+    }
+    if (
       url.pathname === "/api/columns" ||
       url.pathname.startsWith("/api/columns/") ||
       url.pathname === "/api/teacher/columns" ||
@@ -487,6 +521,7 @@ export async function handleApi(request: Request, env: Env): Promise<Response> {
           url.searchParams.get("incremental") === "1",
           body.support_id,
           body.client_request_id,
+          context,
         );
       const responseFor = (
         row: Pick<AttemptRow, "correct" | "attempt_no" | "retry_after">,
@@ -554,10 +589,10 @@ export async function handleApi(request: Request, env: Env): Promise<Response> {
       const rapid = !correct && body.duration_ms < 2500;
       const retryAfter =
         !correct && attemptNo === 1 && rapid ? Date.now() + 3000 : 0;
-      const result = await env.DB.prepare(
-        "INSERT OR IGNORE INTO attempts(student_id,week_id,question_id,attempt_no,answer,correct,duration_ms,rapid,created_at,retry_after,client_request_id) VALUES(?,?,?,?,?,?,?,?,?,?,?)",
-      )
-        .bind(
+      const statements = [
+        env.DB.prepare(
+          "INSERT OR IGNORE INTO attempts(student_id,week_id,question_id,attempt_no,answer,correct,duration_ms,rapid,created_at,retry_after,client_request_id) VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+        ).bind(
           s.student_id,
           week.week_id,
           q.id,
@@ -569,13 +604,17 @@ export async function handleApi(request: Request, env: Env): Promise<Response> {
           Date.now(),
           retryAfter,
           body.client_request_id ?? null,
-        )
-        .run();
+        ),
+      ];
+      if (!correct && attemptNo === 1)
+        statements.push(similarQuestionJobStatement(env, week, q));
+      const [result] = await env.DB.batch(statements);
       if (!result.meta.changes) {
         const saved = await replay();
         if (saved) return saved;
         throw new ApiError(409, "作答已保存，请刷新后继续");
       }
+      if (!correct && attemptNo === 1) wakeSimilarQuestionWorker(env, context);
       return responseFor({
         correct: Number(correct),
         attempt_no: attemptNo,

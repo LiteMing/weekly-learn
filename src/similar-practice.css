@@ -1,0 +1,55 @@
+.similar-practice-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 auto 18px;
+  max-width: 720px;
+}
+
+.similar-practice-heading h1 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 21px;
+}
+
+.similar-practice-heading p {
+  margin: 3px 0 0;
+}
+
+.similar-practice-question {
+  max-width: 720px;
+  margin-inline: auto;
+}
+
+.similar-practice-empty {
+  max-width: 520px;
+  margin: 24px auto;
+  text-align: center;
+}
+
+.similar-practice-empty h2 {
+  margin: 12px 0 6px;
+  font-size: 19px;
+}
+
+.similar-practice-empty p {
+  margin: 0 0 18px;
+}
+
+.similar-practice-entry {
+  margin-top: 16px;
+}
+
+.similar-practice-entry .button {
+  width: 100%;
+  max-width: 420px;
+}
+
+.similar-practice-return {
+  display: block;
+  width: fit-content;
+  margin: 18px auto 0;
+  color: var(--muted, #596579);
+}

@@ -25,7 +25,7 @@ export function safeLearningPath(value: unknown): value is string {
   return (
     typeof value === "string" &&
     value.length <= 600 &&
-    /^\/(?:$|(?:learn\/[12]|ladder|memory|calendar|review|progress|writing|columns(?:\/[\w/-]+)?)(?:\?[^#]*)?$)/.test(
+    /^\/(?:$|(?:learn\/[12]|ladder|memory|calendar|review|progress|writing|practice\/similar|columns(?:\/[\w/-]+)?)(?:\?[^#]*)?$)/.test(
       value,
     )
   );
