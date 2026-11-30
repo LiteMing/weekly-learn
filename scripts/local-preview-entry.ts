@@ -49,21 +49,21 @@ db.transaction(() => {
       .run(JSON.stringify({ ...JSON.parse(legacy.content), hidden: true }));
 });
 const salt = "d83dcba6db9264bc8470b6ad47f09b85";
-const accounts = ["900000", "900001", "900002"].map((id) => ({
+const accounts = ["111111", "900001", "900002"].map((id) => ({
   id,
   alias:
-    id === "900000"
+    id === "111111"
       ? "演示体验"
       : id === "900001"
         ? "本地体验一"
         : "本地体验二",
   salt,
-  pin_hash: pbkdf2Sync("900000", salt, 100000, 32, "sha256").toString("hex"),
+  pin_hash: pbkdf2Sync("111111", salt, 100000, 32, "sha256").toString("hex"),
 }));
 // importAccounts deliberately accepts real accounts only. An existing demo is
 // checked separately so restarting this isolated preview retains its progress.
 const demo = db.native
-  .prepare("SELECT salt,pin_hash FROM students WHERE id='900000'")
+  .prepare("SELECT salt,pin_hash FROM students WHERE id='111111'")
   .get();
 if (
   demo &&
@@ -74,15 +74,15 @@ if (
   );
 importAccounts(
   db,
-  accounts.filter((account) => account.id !== "900000" || !demo),
+  accounts.filter((account) => account.id !== "111111" || !demo),
 );
-db.native.exec("UPDATE students SET is_demo=1 WHERE id='900000'");
+db.native.exec("UPDATE students SET is_demo=1 WHERE id='111111'");
 if (process.env.PREVIEW_SHOP_CREDIT === "1") {
   const creditAmount = Number(process.env.PREVIEW_SHOP_COINS || 180);
   db.native
     .prepare(
       `INSERT OR IGNORE INTO student_wallet_entries(student_id,kind,source_key,amount,created_at)
-    VALUES ('900000','preview_credit','cosmetics-preview',?,?)`,
+    VALUES ('111111','preview_credit','cosmetics-preview',?,?)`,
     )
     .run(creditAmount, Date.now());
   db.native
@@ -101,7 +101,7 @@ if (process.env.PREVIEW_SHOP_CREDIT === "1") {
   db.native
     .prepare(
       `INSERT OR IGNORE INTO ladder_rewards(season_id,student_id,rank,rating,points,created_at)
-       VALUES ('2026-11-16','900000',2,620,60,?)`,
+       VALUES ('2026-11-16','111111',2,620,60,?)`,
     )
     .run(now);
 }

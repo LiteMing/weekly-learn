@@ -16,11 +16,11 @@ test("production adapter supports credential-free demo entry and read-only infor
   await expect(page).toHaveURL(/\/memory$/);
   expect(await (await page.request.get("/api/auth/me")).json()).toMatchObject({
     role: "student",
-    id: "900000",
+    id: "111111",
     is_demo: true,
   });
-  for (const id of ["900000", "999991"]) {
-    if (id !== "900000") {
+  for (const id of ["111111", "999991"]) {
+    if (id !== "111111") {
       await page.getByRole("button", { name: "退出登录" }).click();
       await page.getByLabel("学号", { exact: true }).fill(id);
       await page.getByLabel("学习口令", { exact: true }).fill("829371");
@@ -102,7 +102,7 @@ test("production adapter supports credential-free demo entry and read-only infor
     await page.reload();
     await page
       .getByRole("link", {
-        name: id === "900000" ? "返回演示" : "返回学习",
+        name: id === "111111" ? "返回演示" : "返回学习",
         exact: true,
       })
       .click();
@@ -124,9 +124,9 @@ test("local roster names are searchable and exported only in name mode", async (
 }) => {
   test.skip(Boolean(process.env.VPS_BASE_URL), "uses a local report fixture");
   const records = [
-    { id: "930101", class_id: "class-a", name: "示例周同学" },
-    { id: "930201", class_id: "class-b", name: "示例陈同学" },
-    { id: "930202", class_id: "class-a", name: "班级不符" },
+    { id: "990701", class_id: "sample-a", name: "示例周同学" },
+    { id: "990801", class_id: "sample-b", name: "示例陈同学" },
+    { id: "990802", class_id: "sample-a", name: "班级不符" },
   ];
   const reportRequests: string[] = [];
   page.on("request", (request) =>
@@ -141,14 +141,14 @@ test("local roster names are searchable and exported only in name mode", async (
       json: {
         ...data,
         classes: [
-          { id: "class-a", name: "班级 A" },
-          { id: "class-b", name: "班级 B" },
+          { id: "sample-a", name: "示例班 A" },
+          { id: "sample-b", name: "示例班 B" },
         ],
         students: records.map(({ id }, index) => ({
           ...base,
           id,
-          classId: index ? "class-b" : "class-a",
-          className: index ? "班级 B" : "班级 A",
+          classId: index ? "sample-b" : "sample-a",
+          className: index ? "示例班 B" : "示例班 A",
           alias: `代号${index + 1}`,
           name: null,
         })),
@@ -184,17 +184,17 @@ test("local roster names are searchable and exported only in name mode", async (
   await search.fill("shilizhoutongxue");
   await expect(page.locator(".dashboard-student")).toHaveText("示例周同学");
   await search.fill("");
-  await classPicker.selectOption("class-a");
+  await classPicker.selectOption("sample-a");
   const seven = await readExport();
   expect(seven).toContain('"学号","姓名","代号","班级"');
-  expect(seven).toContain('"930101","示例周同学","代号1","班级 A"');
-  expect(seven).not.toContain("930201");
+  expect(seven).toContain('"990701","示例周同学","代号1","示例班 A"');
+  expect(seven).not.toContain("990801");
 
-  await classPicker.selectOption("class-b");
+  await classPicker.selectOption("sample-b");
   const eight = await readExport();
-  expect(eight).toContain('"930201","示例陈同学","代号2","班级 B"');
-  expect(eight).toContain('"930202","","代号3","班级 B"');
-  expect(eight).not.toContain("930101");
+  expect(eight).toContain('"990801","示例陈同学","代号2","示例班 B"');
+  expect(eight).toContain('"990802","","代号3","示例班 B"');
+  expect(eight).not.toContain("990701");
   expect(eight).not.toContain("班级不符");
 
   await search.fill("示例陈");

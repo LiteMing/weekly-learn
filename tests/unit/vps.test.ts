@@ -115,11 +115,11 @@ describe("VPS SQLite deployment runtime", () => {
         "x-forwarded-proto": "https",
       },
     } as unknown as IncomingMessage;
-    const direct = toWebRequest(incoming, "http://203.0.113.10", false);
-    expect(new URL(direct.url).origin).toBe("http://203.0.113.10");
+    const direct = toWebRequest(incoming, "http://192.0.2.10", false);
+    expect(new URL(direct.url).origin).toBe("http://192.0.2.10");
     expect(direct.headers.get("cf-connecting-ip")).toBe("127.0.0.1");
     expect(direct.headers.get("x-forwarded-proto")).toBeNull();
-    const proxied = toWebRequest(incoming, "http://203.0.113.10", true);
+    const proxied = toWebRequest(incoming, "http://192.0.2.10", true);
     expect(proxied.headers.get("cf-connecting-ip")).toBe("192.0.2.7");
   });
 

@@ -71,10 +71,10 @@ describe("first-answer response time summaries", () => {
     const q1 = week.stage1_base[0],
       q2 = week.stage1_base[1];
     const roster = [
-      { id: "930101", alias: "测试甲", is_demo: 0, class_id: "class-a" },
-      { id: "930102", alias: "测试乙", is_demo: 0, class_id: "class-a" },
-      { id: "930201", alias: "测试丙", is_demo: 0, class_id: "class-b" },
-      { id: "900000", alias: "演示", is_demo: 1 },
+      { id: "990701", alias: "测试甲", is_demo: 0, class_id: "sample-a" },
+      { id: "990702", alias: "测试乙", is_demo: 0, class_id: "sample-a" },
+      { id: "990801", alias: "测试丙", is_demo: 0, class_id: "sample-b" },
+      { id: "111111", alias: "演示", is_demo: 1 },
     ];
     const row = (
       student_id: string,
@@ -93,12 +93,12 @@ describe("first-answer response time summaries", () => {
       retry_after: 0,
     });
     const answers = [
-      row("930101", q1.id, 1000, 0),
-      row("930101", q1.id, 50000, 1, 2),
-      row("930101", q2.id, 9000, 1),
-      row("930201", q1.id, 3000, 1),
-      row("900000", q1.id, 200000, 1),
-      row("930101", "removed-question", 130000, 1),
+      row("990701", q1.id, 1000, 0),
+      row("990701", q1.id, 50000, 1, 2),
+      row("990701", q2.id, 9000, 1),
+      row("990801", q1.id, 3000, 1),
+      row("111111", q1.id, 200000, 1),
+      row("990701", "removed-question", 130000, 1),
       row("unknown", q1.id, 250000, 1),
     ];
     const report = makeReport(week, roster, answers, "real");
@@ -153,7 +153,7 @@ describe("first-answer response time summaries", () => {
     });
     const seven = makeReport(
       week,
-      roster.filter((s) => s.class_id === "class-a"),
+      roster.filter((s) => s.class_id === "sample-a"),
       answers,
       "real",
     );

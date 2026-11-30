@@ -45,7 +45,7 @@ async function fixture() {
     })),
   );
   db.native.exec(
-    "INSERT INTO classes(id,name) VALUES('class-a','班级 A'),('class-b','班级 B'); UPDATE students SET class_id='class-a' WHERE id='993701'; UPDATE students SET class_id='class-b' WHERE id='993801'; UPDATE students SET is_demo=1 WHERE id='993999'",
+    "INSERT INTO classes(id,name) VALUES('sample-a','示例班 A'),('sample-b','示例班 B'); UPDATE students SET class_id='sample-a' WHERE id='993701'; UPDATE students SET class_id='sample-b' WHERE id='993801'; UPDATE students SET is_demo=1 WHERE id='993999'",
   );
   const env = { DB: db.asD1(), APP_ENV: "local" };
   const origin = "http://127.0.0.1:18089";
@@ -416,22 +416,22 @@ describe("column API and independent persistent progress", () => {
       step_id: "write-mat",
     };
     expect(
-      (await call("/teacher/columns/check?class_id=class-a", check)).status,
+      (await call("/teacher/columns/check?class_id=sample-a", check)).status,
     ).toBe(403);
     expect(
-      (await call("/teacher/columns/check?class_id=class-b", check, teacher))
+      (await call("/teacher/columns/check?class_id=sample-b", check, teacher))
         .status,
     ).toBe(404);
     expect(
       (await call("/teacher/columns/check?cohort=demo", check, teacher)).status,
     ).toBe(404);
     expect(
-      (await call("/teacher/columns/check?class_id=class-a", check, teacher))
+      (await call("/teacher/columns/check?class_id=sample-a", check, teacher))
         .status,
     ).toBe(200);
     expect((await get()).progress[0].checked_at).toBeGreaterThan(0);
     const report = (await (
-      await call("/teacher/columns?class_id=class-a", undefined, teacher)
+      await call("/teacher/columns?class_id=sample-a", undefined, teacher)
     ).json()) as ColumnTeacherReport;
     expect(report.students.map((s: { id: string }) => s.id)).toEqual([
       "993701",
@@ -439,7 +439,7 @@ describe("column API and independent persistent progress", () => {
     expect(report.students[0].completed_lessons).toBe(0);
     expect(report.students[0].paper[0].checked_at).toBeGreaterThan(0);
     const other = (await (
-      await call("/teacher/columns?class_id=class-b", undefined, teacher)
+      await call("/teacher/columns?class_id=sample-b", undefined, teacher)
     ).json()) as ColumnTeacherReport;
     expect(other.students[0].paper).toHaveLength(0);
     expect(

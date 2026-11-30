@@ -19,7 +19,7 @@ test("a complete unit repeats continuously, unlocks exercises at N unique weekly
     expect(
       (
         await teacher.post("/api/auth/login", {
-          data: { role: "teacher", password: "replace-with-a-private-local-password" },
+          data: { role: "teacher", password: "Teacher-demo-2026!" },
         })
       ).status(),
     ).toBe(200);
@@ -229,7 +229,7 @@ test("assigned vocabulary takes priority and every required card must pass witho
     expect(
       (
         await teacher.post("/api/auth/login", {
-          data: { role: "teacher", password: "replace-with-a-private-local-password" },
+          data: { role: "teacher", password: "Teacher-demo-2026!" },
         })
       ).status(),
     ).toBe(200);

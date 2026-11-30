@@ -55,7 +55,7 @@ describe("wrong answer reflection and durable remediation", () => {
   it("keeps the memory gate, with demo preview still allowed", async () => {
     const f = await fixture(false);
     expect((await f.answer(0)).status).toBe(403);
-    expect((await f.answer(0, true, "900000")).status).toBe(200);
+    expect((await f.answer(0, true, "111111")).status).toBe(200);
   });
   it("blocks immediate re-answer and other questions, without exposing the answer on reload", async () => {
     const f = await fixture();
@@ -264,7 +264,7 @@ describe("wrong answer reflection and durable remediation", () => {
       (await f.act(task.id, { action: "reason", reason: "whatever" })).status,
     ).toBe(400);
     await f.answer(0, false, "900002");
-    await f.answer(0, false, "900000");
+    await f.answer(0, false, "111111");
     for (const [query, n] of [
       ["cohort=real&class_id=c1", 1],
       ["cohort=real&class_id=c2", 1],

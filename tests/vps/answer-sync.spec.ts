@@ -64,7 +64,7 @@ test("batch receipts stay tied to the account and do not duplicate results", asy
     endpoint: "/memory/review?incremental=1",
     body: { week_id: deck.week_id, card_id: card.id, meaning: card.zh },
   };
-  const send = async (operations: unknown[], account = "900000") =>
+  const send = async (operations: unknown[], account = "111111") =>
     request.post("/api/answer-sync", { data: { account, operations } });
   expect((await send([first], "999991")).status()).toBe(403);
   expect(

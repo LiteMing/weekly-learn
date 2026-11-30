@@ -71,7 +71,7 @@ test("rank shortcut updates during tap-to-answer and correct answers advance aut
     baseURL: "http://127.0.0.1:5175",
   });
   await teacher.post("/api/auth/login", {
-    data: { role: "teacher", password: "replace-with-a-private-local-password" },
+    data: { role: "teacher", password: "Teacher-demo-2026!" },
   });
   expect(
     (
@@ -282,7 +282,7 @@ test("weekly rewards settle exactly once with ties and separate cohorts, and ban
   expect(third.points).toBe(60);
   expect(third.rewards[0].rank).toBe(3);
   await request.post("/api/auth/login", {
-    data: { role: "student", id: "01", pin: "2468" },
+    data: { role: "student", id: "01", pin: "8392" },
   });
   const demo = (await (
     await request.get("/api/ladder")
@@ -290,7 +290,7 @@ test("weekly rewards settle exactly once with ties and separate cohorts, and ban
   expect(demo.points).toBe(100);
   expect(demo.rewards[0].rank).toBe(1);
   await request.post("/api/auth/login", {
-    data: { role: "teacher", password: "replace-with-a-private-local-password" },
+    data: { role: "teacher", password: "Teacher-demo-2026!" },
   });
   const bad = await request.post("/api/teacher/ladder/bank", {
     data: { content: { ...bank, questions: [] }, confirmed: true },
@@ -298,7 +298,7 @@ test("weekly rewards settle exactly once with ties and separate cohorts, and ban
   expect(bad.status()).toBe(400);
   const next = { ...bank, bank_id: "e2e-next-ladder-bank" };
   await page.request.post("/api/auth/login", {
-    data: { role: "teacher", password: "replace-with-a-private-local-password" },
+    data: { role: "teacher", password: "Teacher-demo-2026!" },
   });
   await page.goto("/teacher/ladder");
   await expect(

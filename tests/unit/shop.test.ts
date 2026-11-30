@@ -154,7 +154,7 @@ describe("Star coin shop (gacha + direct storefront + weekly cap + ladder titles
         ),
       ).rejects.toMatchObject({ status: 403 });
 
-      const reqId = "90000011-1111-4111-8111-900000900000";
+      const reqId = "11111111-1111-4111-8111-111111111111";
       const first = (await (
         await handleShop(
           post("/api/shop/draw", { request_id: reqId }),
@@ -185,7 +185,7 @@ describe("Star coin shop (gacha + direct storefront + weekly cap + ladder titles
       let sawCoins = replay.reward_kind === "coins";
       let sawCosmetic = replay.reward_kind === "cosmetic";
       for (let i = 2; i <= 20; i++) {
-        const id = `90000011-1111-4111-8111-${String(i).padStart(12, "0")}`;
+        const id = `11111111-1111-4111-8111-${String(i).padStart(12, "0")}`;
         const draw = (await (
           await handleShop(
             post("/api/shop/draw", { request_id: id }),

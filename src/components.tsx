@@ -58,7 +58,7 @@ export function Header({
       <div className="header-inner">
         <Brand teacher={teacher} />
         <div
-          className={`header-user ${user?.id === "900000" ? "has-whiteboard-entry" : ""}`}
+          className={`header-user ${user?.id === "111111" ? "has-whiteboard-entry" : ""}`}
         >
           {user ? (
             <>
@@ -89,7 +89,7 @@ export function Header({
                 )}
               </span>
               {user.role === "student" &&
-                user.id === "900000" &&
+                user.id === "111111" &&
                 user.is_demo && (
                   <Link
                     className="header-context-link whiteboard-entry"
@@ -104,7 +104,7 @@ export function Header({
                   to={teacher ? learningBackTo : "/teacher"}
                 >
                   {teacher
-                    ? user.id === "900000"
+                    ? user.id === "111111"
                       ? "返回演示"
                       : "返回学习"
                     : "信息后台"}

@@ -597,7 +597,7 @@ describe("persistent park commands", () => {
     const f = await fixture(false);
     await execute(f);
     await execute(f, { ...build, facility: "coaster" }, "900002");
-    await execute(f, { ...build, facility: "coaster" }, "900000");
+    await execute(f, { ...build, facility: "coaster" }, "111111");
     expect(
       (await parkRanking(f.env, "900001", config)).entries.map((r) => r.id),
     ).toEqual(["900001"]);
@@ -614,8 +614,8 @@ describe("persistent park commands", () => {
       ],
     });
     expect(
-      (await parkRanking(f.env, "900000", config)).entries.map((r) => r.id),
-    ).toEqual(["900000"]);
+      (await parkRanking(f.env, "111111", config)).entries.map((r) => r.id),
+    ).toEqual(["111111"]);
     await execute(
       f,
       { ...build, facility: "coaster", action: "remove" },
@@ -685,7 +685,7 @@ describe("persistent park commands", () => {
         config,
       );
     }
-    await execute(f, build, "900000");
+    await execute(f, build, "111111");
     const e = {
       ...f.env,
       WHITEBOARD: {
@@ -699,8 +699,8 @@ describe("persistent park commands", () => {
       (await parkRanking(e, "panel1", config)).entries.map((r) => r.id),
     ).toEqual(["panel1", "panel2"]);
     expect(
-      (await parkRanking(f.env, "900000", config)).entries.map((r) => r.id),
-    ).toEqual(["900000"]);
+      (await parkRanking(f.env, "111111", config)).entries.map((r) => r.id),
+    ).toEqual(["111111"]);
     f.db.native.prepare("DELETE FROM students WHERE id=?").run("panel1");
     expect(
       f.db.native

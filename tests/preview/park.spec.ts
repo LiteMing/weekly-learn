@@ -66,7 +66,7 @@ test("design, language-only build/move, wrong-answer support, live ranking, pers
   expect(
     (
       await page.request.post("/api/auth/login", {
-        data: { role: "student", id: "900002", pin: "900000" },
+        data: { role: "student", id: "900002", pin: "111111" },
       })
     ).status(),
   ).toBe(200);
@@ -234,7 +234,7 @@ test("facility influence preview changes neighbours and matches actual score aft
   page,
 }) => {
   await page.request.post("/api/auth/login", {
-    data: { role: "student", id: "900001", pin: "900000" },
+    data: { role: "student", id: "900001", pin: "111111" },
   });
   await page.goto(path);
   await expect(page.locator(".park-map")).toBeVisible();

@@ -26,14 +26,14 @@ async function fixture() {
   seedProduction(db, resolve("content"));
   importAccounts(
     db,
-    ["900000", "991950"].map((id) => ({
+    ["111111", "991950"].map((id) => ({
       id,
       alias: "白板测试",
       salt: "a".repeat(32),
       pin_hash: "b".repeat(64),
     })),
   );
-  db.native.exec("UPDATE students SET is_demo=1 WHERE id='900000'");
+  db.native.exec("UPDATE students SET is_demo=1 WHERE id='111111'");
   const env = { DB: db.asD1(), APP_ENV: "local" };
   const origin = "http://127.0.0.1:5175";
   async function cookie(id: string) {
@@ -46,7 +46,7 @@ async function fixture() {
       )
     ).split(";")[0];
   }
-  const demo = await cookie("900000"),
+  const demo = await cookie("111111"),
     real = await cookie("991950"),
     teacher = await cookie("teacher");
   const room = crypto.randomUUID();
@@ -85,7 +85,7 @@ describe("independent classroom whiteboards", () => {
     for (let i = 0; i < 3; i++)
       expect((await open(crypto.randomUUID())).status).toBe(200);
     expect((await open(crypto.randomUUID())).status).toBe(429);
-    for (const session of [demo, await cookie("900000")]) {
+    for (const session of [demo, await cookie("111111")]) {
       const results = await Promise.all(
         Array.from({ length: 5 }, () =>
           call(
@@ -132,7 +132,7 @@ describe("independent classroom whiteboards", () => {
     expect((await call("/week", undefined, 4)).status).toBe(403);
     expect((await call("/week", undefined, 0)).status).toBe(403);
     expect((await call("/week", undefined, 1, real)).status).toBe(403);
-    const otherDemo = await cookie("900000");
+    const otherDemo = await cookie("111111");
     expect((await call("/week", undefined, 1, otherDemo)).status).toBe(410);
     expect((await open(room, otherDemo)).status).toBe(409);
     for (const path of [
@@ -144,7 +144,7 @@ describe("independent classroom whiteboards", () => {
     ])
       expect((await call(path, {}, 1)).status, path).toBe(403);
     expect((await call("/teacher/report", undefined, 1)).status).toBe(403);
-    db.native.exec("UPDATE students SET is_demo=0 WHERE id='900000'");
+    db.native.exec("UPDATE students SET is_demo=0 WHERE id='111111'");
     expect((await call("/week", undefined, 1)).status).toBe(403);
   });
 
@@ -201,7 +201,7 @@ describe("independent classroom whiteboards", () => {
     expect(await (await call("/week")).json()).toEqual(original);
     expect(
       db.native
-        .prepare("SELECT COUNT(*) n FROM attempts WHERE student_id='900000'")
+        .prepare("SELECT COUNT(*) n FROM attempts WHERE student_id='111111'")
         .get()?.n,
     ).toBe(0);
   });

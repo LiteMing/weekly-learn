@@ -19,7 +19,7 @@ async function login(request: APIRequestContext, id: string) {
   expect(
     (
       await request.post("/api/auth/login", {
-        data: { role: "student", id, pin: "900000" },
+        data: { role: "student", id, pin: "111111" },
       })
     ).status(),
   ).toBe(200);

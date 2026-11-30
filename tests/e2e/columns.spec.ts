@@ -22,7 +22,7 @@ async function createStudent(teacher: APIRequestContext, id: string) {
   expect(
     (
       await teacher.post("/api/auth/login", {
-        data: { role: "teacher", password: "replace-with-a-private-local-password" },
+        data: { role: "teacher", password: "Teacher-demo-2026!" },
       })
     ).status(),
   ).toBe(200);
@@ -380,7 +380,7 @@ test("six literacy lessons work on mobile, resume, play audio, print and keep we
     await page.goto("/teacher/columns");
     await page
       .getByLabel("教师密码", { exact: true })
-      .fill("replace-with-a-private-local-password");
+      .fill("Teacher-demo-2026!");
     await page
       .getByRole("button", { name: "进入教师工作台", exact: true })
       .click();

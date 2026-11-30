@@ -88,7 +88,7 @@
   gap: 5px;
   min-height: 44px;
   padding: 0 6px;
-  color: #5class-a9;
+  color: #526079;
   font-size: 13px;
 }
 .app-nav {
@@ -299,7 +299,7 @@
 .calendar-knowledge > span {
   padding: 4px 8px;
   background: #f1f5f9;
-  color: #5class-a9;
+  color: #526079;
   border-radius: 6px;
   font-size: 12px;
   line-height: 1.6;
@@ -350,7 +350,7 @@
   min-height: 44px;
   align-content: center;
   cursor: pointer;
-  color: #5class-a9;
+  color: #526079;
   font-size: 12px;
 }
 .calendar-targets ul {
@@ -551,7 +551,7 @@
   gap: 7px;
   padding: 9px 14px;
   font-size: 12px;
-  color: #5class-a9;
+  color: #526079;
   list-style: none;
 }
 .week-knowledge > summary::-webkit-details-marker {
@@ -593,7 +593,7 @@
 .app-root .exercise-topline {
   margin: 12px 2px 8px;
   align-items: center;
-  color: #5class-a9;
+  color: #526079;
   font-size: 12px;
 }
 .exercise-topline > span:first-child {
@@ -818,7 +818,7 @@
   min-width: 140px;
 }
 .app-root .history-row p {
-  color: #5class-a9;
+  color: #526079;
   font-size: 13px;
 }
 

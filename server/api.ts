@@ -228,9 +228,9 @@ export async function handleApi(
       return await handleLadder(request, env);
 
     if (route === "POST /api/auth/demo") {
-      await limitLogin(request, env, "student:900000");
+      await limitLogin(request, env, "student:111111");
       const demo = await env.DB.prepare(
-        "SELECT id FROM students WHERE id='900000' AND is_demo=1",
+        "SELECT id FROM students WHERE id='111111' AND is_demo=1",
       ).first<{ id: string }>();
       if (!demo) throw new ApiError(503, "演示暂未开放，请稍后再试");
       return json({ ok: true }, 200, {

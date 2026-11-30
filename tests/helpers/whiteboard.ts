@@ -172,7 +172,7 @@ export async function whiteboardFlow(page: Page) {
   await expect(page).not.toHaveURL(/\/whiteboard$/);
   expect(await (await page.request.get("/api/auth/me")).json()).toMatchObject({
     role: "student",
-    id: "900000",
+    id: "111111",
   });
   expect(errors).toEqual([]);
 }

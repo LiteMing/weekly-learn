@@ -69,11 +69,11 @@ const sql = [
 // A local preview account, matching the explicitly requested demonstration login.
 {
   const salt = randomBytes(16).toString("hex");
-  const hash = pbkdf2Sync("900000", salt, 100_000, 32, "sha256").toString(
+  const hash = pbkdf2Sync("111111", salt, 100_000, 32, "sha256").toString(
     "hex",
   );
   sql.push(
-    `INSERT OR IGNORE INTO students(id,alias,pin_hash,salt,is_demo) VALUES('900000','演示体验',${quote(hash)},${quote(salt)},1);`,
+    `INSERT OR IGNORE INTO students(id,alias,pin_hash,salt,is_demo) VALUES('111111','演示体验',${quote(hash)},${quote(salt)},1);`,
   );
 }
 const demoSeedKey = `demo_seeded:${week.week_id}`;
@@ -97,7 +97,7 @@ const aliases = [
 const questions = [...week.stage1_base, ...week.stage2_grammar];
 for (let i = 1; i <= 15; i++) {
   const id = String(i).padStart(2, "0");
-  const pin = i === 1 ? "2468" : String(4100 + i * 37);
+  const pin = i === 1 ? "8392" : String(4100 + i * 37);
   const salt = randomBytes(16).toString("hex");
   const hash = pbkdf2Sync(pin, salt, 100_000, 32, "sha256").toString("hex");
   sql.push(
@@ -138,5 +138,5 @@ mkdirSync(".wrangler", { recursive: true });
 writeFileSync(".wrangler/seed.sql", sql.join("\n"));
 run(["d1", "execute", "weekly-learn", "--local", "--file=.wrangler/seed.sql"]);
 console.log(
-  "\n本地演示就绪。使用初始化的合成账号登录；教师使用 .dev.vars 中配置的 TEACHER_PASSWORD。",
+  "\n本地演示就绪。学生：01 / 8392；教师：使用 .dev.vars 中的 TEACHER_PASSWORD。",
 );

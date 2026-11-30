@@ -23,7 +23,7 @@ test("review shows real question, score, word and unseen-column totals before th
     expect(
       (
         await teacher.post("/api/auth/login", {
-          data: { role: "teacher", password: "replace-with-a-private-local-password" },
+          data: { role: "teacher", password: "Teacher-demo-2026!" },
         })
       ).status(),
     ).toBe(200);

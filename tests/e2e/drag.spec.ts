@@ -107,7 +107,7 @@ test("cloze gaps are filled purely by dragging candidates onto the active gap", 
     expect(
       (
         await teacher.post("/api/auth/login", {
-          data: { role: "teacher", password: "replace-with-a-private-local-password" },
+          data: { role: "teacher", password: "Teacher-demo-2026!" },
         })
       ).status(),
     ).toBe(200);

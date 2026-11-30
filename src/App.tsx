@@ -167,7 +167,7 @@ export default function App() {
                 path="/whiteboard"
                 element={
                   user.role === "student" &&
-                  user.id === "900000" &&
+                  user.id === "111111" &&
                   user.is_demo &&
                   !embedded ? (
                     loadColumnPage(<Whiteboard />)

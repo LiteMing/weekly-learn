@@ -25,23 +25,23 @@ const assignment: ClassImport = {
   schema_version: 1,
   classes: [
     {
-      id: "class-a",
-      name: "班级 A",
+      id: "sample-a",
+      name: "示例班 A",
       external_source: "rollcall",
       external_id: "cls_seven",
     },
-    { id: "class-b", name: "班级 B" },
+    { id: "sample-b", name: "示例班 B" },
   ],
   students: [
     {
-      id: "930101",
-      class_id: "class-a",
+      id: "990701",
+      class_id: "sample-a",
       external_source: "rollcall",
       external_id: "stu_seven",
     },
-    { id: "930102", class_id: "class-a" },
-    { id: "930201", class_id: "class-b" },
-    { id: "930202", class_id: "class-b" },
+    { id: "990702", class_id: "sample-a" },
+    { id: "990801", class_id: "sample-b" },
+    { id: "990802", class_id: "sample-b" },
   ],
 };
 async function fixture() {
@@ -51,21 +51,21 @@ async function fixture() {
   seedProduction(db, resolve("content"));
   importAccounts(
     db,
-    ["930101", "930102", "930201", "930202", "900000", "222222"].map((id) => ({
+    ["990701", "990702", "990801", "990802", "111111", "222222"].map((id) => ({
       id,
       alias: `测试${id}`,
       salt: "a".repeat(32),
       pin_hash: "b".repeat(64),
     })),
   );
-  db.native.exec("UPDATE students SET is_demo=1 WHERE id='900000'");
+  db.native.exec("UPDATE students SET is_demo=1 WHERE id='111111'");
   const env = { DB: db.asD1(), APP_ENV: "production" };
   const origin = "http://127.0.0.1:18089";
   const teacher = (
     await newSession(new Request(origin), env, "teacher", null)
   ).split(";")[0];
   const student = (
-    await newSession(new Request(origin), env, "student", "930101")
+    await newSession(new Request(origin), env, "student", "990701")
   ).split(";")[0];
   function api(path: string, body?: unknown, cookie = teacher) {
     return handleApi(
@@ -107,21 +107,21 @@ describe("explicit class membership and teacher scopes", () => {
     expect((await api("/classes", assignment)).status).toBe(200);
     db.native
       .prepare("INSERT INTO teacher_student_names VALUES(?,?)")
-      .run("930101", "示例学生");
+      .run("990701", "示例学生");
     const week = rawWeek as Week;
-    attempt("930101", week, week.stage1_base[0].id, 0);
-    attempt("930101", week, week.stage1_base[0].id, 1, 2);
-    attempt("930101", week, week.stage2_grammar[0].id, 0);
-    attempt("930201", week, week.stage1_base[0].id, 1);
-    attempt("900000", week, week.stage1_base[0].id, 0);
+    attempt("990701", week, week.stage1_base[0].id, 0);
+    attempt("990701", week, week.stage1_base[0].id, 1, 2);
+    attempt("990701", week, week.stage2_grammar[0].id, 0);
+    attempt("990801", week, week.stage1_base[0].id, 1);
+    attempt("111111", week, week.stage1_base[0].id, 0);
     const period = new URLSearchParams({
       view: "dashboard",
       summary: "1",
-      class_id: "class-a",
+      class_id: "sample-a",
       period: "week:" + week.week_id,
     });
     const report = "/report?" + period;
-    const profile = "/student/930101/profile?" + period;
+    const profile = "/student/990701/profile?" + period;
     for (const path of [report, profile]) {
       expect((await api(path, undefined, "")).status).toBe(401);
       expect((await api(path, undefined, student)).status).toBe(200);
@@ -130,7 +130,7 @@ describe("explicit class membership and teacher scopes", () => {
     expect(legacy.status).toBe(200);
     expect(await legacy.text()).not.toContain("示例学生");
     const data = (await (await api(report)).json()) as DashboardData;
-    expect(data.students.map((s) => s.id)).toEqual(["930101", "930102"]);
+    expect(data.students.map((s) => s.id)).toEqual(["990701", "990702"]);
     expect(data.students[0]).toMatchObject({
       name: "示例学生",
       homework: {
@@ -144,10 +144,10 @@ describe("explicit class membership and teacher scopes", () => {
     const publicData = (await (
       await api(report, undefined, student)
     ).json()) as DashboardData;
-    expect(publicData.students.map((s) => s.id)).toEqual(["930101", "930102"]);
+    expect(publicData.students.map((s) => s.id)).toEqual(["990701", "990702"]);
     expect(publicData.students[0]).toMatchObject({
       name: null,
-      alias: "测试930101",
+      alias: "测试990701",
       homework: data.students[0].homework,
     });
     expect(publicData.students[0].homework.lastSubmissionDay).toBe(
@@ -155,7 +155,7 @@ describe("explicit class membership and teacher scopes", () => {
     );
     expect(publicData.students[1].homework.lastSubmissionDay).toBeNull();
     const firstQuestionId = week.stage1_base[0].id;
-    expect(publicData.commonErrors?.["class-a"]).toContainEqual(
+    expect(publicData.commonErrors?.["sample-a"]).toContainEqual(
       expect.objectContaining({ id: firstQuestionId, wrong: 1, total: 1 }),
     );
     period.delete("class_id");
@@ -165,7 +165,7 @@ describe("explicit class membership and teacher scopes", () => {
     expect(overall.commonErrors?.[""]).toContainEqual(
       expect.objectContaining({ id: firstQuestionId, wrong: 1, total: 2 }),
     );
-    expect(overall.commonErrors?.["class-b"]).toBeUndefined();
+    expect(overall.commonErrors?.["sample-b"]).toBeUndefined();
     period.set("period", "all");
     const term = (await (
       await api("/report?" + period, undefined, student)
@@ -173,7 +173,7 @@ describe("explicit class membership and teacher scopes", () => {
     expect(term.commonErrors).toBeUndefined();
     const publicDetail = await (await api(profile, undefined, student)).json();
     expect(publicDetail).toMatchObject({
-      student: { id: "930101", name: null, ladder: { late: 0 } },
+      student: { id: "990701", name: null, ladder: { late: 0 } },
       wrong: null,
       hours: null,
     });
@@ -184,7 +184,7 @@ describe("explicit class membership and teacher scopes", () => {
       ["wrong", false],
     ]);
     expect(detail.studyHistory.length).toBeGreaterThan(1);
-    expect((await api("/student/900000/profile")).status).toBe(404);
+    expect((await api("/student/111111/profile")).status).toBe(404);
   });
 
   it("allows signed-in information reads and requires teacher authentication for class writes", async () => {
@@ -199,7 +199,7 @@ describe("explicit class membership and teacher scopes", () => {
 
   it("imports idempotently, preserving credentials and learning rows", async () => {
     const { db, api, attempt } = await fixture();
-    attempt("930101", rawWeek as Week, rawWeek.stage1_base[0].id, 1);
+    attempt("990701", rawWeek as Week, rawWeek.stage1_base[0].id, 1);
     const accounts = db.native
       .prepare(
         "SELECT id,alias,pin_hash,salt,is_demo FROM students ORDER BY id",
@@ -224,8 +224,8 @@ describe("explicit class membership and teacher scopes", () => {
     ).toHaveLength(1);
     expect(await (await api("/classes?cohort=real")).json()).toEqual({
       classes: [
-        { id: "class-a", name: "班级 A", students: 2 },
-        { id: "class-b", name: "班级 B", students: 2 },
+        { id: "sample-a", name: "示例班 A", students: 2 },
+        { id: "sample-b", name: "示例班 B", students: 2 },
       ],
       unassigned: 1,
     });
@@ -239,15 +239,15 @@ describe("explicit class membership and teacher scopes", () => {
     const { api, attempt } = await fixture();
     await api("/classes", assignment);
     for (const q of [...rawWeek.stage1_base, ...rawWeek.stage2_grammar])
-      attempt("930101", rawWeek as Week, q.id, 1);
-    attempt("930201", rawWeek as Week, rawWeek.stage1_base[0].id, 0);
-    attempt("930201", rawWeek as Week, rawWeek.stage1_base[0].id, 0, 2);
-    attempt("900000", rawWeek as Week, rawWeek.stage1_base[0].id, 0);
+      attempt("990701", rawWeek as Week, q.id, 1);
+    attempt("990801", rawWeek as Week, rawWeek.stage1_base[0].id, 0);
+    attempt("990801", rawWeek as Week, rawWeek.stage1_base[0].id, 0, 2);
+    attempt("111111", rawWeek as Week, rawWeek.stage1_base[0].id, 0);
     const seven = (await (
-      await api("/report?cohort=real&class_id=class-a")
+      await api("/report?cohort=real&class_id=sample-a")
     ).json()) as Report;
     expect(seven).toMatchObject({
-      class_scope: { id: "class-a", name: "班级 A" },
+      class_scope: { id: "sample-a", name: "示例班 A" },
       roster_count: 2,
       participants: 1,
       completed: 1,
@@ -257,11 +257,11 @@ describe("explicit class membership and teacher scopes", () => {
       clusters: [],
     });
     expect(seven.students.map((s) => [s.id, s.class_id])).toEqual([
-      ["930101", "class-a"],
-      ["930102", "class-a"],
+      ["990701", "sample-a"],
+      ["990702", "sample-a"],
     ]);
     const eight = (await (
-      await api("/report?cohort=real&class_id=class-b")
+      await api("/report?cohort=real&class_id=sample-b")
     ).json()) as Report;
     expect(eight).toMatchObject({
       roster_count: 2,
@@ -272,7 +272,7 @@ describe("explicit class membership and teacher scopes", () => {
     });
     expect(eight.top_errors[0]).toMatchObject({ total: 1, wrong: 1, rate: 1 });
     expect(eight.students[0].done).toBe(1);
-    expect(JSON.stringify(eight.clusters)).not.toContain("930101");
+    expect(JSON.stringify(eight.clusters)).not.toContain("990701");
     const unassigned = (await (
       await api("/report?cohort=real&class_id=unassigned")
     ).json()) as Report;
@@ -281,11 +281,11 @@ describe("explicit class membership and teacher scopes", () => {
     const demo = (await (
       await api("/report?cohort=demo&class_id=unassigned")
     ).json()) as Report;
-    expect(demo.students.map((s) => s.id)).toEqual(["900000"]);
+    expect(demo.students.map((s) => s.id)).toEqual(["111111"]);
     expect(
       (
         (await (
-          await api("/report?cohort=demo&class_id=class-a")
+          await api("/report?cohort=demo&class_id=sample-a")
         ).json()) as Report
       ).roster_count,
     ).toBe(0);
@@ -311,9 +311,9 @@ describe("explicit class membership and teacher scopes", () => {
       },
       {
         ...assignment,
-        students: [...assignment.students, { id: "123456", class_id: "class-a" }],
+        students: [...assignment.students, { id: "123456", class_id: "sample-a" }],
       },
-      { ...assignment, students: [{ id: "930101", class_id: "unknown" }] },
+      { ...assignment, students: [{ id: "990701", class_id: "unknown" }] },
       {
         ...assignment,
         classes: [
@@ -325,7 +325,7 @@ describe("explicit class membership and teacher scopes", () => {
         ...assignment,
         students: [
           assignment.students[0],
-          { ...assignment.students[0], id: "930102" },
+          { ...assignment.students[0], id: "990702" },
         ],
       },
       {
@@ -381,13 +381,13 @@ describe("explicit class membership and teacher scopes", () => {
           {
             ...assignment.students[0],
             external_id: "changed",
-            class_id: "class-b",
+            class_id: "sample-b",
           },
         ],
       },
       {
         ...assignment,
-        students: [{ ...assignment.students[0], id: "930201" }],
+        students: [{ ...assignment.students[0], id: "990801" }],
       },
     ];
     for (const body of invalid)
@@ -396,9 +396,9 @@ describe("explicit class membership and teacher scopes", () => {
       db.native.prepare("SELECT * FROM classes ORDER BY id").all(),
     ).toEqual(before);
     expect(
-      db.native.prepare("SELECT class_id FROM students WHERE id='930101'").get()
+      db.native.prepare("SELECT class_id FROM students WHERE id='990701'").get()
         ?.class_id,
-    ).toBe("class-a");
+    ).toBe("sample-a");
   });
 
   it("validates class scopes and keeps review summaries within the selected roster", async () => {
@@ -413,18 +413,18 @@ describe("explicit class membership and teacher scopes", () => {
         .prepare("SELECT content FROM weeks WHERE id != ? ORDER BY id LIMIT 1")
         .get(rawWeek.week_id)!.content as string,
     ) as Week;
-    for (const id of ["930101", "930201", "900000"])
+    for (const id of ["990701", "990801", "111111"])
       attempt(id, prior, prior.stage1_base[0].id, 0);
     const seven = (await (
-      await api("/review?cohort=real&class_id=class-a")
+      await api("/review?cohort=real&class_id=sample-a")
     ).json()) as ReviewSummary;
     const eight = (await (
-      await api("/review?cohort=real&class_id=class-b")
+      await api("/review?cohort=real&class_id=sample-b")
     ).json()) as ReviewSummary;
     expect(seven.students).toHaveLength(1);
-    expect(seven.students[0].student).toContain("930101");
+    expect(seven.students[0].student).toContain("990701");
     expect(eight.students).toHaveLength(1);
-    expect(eight.students[0].student).toContain("930201");
+    expect(eight.students[0].student).toContain("990801");
     expect(
       (
         (await (
@@ -441,7 +441,7 @@ describe("explicit class membership and teacher scopes", () => {
       id: "333331",
       alias: "测试新增",
       pin: "392715",
-      class_id: "class-a",
+      class_id: "sample-a",
     };
     expect(
       (
@@ -458,6 +458,6 @@ describe("explicit class membership and teacher scopes", () => {
     expect(
       db.native.prepare("SELECT class_id FROM students WHERE id=?").get(row.id)
         ?.class_id,
-    ).toBe("class-a");
+    ).toBe("sample-a");
   });
 });

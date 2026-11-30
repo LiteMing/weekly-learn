@@ -9,7 +9,7 @@ test("student finishes all stages, receives a hint and gets rule feedback on mob
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/");
   await page.getByLabel("学号", { exact: true }).fill("01");
-  await page.getByLabel("学习口令", { exact: true }).fill("2468");
+  await page.getByLabel("学习口令", { exact: true }).fill("8392");
   await page.getByRole("button", { name: "进入本周学习" }).click();
   await expect(page.getByRole("region", { name: "本周单元" })).toContainText(
     raw.unit_title,
@@ -199,7 +199,7 @@ test("the teacher API creates a localhost session that survives reload", async (
   expect(
     (
       await page.request.post("http://localhost:5175/api/auth/login", {
-        data: { role: "teacher", password: "replace-with-a-private-local-password" },
+        data: { role: "teacher", password: "Teacher-demo-2026!" },
       })
     ).status(),
   ).toBe(200);
@@ -225,7 +225,7 @@ test("information UI is read-only while the protected management API preserves c
   expect(
     (
       await page.request.post("/api/auth/login", {
-        data: { role: "teacher", password: "replace-with-a-private-local-password" },
+        data: { role: "teacher", password: "Teacher-demo-2026!" },
       })
     ).status(),
   ).toBe(200);
@@ -343,7 +343,7 @@ test("auth rejects cross-site mutations and invalid credentials", async ({
   expect(wrong.status()).toBe(401);
   const cross = await request.post("/api/auth/login", {
     headers: { Origin: "https://unrelated.example" },
-    data: { role: "teacher", password: "replace-with-a-private-local-password" },
+    data: { role: "teacher", password: "Teacher-demo-2026!" },
   });
   expect(cross.status()).toBe(403);
   for (let i = 0; i < 10; i++) {

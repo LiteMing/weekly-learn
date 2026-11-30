@@ -10,7 +10,7 @@ import {
 } from "../helpers/learning-path";
 
 const base = "http://127.0.0.1:5175";
-const password = "replace-with-a-private-local-password";
+const password = "Teacher-demo-2026!";
 // 登录限流按来源分桶（15 分钟内同一来源的教师登录超过 10 次即拒绝）。整套用例共用
 // 一个本地来源，这里声明独立来源，避免新增用例把别的用例挤出限额。只在本地有效：
 // 线上该请求头由 Cloudflare 覆盖，客户端无法伪造。
@@ -302,7 +302,7 @@ test("Agent term updates appear in the read-only outline and student roadmap; AI
     expect(
       (
         await student.post("/api/auth/login", {
-          data: { role: "student", id: "01", pin: "2468" },
+          data: { role: "student", id: "01", pin: "8392" },
         })
       ).status(),
     ).toBe(200);

@@ -24,8 +24,8 @@ test("teacher imports class links, switches isolated rosters and exports only th
   const response = await page.request.post("/api/teacher/roster", {
     headers: { origin: new URL(page.url()).origin },
     data: [
-      { id: "930101", alias: "班级 A测试", pin: "583972" },
-      { id: "930201", alias: "班级 B测试", pin: "583972" },
+      { id: "989701", alias: "示例班 A 测试", pin: "583972" },
+      { id: "989801", alias: "示例班 B 测试", pin: "583972" },
     ],
   });
   expect(response.status()).toBe(201);
@@ -34,7 +34,7 @@ test("teacher imports class links, switches isolated rosters and exports only th
   });
   try {
     const login = await studentContext.request.post("/api/auth/login", {
-      data: { role: "student", id: "930101", pin: "583972" },
+      data: { role: "student", id: "989701", pin: "583972" },
     });
     expect(login.status()).toBe(200);
     await finishMemory(studentContext.request);
@@ -65,12 +65,12 @@ test("teacher imports class links, switches isolated rosters and exports only th
         data: {
           schema_version: 1,
           classes: [
-            { id: "class-a", name: "班级 A" },
-            { id: "class-b", name: "班级 B" },
+            { id: "sample-a", name: "示例班 A" },
+            { id: "sample-b", name: "示例班 B" },
           ],
           students: [
-            { id: "930101", class_id: "class-a" },
-            { id: "930201", class_id: "class-b" },
+            { id: "989701", class_id: "sample-a" },
+            { id: "989801", class_id: "sample-b" },
           ],
         },
       })
@@ -81,11 +81,11 @@ test("teacher imports class links, switches isolated rosters and exports only th
   ).toHaveCount(0);
   await page.reload();
   const scope = page.getByLabel("统计班级", { exact: true });
-  await scope.selectOption("class-a");
+  await scope.selectOption("sample-a");
   const rows = page.locator(".roster-table-panel tbody tr");
   await expect(rows).toHaveCount(1);
-  await expect(rows).toContainText("班级 A测试");
-  await expect(rows).not.toContainText("班级 B测试");
+  await expect(rows).toContainText("示例班 A 测试");
+  await expect(rows).not.toContainText("示例班 B 测试");
   await expect(page.getByTestId("first-answer-average")).toHaveText("6.0 秒");
   await page.getByText("逐题耗时", { exact: true }).click();
   const questionTable = page.getByRole("table", { name: "逐题首次作答耗时" });
@@ -98,10 +98,10 @@ test("teacher imports class links, switches isolated rosters and exports only th
   );
   await expect(questionTable.locator("tbody tr").nth(2)).toContainText("—");
   await page
-    .getByRole("button", { name: "查看930101号答题用时", exact: true })
+    .getByRole("button", { name: "查看989701号答题用时", exact: true })
     .click();
   const timingDialog = page.getByRole("dialog", {
-    name: "930101号 · 班级 A测试的答题用时",
+    name: "989701号 · 示例班 A 测试的答题用时",
   });
   await expect(timingDialog).toBeVisible();
   await expect(timingDialog.getByRole("table").locator("tbody tr")).toHaveCount(
@@ -131,10 +131,10 @@ test("teacher imports class links, switches isolated rosters and exports only th
   const downloaded = page.waitForEvent("download");
   await page.getByRole("button", { name: "导出学习记录", exact: true }).click();
   const download = await downloaded;
-  expect(download.suggestedFilename()).toContain("real-class-a.csv");
+  expect(download.suggestedFilename()).toContain("real-sample-a.csv");
   const csv = readFileSync((await download.path())!, "utf8");
-  expect(csv).toContain('"班级 A","930101"');
-  expect(csv).not.toContain("930201");
+  expect(csv).toContain('"示例班 A","989701"');
+  expect(csv).not.toContain("989801");
   expect(csv).not.toContain("583972");
   expect(csv).toContain(
     '"首答平均秒","首答中位秒","首答计时题数","首答答对平均秒"',
@@ -151,27 +151,27 @@ test("teacher imports class links, switches isolated rosters and exports only th
   });
   await page.route("**/api/teacher/report?*", async (route) => {
     if (
-      new URL(route.request().url()).searchParams.get("class_id") === "class-b"
+      new URL(route.request().url()).searchParams.get("class_id") === "sample-b"
     ) {
       markRequested();
       await waiting;
     }
     await route.continue();
   });
-  await scope.selectOption("class-b");
+  await scope.selectOption("sample-b");
   await requested;
   await expect(page.getByText("正在载入班级反馈…")).toBeVisible();
   await expect(
     page.getByRole("button", { name: "导出学习记录", exact: true }),
   ).toHaveCount(0);
-  await expect(page.getByText("班级 A测试", { exact: true })).toHaveCount(0);
+  await expect(page.getByText("示例班 A 测试", { exact: true })).toHaveCount(0);
   release();
   await expect(rows).toHaveCount(1);
-  await expect(rows).toContainText("班级 B测试");
-  await expect(page.locator(".report-banner")).toContainText("班级 B");
+  await expect(rows).toContainText("示例班 B 测试");
+  await expect(page.locator(".report-banner")).toContainText("示例班 B");
   await expect(page.getByTestId("first-answer-average")).toHaveText("—");
   await expect(
-    page.getByRole("button", { name: "查看930101号答题用时", exact: true }),
+    page.getByRole("button", { name: "查看989701号答题用时", exact: true }),
   ).toHaveCount(0);
   await page.unroute("**/api/teacher/report?*");
 
@@ -186,26 +186,26 @@ test("teacher imports class links, switches isolated rosters and exports only th
   });
   await page.route("**/api/teacher/report?*", async (route) => {
     if (
-      new URL(route.request().url()).searchParams.get("class_id") === "class-a"
+      new URL(route.request().url()).searchParams.get("class_id") === "sample-a"
     ) {
       oldRequested();
       await oldWaiting;
     }
     await route.continue();
   });
-  await scope.selectOption("class-a");
+  await scope.selectOption("sample-a");
   await oldRequest;
-  await scope.selectOption("class-b");
-  await expect(rows).toContainText("班级 B测试");
+  await scope.selectOption("sample-b");
+  await expect(rows).toContainText("示例班 B 测试");
   const oldResponse = page.waitForResponse(
     (response) =>
       response.url().includes("/api/teacher/report?") &&
-      new URL(response.url()).searchParams.get("class_id") === "class-a",
+      new URL(response.url()).searchParams.get("class_id") === "sample-a",
   );
   releaseOld();
   await oldResponse;
-  await expect(rows).toContainText("班级 B测试");
-  await expect(page.locator(".report-banner")).toContainText("班级 B");
+  await expect(rows).toContainText("示例班 B 测试");
+  await expect(page.locator(".report-banner")).toContainText("示例班 B");
 
   for (const width of [390, 1280]) {
     await page.setViewportSize({ width, height: 900 });

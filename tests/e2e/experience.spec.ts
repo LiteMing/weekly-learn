@@ -13,7 +13,7 @@ test("weekly entry, compact mobile layout and a keyboard-accessible ladder board
     expect(
       (
         await teacher.post("/api/auth/login", {
-          data: { role: "teacher", password: "replace-with-a-private-local-password" },
+          data: { role: "teacher", password: "Teacher-demo-2026!" },
         })
       ).status(),
     ).toBe(200);
@@ -117,7 +117,7 @@ test("teacher can copy a briefing built from the currently selected real cohort"
 }) => {
   await context.grantPermissions(["clipboard-read", "clipboard-write"]);
   await page.goto("/teacher");
-  await page.getByLabel("教师密码", { exact: true }).fill("replace-with-a-private-local-password");
+  await page.getByLabel("教师密码", { exact: true }).fill("Teacher-demo-2026!");
   await page.getByRole("button", { name: "进入教师工作台" }).click();
   await page.getByRole("link", { name: "周练错题与讲评" }).click();
   const copy = page.getByRole("button", { name: "复制讲评提纲", exact: true });

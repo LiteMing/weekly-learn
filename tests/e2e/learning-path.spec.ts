@@ -20,7 +20,7 @@ test("the mobile learning path unlocks in order, enters the ladder by default an
         await teacher.post("/api/auth/login", {
           data: {
             role: "teacher",
-            password: "replace-with-a-private-local-password",
+            password: "Teacher-demo-2026!",
           },
         })
       ).status(),

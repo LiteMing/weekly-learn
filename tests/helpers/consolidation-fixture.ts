@@ -38,7 +38,7 @@ export async function fixture(memory = true) {
     db.native.prepare(sql).run(...values);
   importAccounts(
     db,
-    ["900001", "900002", "900000"].map((id) => ({
+    ["900001", "900002", "111111"].map((id) => ({
       id,
       alias: `体验${id}`,
       salt: "a".repeat(32),
@@ -46,12 +46,12 @@ export async function fixture(memory = true) {
     })),
   );
   db.native.exec(
-    "UPDATE students SET is_demo=1 WHERE id='900000';INSERT INTO classes(id,name) VALUES('c1','一班'),('c2','二班');UPDATE students SET class_id='c1' WHERE id='900001';UPDATE students SET class_id='c2' WHERE id='900002'",
+    "UPDATE students SET is_demo=1 WHERE id='111111';INSERT INTO classes(id,name) VALUES('c1','一班'),('c2','二班');UPDATE students SET class_id='c1' WHERE id='900001';UPDATE students SET class_id='c2' WHERE id='900002'",
   );
   const env = { DB: db.asD1(), APP_ENV: "local" },
     origin = "http://localhost:18090";
   const cookies: Record<string, string> = {};
-  for (const id of ["900001", "900002", "900000", "teacher"])
+  for (const id of ["900001", "900002", "111111", "teacher"])
     cookies[id] = (
       await newSession(
         new Request(origin),
@@ -75,7 +75,7 @@ export async function fixture(memory = true) {
     );
   }
   if (memory)
-    for (const id of ["900001", "900002", "900000"]) {
+    for (const id of ["900001", "900002", "111111"]) {
       const deck = (await (await call("/memory", undefined, id)).json()) as {
         cards: { id: string }[];
       };

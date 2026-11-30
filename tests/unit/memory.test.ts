@@ -80,7 +80,7 @@ describe("textbook vocabulary and weekly memory decks", () => {
   it("requires every named card only for assigned students and credits prior passes without clearing progress", async () => {
     const { db, get, call, teacher, b } = await fixture();
     db.native.exec(
-      "INSERT INTO classes(id,name) VALUES('class-b','8班'); UPDATE students SET class_id='class-b'",
+      "INSERT INTO classes(id,name) VALUES('sample-b','8班'); UPDATE students SET class_id='sample-b'",
     );
     const deck = await get();
     const required = deck.cards.slice(0, 25).map((c) => c.id);
@@ -99,7 +99,7 @@ describe("textbook vocabulary and weekly memory decks", () => {
     const before = db.native.prepare("SELECT * FROM memory_progress").all();
     const task = {
       week_id: deck.week_id,
-      class_id: "class-b",
+      class_id: "sample-b",
       student_ids: ["991801"],
       label: "课本 p.36—39 词汇",
       card_ids: required,
@@ -174,12 +174,12 @@ describe("textbook vocabulary and weekly memory decks", () => {
   it("authenticates assignment imports and rejects cross-class, stale, duplicate or unknown targets atomically", async () => {
     const { db, call, teacher, get } = await fixture();
     db.native.exec(
-      "INSERT INTO classes(id,name) VALUES('class-a','7班'),('class-b','8班'); UPDATE students SET class_id=CASE id WHEN '991801' THEN 'class-b' ELSE 'class-a' END",
+      "INSERT INTO classes(id,name) VALUES('sample-a','7班'),('sample-b','8班'); UPDATE students SET class_id=CASE id WHEN '991801' THEN 'sample-b' ELSE 'sample-a' END",
     );
     const deck = await get();
     const task = {
       week_id: deck.week_id,
-      class_id: "class-b",
+      class_id: "sample-b",
       student_ids: ["991801"],
       label: "指定词汇",
       card_ids: [deck.cards[0].id],

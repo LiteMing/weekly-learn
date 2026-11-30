@@ -1,13 +1,50 @@
-# Media and asynchronous tasks
+# 图片、音频与视频输入的部署建议
 
-The current learning flows use text, choice questions, and bundled audio assets. Image uploads, learner recordings, video processing, and AI-based media evaluation are not enabled.
+评估日期：2026-11-13。本文是后续设计方案；本轮没有部署媒体上传、调用模型或开通付费服务。
 
-When media input is introduced, keep large files out of the application database and out of the request path that serves ordinary learning interactions. A suitable flow is:
+## 现有机器
 
-1. The learner requests an upload authorization from the application API.
-2. The browser uploads the file to private object storage using a short-lived authorization.
-3. The API records the object reference and creates a durable processing job.
-4. A background worker submits the job to an OCR, transcription, or multimodal provider.
-5. The learner checks the job status and receives structured feedback when it is ready.
+日本 VPS 实测为 1 个 CPU、961MiB 内存；现有服务运行时，可用内存约 523MiB，Swap 已使用约 134MiB；根盘可用约 10621MiB。
 
-The server-side API should store opaque object references, status, result schema version, and timestamps. Restrict access by account, define retention and deletion behavior, limit file size and processing cost, and keep provider credentials on the server. Long-running work should use a persistent job table or a managed queue rather than holding a browser request open.
+建议先保留它作为轻量业务服务器和任务协调器。能否满足实际班级并发仍要在真实后端迁移后压测；上述资源快照不能直接换算成保证支持的学生人数。
+
+目前学习应用的实际后端仍是 Cloudflare Pages Functions + D1。迁入 VPS 需要完成运行时、数据库适配和实际流程验收；上传静态网页不能直接得到完整应用。
+
+## 建议的数据流
+
+```text
+手机拍照 / 录音 / 录短视频
+          ↓ 向业务 API 申请本次上传凭据
+          ↓ 直接上传到私有对象存储
+业务 API 保存附件标识，建立待处理任务
+          ↓
+云端识别 / 多模态模型 API
+          ↓
+结构化反馈写回，学生端查询任务结果
+```
+
+这是一项架构建议：把文件传输、模型计算与学生学习接口分开，以减少小机器的内存、磁盘和带宽压力。具体对象存储和模型服务尚未选定。
+
+| 工作                              | 建议执行位置                 | VPS 的职责                     |
+| --------------------------------- | ---------------------------- | ------------------------------ |
+| 网页、登录、题目、天梯、学习记录  | 现有 Web / 轻量业务服务      | 接口与数据库查询               |
+| 拍照作业、录音、短视频原文件      | 私有对象存储                 | 签发短效上传凭据、记录附件归属 |
+| 拍照纠正方向、缩小照片、录音录制  | 手机浏览器，按实际兼容性实现 | 接收处理后的元数据             |
+| OCR、音频转写、口语反馈、图像理解 | 云端 API                     | 发起任务、按任务返回结果       |
+| 视频转码、抽帧和长任务            | 云媒体服务或独立任务执行器   | 提交任务、查询状态             |
+| GPU 模型服务                      | 按需远端算力，确有需求再接入 | 通过统一任务接口调用           |
+
+## 后续实现的关键约定
+
+1. 数据库保存附件 ID、对象键、类型、字节数、时长和任务结果，不把音视频正文或 Base64 放入答题表；附件按学生和学习任务关联。
+2. 原文件直接传到对象存储，业务服务只协调上传状态。尚未完成或校验失败的上传不能进入 AI 处理。
+3. AI 处理走异步任务，至少区分待处理、处理中、完成、失败。允许按任务重试；重复回调与刷新不能重复扣费或创建相同作业。
+4. 短时效上传和读取凭据只允许操作本次任务对应的文件；云服务密钥保留在服务端。AI 模型对外部文件的读取方式按实际供应商能力适配。
+5. 视频先确定教学目的。校园介绍可先做短录音；口语、动作或演示再引入视频。依据任务判断需要完整音频、完整视频还是抽帧，不对所有任务一律抽帧，以免漏掉声音或连续动作。
+6. 任务执行器与学生接口分开设置并发和超时，避免等待 AI 时占满所有业务连接。能耗较高的转码和模型推理不与当前 1 核 1G 机器上的业务服务混跑。
+
+## 扩容顺序
+
+先接入小范围照片或录音并压测，观测接口延迟、内存、Swap、CPU、队列等待与存储流量。持续出现内存不足或业务延迟时再扩容业务机；出现模型处理排队时单独扩任务执行器。两者分开扩容，避免为了 AI 计算把整个网站搬上 GPU 机器。
+
+大陆验证要覆盖“打开页面、上传文件、读取反馈或播放文件”整条链路。前一轮的日本节点静态线路测试只覆盖访问和小文件下载，不能代替大陆手机上传、多运营商、视频播放和实际模型服务调用的测试。

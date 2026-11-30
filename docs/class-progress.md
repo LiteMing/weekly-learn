@@ -1,9 +1,28 @@
-# Class-scoped learning reports
+# 班级学习统计与本地实名报告
 
-Class membership is stored explicitly through `students.class_id`. The application does not infer class membership from account-number prefixes. Teacher reports, review summaries, student profiles, and CSV exports use the selected class filter consistently.
+教师工作台可以按数据库中的 `students.class_id` 关系筛选学习报告。班级通过显式关系保存，不从学号前缀或代号推断。全部班级、单个班级和未分班范围使用相同统计口径。
 
-Class identifiers and display names belong to each installation. Example fixtures use synthetic class IDs and synthetic student accounts. A deployment can import its own class relations through the protected teacher API.
+## 本地姓名关联
 
-The optional local roster feature stores a name-to-account mapping in the browser. The mapping is not sent to the server. Production snapshots and student learning records should remain outside the public source repository.
+线上账号只保存学习代号。教师可以在本机把账号 ID 与受保护名册关联，生成个人报告。姓名、口令和账号映射应留在 Git 忽略的本地材料目录，不导入应用静态文件或公开仓库。
 
-See `shared/classes.ts` for the class import schema and `server/teacher-dashboard.ts` for report scoping.
+生产快照由 [学生进度导出工具](../ops/vps/student-progress.py) 只读生成。报告脚本按账号集合核对名册，遇到缺失或重复账号会停止，不静默错配。生成的姓名报告应保存在本地受保护目录。
+
+## 统计口径
+
+- 题目答对或已尝试两次计为完成，这不等于已经掌握。
+- “未开始”仅表示没有周练作答，不排除使用记忆卡片或专栏。
+- 记忆卡片通过数来自学生的自评记录。
+- 天梯统计描述答题和积分，不单独作为熟练度结论。
+- 首答耗时是客户端提交的时间参考，不能据此判断是否使用搜题工具。
+
+## 验证
+
+班级隔离、筛选、CSV 导出和实名映射由合成账号测试覆盖：
+
+```powershell
+npm test -- classes.test.ts
+python -X utf8 -m unittest discover -s tests/ops -p test_class_progress_report.py -v
+```
+
+测试报告只使用合成账号和名册，不依赖线上学生数据。

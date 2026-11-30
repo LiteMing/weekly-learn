@@ -19,10 +19,10 @@ writeFileSync(
       ),
     },
     {
-      id: "900000",
+      id: "111111",
       alias: "演示体验",
       salt,
-      pin_hash: pbkdf2Sync("900000", salt, 100000, 32, "sha256").toString(
+      pin_hash: pbkdf2Sync("111111", salt, 100000, 32, "sha256").toString(
         "hex",
       ),
     },
@@ -43,12 +43,12 @@ execFileSync(process.execPath, ["artifacts/vps-release/server.mjs", "--init"], {
 });
 // This disposable fixture alone creates a demo; production initialization never does.
 const database = new DatabaseSync(env.DATABASE_PATH);
-database.exec("UPDATE students SET is_demo=1 WHERE id='900000'");
+database.exec("UPDATE students SET is_demo=1 WHERE id='111111'");
 if (process.env.VPS_TEST_SHOP_CREDIT === "1") {
   database
     .prepare(
       `INSERT INTO student_wallet_entries(student_id,kind,source_key,amount,created_at)
-    VALUES ('900000','preview_credit','shop-test',180,?)`,
+    VALUES ('111111','preview_credit','shop-test',180,?)`,
     )
     .run(Date.now());
 }

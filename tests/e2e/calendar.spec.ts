@@ -17,7 +17,7 @@ test("secondary learning calendar previews next-week tasks without changing the 
     expect(
       (
         await teacher.post("/api/auth/login", {
-          data: { role: "teacher", password: "replace-with-a-private-local-password" },
+          data: { role: "teacher", password: "Teacher-demo-2026!" },
         })
       ).status(),
     ).toBe(200);
@@ -73,7 +73,7 @@ test("secondary learning calendar previews next-week tasks without changing the 
     "true",
   );
   await expect(
-    page.getByTestId("learning-step-week"),
+    page.getByRole("link", { name: "本周学习", exact: true }),
   ).not.toHaveAttribute("aria-current");
   const current = page.getByTestId(`calendar-${before.week.week_id}`);
   const next = page.getByTestId("calendar-demo-G7-U3-W2");

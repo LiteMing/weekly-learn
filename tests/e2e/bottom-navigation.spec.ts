@@ -23,15 +23,15 @@ test("four bottom tabs fit the viewport, keep the last answer clear and follow p
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("/");
   await expect(page.locator(".student-navigation")).toHaveCount(0);
-  await page.getByLabel("学号", { exact: true }).fill("900000");
-  await page.getByLabel("学习口令", { exact: true }).fill("900000");
+  await page.getByLabel("学号", { exact: true }).fill("111111");
+  await page.getByLabel("学习口令", { exact: true }).fill("111111");
   await page.getByRole("button", { name: "进入本周学习", exact: true }).click();
   await expect(page).toHaveURL(/\/memory$/);
   await expect(page.getByTestId("memory-card")).toBeVisible();
   await expect(page.locator(".site-header nav")).toHaveCount(0);
   const nav = page.getByRole("navigation", { name: "主导航", exact: true });
   await expect(nav.getByRole("link")).toHaveText([
-    "本周学习作业",
+    "本周学习",
     "刷题天梯",
     "学习回顾",
     "学习专栏",
@@ -97,7 +97,7 @@ test("four bottom tabs fit the viewport, keep the last answer clear and follow p
     .click();
   await expect(page).toHaveURL(/\/columns\/.+\/lessons\//);
   await selected(page, "columns");
-  await nav.getByRole("link", { name: /本周学习/ }).click();
+  await nav.getByRole("link", { name: "本周学习", exact: true }).click();
   await expect(page).toHaveURL(/\/memory$/);
   await selected(page, "week");
   await nav.getByRole("link", { name: "刷题天梯", exact: true }).click();

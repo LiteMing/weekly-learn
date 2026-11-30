@@ -13,7 +13,7 @@ test("demo accounts can preview all student pages with no progress locks and no 
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto("/");
   await page.getByLabel("学号", { exact: true }).fill("01");
-  await page.getByLabel("学习口令", { exact: true }).fill("2468");
+  await page.getByLabel("学习口令", { exact: true }).fill("8392");
   await page.getByRole("button", { name: "进入本周学习", exact: true }).click();
   await expect(
     page.getByRole("button", { name: "退出登录", exact: true }),

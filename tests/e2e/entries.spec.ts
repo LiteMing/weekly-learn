@@ -84,7 +84,7 @@ test("every student can browse information and return to the same learning route
   expect(
     (
       await manager.post("/api/auth/login", {
-        data: { role: "teacher", password: "replace-with-a-private-local-password" },
+        data: { role: "teacher", password: "Teacher-demo-2026!" },
       })
     ).status(),
   ).toBe(200);
@@ -189,7 +189,7 @@ test("a quiet demo entry needs no credentials and information pages return to th
   await expect(page).toHaveURL(/\/memory$/);
   expect(await (await page.request.get("/api/auth/me")).json()).toMatchObject({
     role: "student",
-    id: "900000",
+    id: "111111",
     is_demo: true,
   });
   expect(
@@ -234,7 +234,7 @@ test("a quiet demo entry needs no credentials and information pages return to th
   await expect(page).toHaveURL(/\/writing$/);
   expect(await (await page.request.get("/api/auth/me")).json()).toMatchObject({
     role: "student",
-    id: "900000",
+    id: "111111",
   });
   expect(errors).toEqual([]);
 });

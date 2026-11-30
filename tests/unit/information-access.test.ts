@@ -46,21 +46,21 @@ async function fixture() {
   seedProduction(db, resolve("content"));
   importAccounts(
     db,
-    ["991901", "900000"].map((id) => ({
+    ["991901", "111111"].map((id) => ({
       id,
       alias: "信息测试",
       salt: "a".repeat(32),
       pin_hash: "b".repeat(64),
     })),
   );
-  db.native.exec("UPDATE students SET is_demo=1 WHERE id='900000'");
+  db.native.exec("UPDATE students SET is_demo=1 WHERE id='111111'");
   db.native.exec(
     "UPDATE learning_columns SET content=json_set(content,'$.status','published'); UPDATE column_lessons SET status='published',content=json_set(content,'$.status','published')",
   );
   const env = { DB: db.asD1(), APP_ENV: "production" };
   const origin = "https://study.example";
   const cookies: Record<string, string> = {};
-  for (const id of ["991901", "900000", "teacher"])
+  for (const id of ["991901", "111111", "teacher"])
     cookies[id] = (
       await newSession(
         new Request(origin),
@@ -109,7 +109,7 @@ describe("public demo entry and shared read-only information", () => {
     expect(cookie).toContain("; Secure");
     expect(await (await call("/auth/me", cookie)).json()).toMatchObject({
       role: "student",
-      id: "900000",
+      id: "111111",
       is_demo: true,
     });
     expect((await call("/teacher/roster", cookie, "POST", [])).status).toBe(
@@ -121,12 +121,12 @@ describe("public demo entry and shared read-only information", () => {
     ).toEqual(studentsBefore);
   });
 
-  it("fails closed when 900000 is unflagged or missing and rejects GET and cross-site login", async () => {
+  it("fails closed when 111111 is unflagged or missing and rejects GET and cross-site login", async () => {
     const { db, call } = await fixture();
     const sessions = db.native.prepare("SELECT COUNT(*) n FROM sessions").get();
     for (const change of [
-      "UPDATE students SET is_demo=0 WHERE id='900000'",
-      "DELETE FROM students WHERE id='900000'",
+      "UPDATE students SET is_demo=0 WHERE id='111111'",
+      "DELETE FROM students WHERE id='111111'",
     ]) {
       db.native.exec(change);
       const response = await call("/auth/demo", "", "POST");
@@ -151,7 +151,7 @@ describe("public demo entry and shared read-only information", () => {
     const { db, cookies, call } = await fixture();
     for (const path of reads) expect((await call(path)).status).toBe(401);
     const before = snapshot(db);
-    for (const id of ["991901", "900000"]) {
+    for (const id of ["991901", "111111"]) {
       for (const path of reads) {
         const response = await call(path, cookies[id]);
         expect(response.status, path).toBe(200);
@@ -179,7 +179,7 @@ describe("public demo entry and shared read-only information", () => {
   it("keeps management APIs and answer banks teacher-only for every student, including method changes", async () => {
     const { db, cookies, call } = await fixture();
     const before = snapshot(db);
-    for (const id of ["991901", "900000"]) {
+    for (const id of ["991901", "111111"]) {
       for (const path of [
         "/teacher/content",
         "/teacher/planned-week",
@@ -222,7 +222,7 @@ describe("public demo entry and shared read-only information", () => {
   it("reads an expired ladder season without settling it, expiring tickets or enrolling anyone", async () => {
     const { db, cookies, call } = await fixture();
     expect(
-      await (await call("/teacher/ladder/summary", cookies["900000"])).json(),
+      await (await call("/teacher/ladder/summary", cookies["111111"])).json(),
     ).toEqual({ overview: null });
     const now = Date.now();
     const bank = JSON.stringify(rawBank);
@@ -249,7 +249,7 @@ describe("public demo entry and shared read-only information", () => {
       .prepare("INSERT INTO ladder_seasons VALUES(?,?,?,?,NULL)")
       .run("future", now + 100000, now + 200000, bank);
     const before = snapshot(db);
-    for (const id of ["991901", "900000", "teacher"]) {
+    for (const id of ["991901", "111111", "teacher"]) {
       const response = await call(
         "/teacher/ladder/summary?cohort=real",
         cookies[id],

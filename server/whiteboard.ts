@@ -15,7 +15,7 @@ async function owner(request: Request, env: Env) {
   const demo = await env.DB.prepare("SELECT is_demo FROM students WHERE id=?")
     .bind(user.student_id)
     .first<{ is_demo: number }>();
-  if (user.student_id !== "900000" || demo?.is_demo !== 1)
+  if (user.student_id !== "111111" || demo?.is_demo !== 1)
     throw new ApiError(403, "请使用演示入口打开多人刷题");
   return user;
 }
